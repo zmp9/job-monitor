@@ -100103,6 +100103,12 @@
     "title": "Senior SEC Reporting Accountant",
     "url": "https://www.coinbase.com/careers/positions/8406680?gh_jid=8406680"
   },
+  "greenhouse:Coinbase:8407169": {
+    "company": "Coinbase",
+    "first_seen": "2026-11-29T03:27:19.752119+00:00",
+    "title": "Senior Product Designer",
+    "url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169"
+  },
   "greenhouse:Coinbase:8411576": {
     "company": "Coinbase",
     "first_seen": "2026-11-24T20:58:37.359253+00:00",
@@ -248129,6 +248135,18 @@
     "title": "Senior Business Sales Representative \u2013 Territory Accounts",
     "url": "https://att.wd1.myworkdayjobs.com/en-US/ATTGeneral/job/El-Segundo-California/Senior-Business-Sales-Representative---Territory-Accounts_R-130009"
   },
+  "workday:AT&T:R-130084": {
+    "company": "AT&T",
+    "first_seen": "2026-11-29T03:27:24.214404+00:00",
+    "title": "Bilingual Spanish Retail Sales Consultant",
+    "url": "https://att.wd1.myworkdayjobs.com/en-US/ATTGeneral/job/Valley-Stream-New-York/Bilingual-Spanish-Retail-Sales-Consultant_R-130084"
+  },
+  "workday:AT&T:R-130085": {
+    "company": "AT&T",
+    "first_seen": "2026-11-29T03:27:24.214384+00:00",
+    "title": "Part Time Retail Sales Consultant",
+    "url": "https://att.wd1.myworkdayjobs.com/en-US/ATTGeneral/job/Valley-Stream-New-York/Part-Time-Retail-Sales-Consultant_R-130085"
+  },
   "workday:AT&T:R-82426": {
     "company": "AT&T",
     "first_seen": "2026-08-28T14:14:11.064311+00:00",
@@ -354107,6 +354125,18 @@
     "title": "Custom Software Engineer",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5486290-S2000370-1"
   },
+  "workday:Accenture:ATCI-5486327-S2003924": {
+    "company": "Accenture",
+    "first_seen": "2026-11-29T03:27:23.720656+00:00",
+    "title": "Custom Software Engineer",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5486327-S2003924-1"
+  },
+  "workday:Accenture:ATCI-5486328-S2003923": {
+    "company": "Accenture",
+    "first_seen": "2026-11-29T03:27:23.720660+00:00",
+    "title": "Custom Software Engineer",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5486328-S2003923"
+  },
   "workday:Accenture:ATCI-5486430-S2002444": {
     "company": "Accenture",
     "first_seen": "2026-09-20T00:36:33.185195+00:00",
@@ -354562,6 +354592,12 @@
     "first_seen": "2026-09-16T15:18:28.476984+00:00",
     "title": "Custom Software Engineer",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5489892-S2005257-1"
+  },
+  "workday:Accenture:ATCI-5489956-S2003957": {
+    "company": "Accenture",
+    "first_seen": "2026-11-29T03:27:23.720663+00:00",
+    "title": "Custom Software Engineer",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5489956-S2003957-1"
   },
   "workday:Accenture:ATCI-5489963-S2068700": {
     "company": "Accenture",
@@ -361762,6 +361798,12 @@
     "first_seen": "2026-10-26T17:06:41.096487+00:00",
     "title": "Custom Software Engineer",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5590863-S2025898-1"
+  },
+  "workday:Accenture:ATCI-5590867-S2026567": {
+    "company": "Accenture",
+    "first_seen": "2026-11-29T03:27:23.720665+00:00",
+    "title": "Custom Software Engineer",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Custom-Software-Engineer_ATCI-5590867-S2026567-1"
   },
   "workday:Accenture:ATCI-5590875-S2025455": {
     "company": "Accenture",
@@ -473927,11 +473969,29 @@
     "title": "Fraud Investigations Senior Analyst",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Buenos-Aires/Fraud-Investigations-Senior-Analyst_R00375177"
   },
+  "workday:Accenture:R00375190": {
+    "company": "Accenture",
+    "first_seen": "2026-11-29T03:27:23.720654+00:00",
+    "title": "Infrastructure and Capital Projects \u2013 Consultant",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Athens-Arcadias/Infrastructure-and-Capital-Projects---Consultant_R00375190"
+  },
   "workday:Accenture:R00375191": {
     "company": "Accenture",
     "first_seen": "2026-11-26T19:57:32.419574+00:00",
     "title": "Trust and Safety New Associate - YTTNS - VE - CL13",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Dublin/Trust-and-Safety-New-Associate---YTTNS---VE---CL13_R00375191"
+  },
+  "workday:Accenture:R00375196": {
+    "company": "Accenture",
+    "first_seen": "2026-11-29T03:27:23.720645+00:00",
+    "title": "Data & AI Engineering Consultant",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Athens-Arcadias/Data---AI-Engineering-Consultant_R00375196"
+  },
+  "workday:Accenture:R00375200": {
+    "company": "Accenture",
+    "first_seen": "2026-11-29T03:27:23.720626+00:00",
+    "title": "Data Transformation Engineering Consultant",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Athens-Arcadias/Data-Transformation-Engineering-Consultant_R00375200"
   },
   "workday:Accenture:R00375202": {
     "company": "Accenture",
@@ -473945,11 +474005,23 @@
     "title": "Automation Engineer",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Budapest-Millennium-Gardens/Automation-Engineer_R00375205"
   },
+  "workday:Accenture:R00375211": {
+    "company": "Accenture",
+    "first_seen": "2026-11-29T03:27:23.720651+00:00",
+    "title": "Infrastructure and Capital Projects Manager",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Athens-Arcadias/Infrastructure-and-Capital-Projects-Manager_R00375211"
+  },
   "workday:Accenture:R00375212": {
     "company": "Accenture",
     "first_seen": "2026-11-26T19:57:32.419523+00:00",
     "title": "Business Development Representative with German",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Sofia/Business-Development-Representative-with-German_R00375212-1"
+  },
+  "workday:Accenture:R00375217": {
+    "company": "Accenture",
+    "first_seen": "2026-11-29T03:27:23.720649+00:00",
+    "title": "Production & Operations Manager",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Athens-Arcadias/Production---Operations-Manager_R00375217"
   },
   "workday:Accenture:R00375229": {
     "company": "Accenture",
