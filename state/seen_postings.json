@@ -79523,6 +79523,12 @@
     "title": "Staff Software Engineer",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5310639007?gh_jid=5310639007"
   },
+  "greenhouse:Anduril Industries:5311317007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-11-30T03:54:50.844477+00:00",
+    "title": "Export Logistics Manager",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311317007?gh_jid=5311317007"
+  },
   "greenhouse:Anthropic:4017331008": {
     "company": "Anthropic",
     "first_seen": "2026-08-14T15:48:18.758643+00:00",
@@ -119086,6 +119092,12 @@
     "first_seen": "2026-11-23T03:27:56.004098+00:00",
     "title": "Site Reliability Engineer",
     "url": "https://job-boards.greenhouse.io/gusto/jobs/8394537"
+  },
+  "greenhouse:Gusto:8394541": {
+    "company": "Gusto",
+    "first_seen": "2026-11-30T03:54:51.446802+00:00",
+    "title": "Senior IT Geek",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8394541"
   },
   "greenhouse:Gusto:8400148": {
     "company": "Gusto",
@@ -183707,6 +183719,12 @@
     "title": "Space Operations Software Engineer",
     "url": "https://boards.greenhouse.io/spacex/jobs/8931476002?gh_jid=8931476002"
   },
+  "greenhouse:SpaceX:8931482002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321657+00:00",
+    "title": "Account Executive, Commercial Expansion",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8931482002?gh_jid=8931482002"
+  },
   "greenhouse:SpaceX:8931507002": {
     "company": "SpaceX",
     "first_seen": "2026-11-06T03:04:16.295007+00:00",
@@ -184162,6 +184180,18 @@
     "first_seen": "2026-11-17T04:56:19.973279+00:00",
     "title": "Sr. Regulatory Affairs Engineer",
     "url": "https://boards.greenhouse.io/spacex/jobs/8934259002?gh_jid=8934259002"
+  },
+  "greenhouse:SpaceX:8934409002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321664+00:00",
+    "title": "Account Executive, Geo Enterprise",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8934409002?gh_jid=8934409002"
+  },
+  "greenhouse:SpaceX:8934411002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321660+00:00",
+    "title": "Account Executive, Geo Enterprise",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8934411002?gh_jid=8934411002"
   },
   "greenhouse:SpaceX:8934413002": {
     "company": "SpaceX",
@@ -185807,17 +185837,65 @@
     "title": "Recruiting Coordinator - Temporary (Bastrop)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8945995002?gh_jid=8945995002"
   },
+  "greenhouse:SpaceX:8946031002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321666+00:00",
+    "title": "AI Deployment Manager",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946031002?gh_jid=8946031002"
+  },
+  "greenhouse:SpaceX:8946036002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321668+00:00",
+    "title": "AI Deployment Manager, Scale",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946036002?gh_jid=8946036002"
+  },
+  "greenhouse:SpaceX:8946043002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321637+00:00",
+    "title": "Account Executive, Commercial",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946043002?gh_jid=8946043002"
+  },
+  "greenhouse:SpaceX:8946053002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321677+00:00",
+    "title": "Deal Desk Analyst - Americas",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946053002?gh_jid=8946053002"
+  },
+  "greenhouse:SpaceX:8946129002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321680+00:00",
+    "title": "Field Engineer, Life Sciences",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946129002?gh_jid=8946129002"
+  },
   "greenhouse:SpaceX:8946193002": {
     "company": "SpaceX",
     "first_seen": "2026-11-17T19:32:03.588894+00:00",
     "title": "Integration Technician (Falcon Operations) - Multiple Shifts",
     "url": "https://boards.greenhouse.io/spacex/jobs/8946193002?gh_jid=8946193002"
   },
+  "greenhouse:SpaceX:8946275002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321670+00:00",
+    "title": "Brand Paid Media Manager",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946275002?gh_jid=8946275002"
+  },
+  "greenhouse:SpaceX:8946279002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321673+00:00",
+    "title": "Creator Campaign Manager",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946279002?gh_jid=8946279002"
+  },
   "greenhouse:SpaceX:8946415002": {
     "company": "SpaceX",
     "first_seen": "2026-11-18T04:00:31.154836+00:00",
     "title": "Manager, Mechanical Engineering (Infrastructure)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8946415002?gh_jid=8946415002"
+  },
+  "greenhouse:SpaceX:8946468002": {
+    "company": "SpaceX",
+    "first_seen": "2026-11-30T03:54:50.321675+00:00",
+    "title": "Customer Success Strategy & Operations Manager",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8946468002?gh_jid=8946468002"
   },
   "greenhouse:SpaceX:8946482002": {
     "company": "SpaceX",
@@ -217295,6 +217373,12 @@
     "title": "Trade Credit Lead, Thailand",
     "url": "https://aig.wd1.myworkdayjobs.com/en-US/aig/job/Bangkok/Trade-Credit-Lead--Thailand_JR2603530"
   },
+  "workday:AIG:JR2603535": {
+    "company": "AIG",
+    "first_seen": "2026-11-30T03:54:52.755070+00:00",
+    "title": "Senior Executive Assistant, Retail Casualty",
+    "url": "https://aig.wd1.myworkdayjobs.com/en-US/aig/job/NY-New-York/Senior-Executive-Assistant--Retail-Casualty_JR2603535"
+  },
   "workday:AIG:JR2603537": {
     "company": "AIG",
     "first_seen": "2026-09-01T01:34:58.423790+00:00",
@@ -218524,6 +218608,12 @@
     "first_seen": "2026-10-21T15:48:40.621580+00:00",
     "title": "Complex Claim Director - Employment Practices Liability",
     "url": "https://aig.wd1.myworkdayjobs.com/en-US/aig/job/NY-New-York/Complex-Claim-Director---Employment-Practices-Liability_JR2604170-1"
+  },
+  "workday:AIG:JR2604178": {
+    "company": "AIG",
+    "first_seen": "2026-11-30T03:54:52.755063+00:00",
+    "title": "(AIG Sonpo) \u5927\u962a\u4f01\u696d\u55b6\u696d\u90e8\u30bd\u30ea\u30b7\u30bf\u30fc\uff08\u4ee3\u7406\u5e97\u55b6\u696d\u62c5\u5f53\uff09",
+    "url": "https://aig.wd1.myworkdayjobs.com/en-US/aig/job/Osaka-shi/XMLNAME--AIG-Sonpo----_JR2604178-1"
   },
   "workday:AIG:JR2604193": {
     "company": "AIG",
@@ -247942,6 +248032,12 @@
     "first_seen": "2026-11-24T20:58:41.658425+00:00",
     "title": "Bilingual Spanish Part Time Retail Sales Consultant - KISSIMMEE, FL",
     "url": "https://att.wd1.myworkdayjobs.com/en-US/ATTGeneral/job/USAFLKissimmee3297-Greenwald-Way-NRETRET/Bilingual-Spanish-Part-Time-Retail-Sales-Consultant---KISSIMMEE--FL_R-129789-1"
+  },
+  "workday:AT&T:R-129794": {
+    "company": "AT&T",
+    "first_seen": "2026-11-30T03:54:53.137638+00:00",
+    "title": "Retail Store Manager",
+    "url": "https://att.wd1.myworkdayjobs.com/en-US/ATTGeneral/job/USAWARedmond7525-166th-Ave-NeRETRET/Retail-Store-Manager_R-129794"
   },
   "workday:AT&T:R-129818": {
     "company": "AT&T",
@@ -320093,6 +320189,576 @@
     "title": "Capital Markets Operations Sr Analyst",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Capital-Markets-Operations-Sr-Analyst_AIOC-S01676028-1"
   },
+  "workday:Accenture:AIOC-S01676039": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795205+00:00",
+    "title": "Procurement Practice Senior Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Practice-Senior-Analyst_AIOC-S01676039-1"
+  },
+  "workday:Accenture:AIOC-S01676040": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795165+00:00",
+    "title": "Procurement Operations Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Analyst_AIOC-S01676040-1"
+  },
+  "workday:Accenture:AIOC-S01676041": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795166+00:00",
+    "title": "Procurement Operations Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Analyst_AIOC-S01676041-1"
+  },
+  "workday:Accenture:AIOC-S01676042": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795178+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676042-1"
+  },
+  "workday:Accenture:AIOC-S01676043": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795180+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676043-1"
+  },
+  "workday:Accenture:AIOC-S01676044": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795182+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676044-1"
+  },
+  "workday:Accenture:AIOC-S01676045": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795184+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676045-1"
+  },
+  "workday:Accenture:AIOC-S01676046": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795186+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676046-1"
+  },
+  "workday:Accenture:AIOC-S01676047": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795207+00:00",
+    "title": "Procurement Practice Senior Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Practice-Senior-Analyst_AIOC-S01676047-1"
+  },
+  "workday:Accenture:AIOC-S01676048": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795168+00:00",
+    "title": "Procurement Operations Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Analyst_AIOC-S01676048-1"
+  },
+  "workday:Accenture:AIOC-S01676049": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795170+00:00",
+    "title": "Procurement Operations Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Analyst_AIOC-S01676049-1"
+  },
+  "workday:Accenture:AIOC-S01676050": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795172+00:00",
+    "title": "Procurement Operations Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Analyst_AIOC-S01676050-1"
+  },
+  "workday:Accenture:AIOC-S01676051": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795174+00:00",
+    "title": "Procurement Operations Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Analyst_AIOC-S01676051-1"
+  },
+  "workday:Accenture:AIOC-S01676052": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795176+00:00",
+    "title": "Procurement Operations Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Analyst_AIOC-S01676052-1"
+  },
+  "workday:Accenture:AIOC-S01676053": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795188+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676053-1"
+  },
+  "workday:Accenture:AIOC-S01676054": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795190+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676054-1"
+  },
+  "workday:Accenture:AIOC-S01676055": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795193+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676055-1"
+  },
+  "workday:Accenture:AIOC-S01676056": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795195+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676056-1"
+  },
+  "workday:Accenture:AIOC-S01676057": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795197+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676057-1"
+  },
+  "workday:Accenture:AIOC-S01676058": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795199+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676058-1"
+  },
+  "workday:Accenture:AIOC-S01676059": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795201+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676059-1"
+  },
+  "workday:Accenture:AIOC-S01676060": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795203+00:00",
+    "title": "Procurement Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676060-1"
+  },
+  "workday:Accenture:AIOC-S01676061": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795065+00:00",
+    "title": "Delivery Operations Specialist",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Delivery-Operations-Specialist_AIOC-S01676061-1"
+  },
+  "workday:Accenture:AIOC-S01676062": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795067+00:00",
+    "title": "Delivery Operations Specialist",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Delivery-Operations-Specialist_AIOC-S01676062-1"
+  },
+  "workday:Accenture:AIOC-S01676063": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795069+00:00",
+    "title": "Delivery Operations Specialist",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Delivery-Operations-Specialist_AIOC-S01676063-1"
+  },
+  "workday:Accenture:AIOC-S01676064": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795071+00:00",
+    "title": "Delivery Operations Specialist",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Delivery-Operations-Specialist_AIOC-S01676064-1"
+  },
+  "workday:Accenture:AIOC-S01676065": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795078+00:00",
+    "title": "HR Service Delivery Associate Manager",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/HR-Service-Delivery-Associate-Manager_AIOC-S01676065-1"
+  },
+  "workday:Accenture:AIOC-S01676066": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795019+00:00",
+    "title": "Capital Markets Operations Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Capital-Markets-Operations-Analyst_AIOC-S01676066-1"
+  },
+  "workday:Accenture:AIOC-S01676067": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795162+00:00",
+    "title": "Procure to Pay Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Navi-Mumbai/Procure-to-Pay-Operations-Associate_AIOC-S01676067-1"
+  },
+  "workday:Accenture:AIOC-S01676068": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795076+00:00",
+    "title": "Financial Plan & Analysis Senior Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Chennai/Financial-Plan---Analysis-Senior-Analyst_AIOC-S01676068-1"
+  },
+  "workday:Accenture:AIOC-S01676069": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795079+00:00",
+    "title": "HR Service Delivery New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/HR-Service-Delivery-New-Associate_AIOC-S01676069-1"
+  },
+  "workday:Accenture:AIOC-S01676070": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795072+00:00",
+    "title": "Delivery Operations Specialist",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Delivery-Operations-Specialist_AIOC-S01676070-1"
+  },
+  "workday:Accenture:AIOC-S01676071": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795016+00:00",
+    "title": "Analytics and Modeling Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Analytics-and-Modeling-Analyst_AIOC-S01676071-1"
+  },
+  "workday:Accenture:AIOC-S01676072": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795126+00:00",
+    "title": "Health Clinical Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Clinical-Services-Associate_AIOC-S01676072-1"
+  },
+  "workday:Accenture:AIOC-S01676073": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795083+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676073-1"
+  },
+  "workday:Accenture:AIOC-S01676074": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795084+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676074-1"
+  },
+  "workday:Accenture:AIOC-S01676075": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795086+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676075-1"
+  },
+  "workday:Accenture:AIOC-S01676078": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795088+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676078-1"
+  },
+  "workday:Accenture:AIOC-S01676079": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795089+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676079-1"
+  },
+  "workday:Accenture:AIOC-S01676080": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795105+00:00",
+    "title": "Health Admin Services New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-New-Associate_AIOC-S01676080-1"
+  },
+  "workday:Accenture:AIOC-S01676081": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795091+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676081-1"
+  },
+  "workday:Accenture:AIOC-S01676082": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795093+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676082-1"
+  },
+  "workday:Accenture:AIOC-S01676083": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795095+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676083-1"
+  },
+  "workday:Accenture:AIOC-S01676084": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795097+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676084-1"
+  },
+  "workday:Accenture:AIOC-S01676085": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795099+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676085-1"
+  },
+  "workday:Accenture:AIOC-S01676086": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795101+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676086-1"
+  },
+  "workday:Accenture:AIOC-S01676087": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795103+00:00",
+    "title": "Health Admin Services Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Associate_AIOC-S01676087-1"
+  },
+  "workday:Accenture:AIOC-S01676088": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795137+00:00",
+    "title": "Learning Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Learning-Operations-Associate_AIOC-S01676088"
+  },
+  "workday:Accenture:AIOC-S01676089": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795131+00:00",
+    "title": "IT Customer Service Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/IT-Customer-Service-Associate_AIOC-S01676089-1"
+  },
+  "workday:Accenture:AIOC-S01676090": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795132+00:00",
+    "title": "IT Customer Service Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/IT-Customer-Service-Associate_AIOC-S01676090-1"
+  },
+  "workday:Accenture:AIOC-S01676091": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795108+00:00",
+    "title": "Health Admin Services New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-New-Associate_AIOC-S01676091-1"
+  },
+  "workday:Accenture:AIOC-S01676092": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795110+00:00",
+    "title": "Health Admin Services New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-New-Associate_AIOC-S01676092-1"
+  },
+  "workday:Accenture:AIOC-S01676093": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795112+00:00",
+    "title": "Health Admin Services New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-New-Associate_AIOC-S01676093-1"
+  },
+  "workday:Accenture:AIOC-S01676094": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795114+00:00",
+    "title": "Health Admin Services New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-New-Associate_AIOC-S01676094-1"
+  },
+  "workday:Accenture:AIOC-S01676095": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795116+00:00",
+    "title": "Health Admin Services New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-New-Associate_AIOC-S01676095-1"
+  },
+  "workday:Accenture:AIOC-S01676096": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795081+00:00",
+    "title": "Health Admin Services Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-Analyst_AIOC-S01676096-1"
+  },
+  "workday:Accenture:AIOC-S01676097": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795118+00:00",
+    "title": "Health Admin Services New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-New-Associate_AIOC-S01676097-1"
+  },
+  "workday:Accenture:AIOC-S01676098": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795120+00:00",
+    "title": "Health Admin Services New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-New-Associate_AIOC-S01676098-1"
+  },
+  "workday:Accenture:AIOC-S01676099": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795122+00:00",
+    "title": "Health Admin Services New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-New-Associate_AIOC-S01676099-1"
+  },
+  "workday:Accenture:AIOC-S01676100": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795124+00:00",
+    "title": "Health Admin Services New Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Admin-Services-New-Associate_AIOC-S01676100-1"
+  },
+  "workday:Accenture:AIOC-S01676101": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795032+00:00",
+    "title": "Clinical Data Svs Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Associate_AIOC-S01676101-1"
+  },
+  "workday:Accenture:AIOC-S01676102": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795034+00:00",
+    "title": "Clinical Data Svs Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Associate_AIOC-S01676102-1"
+  },
+  "workday:Accenture:AIOC-S01676103": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795036+00:00",
+    "title": "Clinical Data Svs Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Associate_AIOC-S01676103-1"
+  },
+  "workday:Accenture:AIOC-S01676104": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795038+00:00",
+    "title": "Clinical Data Svs Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Associate_AIOC-S01676104-1"
+  },
+  "workday:Accenture:AIOC-S01676105": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795040+00:00",
+    "title": "Clinical Data Svs Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Associate_AIOC-S01676105-1"
+  },
+  "workday:Accenture:AIOC-S01676106": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795041+00:00",
+    "title": "Clinical Data Svs Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Associate_AIOC-S01676106-1"
+  },
+  "workday:Accenture:AIOC-S01676107": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795043+00:00",
+    "title": "Clinical Data Svs Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Associate_AIOC-S01676107-1"
+  },
+  "workday:Accenture:AIOC-S01676108": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795028+00:00",
+    "title": "Clinical Data Svs Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01676108-1"
+  },
+  "workday:Accenture:AIOC-S01676109": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795030+00:00",
+    "title": "Clinical Data Svs Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/Clinical-Data-Svs-Analyst_AIOC-S01676109-1"
+  },
+  "workday:Accenture:AIOC-S01676110": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795062+00:00",
+    "title": "Customer Service New Associate - Voice",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Customer-Service-New-Associate---Voice_AIOC-S01676110-1"
+  },
+  "workday:Accenture:AIOC-S01676111": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795054+00:00",
+    "title": "Customer Service Associate - Voice",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Customer-Service-Associate---Voice_AIOC-S01676111-1"
+  },
+  "workday:Accenture:AIOC-S01676112": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795056+00:00",
+    "title": "Customer Service Associate - Voice",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Customer-Service-Associate---Voice_AIOC-S01676112-1"
+  },
+  "workday:Accenture:AIOC-S01676113": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795058+00:00",
+    "title": "Customer Service Associate - Voice",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Customer-Service-Associate---Voice_AIOC-S01676113-1"
+  },
+  "workday:Accenture:AIOC-S01676114": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795154+00:00",
+    "title": "Measurement and Report Manager",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Measurement-and-Report-Manager_AIOC-S01676114-1"
+  },
+  "workday:Accenture:AIOC-S01676115": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795060+00:00",
+    "title": "Customer Service Associate - Voice",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Customer-Service-Associate---Voice_AIOC-S01676115-1"
+  },
+  "workday:Accenture:AIOC-S01676116": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795212+00:00",
+    "title": "Record to Report Ops Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Record-to-Report-Ops-Analyst_AIOC-S01676116-1"
+  },
+  "workday:Accenture:AIOC-S01676117": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795214+00:00",
+    "title": "Record to Report Ops Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Record-to-Report-Ops-Analyst_AIOC-S01676117-1"
+  },
+  "workday:Accenture:AIOC-S01676118": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795156+00:00",
+    "title": "Measurement and Report Senior Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Measurement-and-Report-Senior-Analyst_AIOC-S01676118-1"
+  },
+  "workday:Accenture:AIOC-S01676119": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795158+00:00",
+    "title": "Measurement and Report Senior Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Measurement-and-Report-Senior-Analyst_AIOC-S01676119-1"
+  },
+  "workday:Accenture:AIOC-S01676120": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795143+00:00",
+    "title": "Measurement and Report Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Measurement-and-Report-Analyst_AIOC-S01676120-1"
+  },
+  "workday:Accenture:AIOC-S01676121": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795160+00:00",
+    "title": "Measurement and Report Specialist",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Measurement-and-Report-Specialist_AIOC-S01676121-1"
+  },
+  "workday:Accenture:AIOC-S01676122": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795074+00:00",
+    "title": "Delivery Operations Specialist",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Navi-Mumbai/Delivery-Operations-Specialist_AIOC-S01676122-1"
+  },
+  "workday:Accenture:AIOC-S01676123": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795063+00:00",
+    "title": "Delivery Operations Associate Manager",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Navi-Mumbai/Delivery-Operations-Associate-Manager_AIOC-S01676123-1"
+  },
+  "workday:Accenture:AIOC-S01676124": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795021+00:00",
+    "title": "Capital Markets Operations Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Navi-Mumbai/Capital-Markets-Operations-Analyst_AIOC-S01676124-1"
+  },
+  "workday:Accenture:AIOC-S01676125": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795050+00:00",
+    "title": "Customer Contact Comms Associate - Voice",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/Customer-Contact-Comms-Associate---Voice_AIOC-S01676125-1"
+  },
+  "workday:Accenture:AIOC-S01676126": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795135+00:00",
+    "title": "Learning Operations Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Learning-Operations-Analyst_AIOC-S01676126"
+  },
+  "workday:Accenture:AIOC-S01676127": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795026+00:00",
+    "title": "Claims Management Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Claims-Management-Associate_AIOC-S01676127-1"
+  },
+  "workday:Accenture:AIOC-S01676128": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795023+00:00",
+    "title": "Claims Management Associate - Voice",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Claims-Management-Associate---Voice_AIOC-S01676128-1"
+  },
+  "workday:Accenture:AIOC-S01676129": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795052+00:00",
+    "title": "Customer Contact Comms Specialist - Voice",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Navi-Mumbai-MDC5C/Customer-Contact-Comms-Specialist---Voice_AIOC-S01676129-1"
+  },
+  "workday:Accenture:AIOC-S01676130": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795046+00:00",
+    "title": "Customer Contact Comms Analyst-Messaging",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Navi-Mumbai-MDC5C/Customer-Contact-Comms-Analyst-Messaging_AIOC-S01676130-1"
+  },
+  "workday:Accenture:AIOC-S01676131": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795048+00:00",
+    "title": "Customer Contact Comms Analyst-Messaging",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Navi-Mumbai-MDC5C/Customer-Contact-Comms-Analyst-Messaging_AIOC-S01676131-1"
+  },
+  "workday:Accenture:AIOC-S01676132": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795209+00:00",
+    "title": "Procurement Practice Senior Analyst",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Procurement-Practice-Senior-Analyst_AIOC-S01676132-1"
+  },
+  "workday:Accenture:AIOC-S01676133": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795139+00:00",
+    "title": "LifeScience Regulatory Svs Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/LifeScience-Regulatory-Svs-Associate_AIOC-S01676133-1"
+  },
+  "workday:Accenture:AIOC-S01676134": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795141+00:00",
+    "title": "LifeScience Regulatory Svs Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru-BDC9A/LifeScience-Regulatory-Svs-Associate_AIOC-S01676134-1"
+  },
+  "workday:Accenture:AIOC-S01676135": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795128+00:00",
+    "title": "Health Operations Associate",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Health-Operations-Associate_AIOC-S01676135-1"
+  },
   "workday:Accenture:AIOC-S01676195": {
     "company": "Accenture",
     "first_seen": "2026-11-24T20:58:41.160770+00:00",
@@ -352384,6 +353050,12 @@
     "first_seen": "2026-11-08T02:00:32.109639+00:00",
     "title": "Custom Software Engineer",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5467395-S2024763-1"
+  },
+  "workday:Accenture:ATCI-5467472-S2063325": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.794990+00:00",
+    "title": "Custom Software Engineer",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Custom-Software-Engineer_ATCI-5467472-S2063325-1"
   },
   "workday:Accenture:ATCI-5467696-S2025745": {
     "company": "Accenture",
@@ -422039,6 +422711,30 @@
     "title": "Custom Software Engineering Lead",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Coimbatore/Custom-Software-Engineering-Lead_ATCI-5897828-S2076506-1"
   },
+  "workday:Accenture:ATCI-5897839-S2077438": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.794996+00:00",
+    "title": "Business Architect",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Business-Architect_ATCI-5897839-S2077438-1"
+  },
+  "workday:Accenture:ATCI-5897840-S2077382": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.794998+00:00",
+    "title": "Business Architect",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Business-Architect_ATCI-5897840-S2077382"
+  },
+  "workday:Accenture:ATCI-5897868-S2077383": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795000+00:00",
+    "title": "Business Architect",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Business-Architect_ATCI-5897868-S2077383-1"
+  },
+  "workday:Accenture:ATCI-5897869-S2077439": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795002+00:00",
+    "title": "Business Architect",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Pune/Business-Architect_ATCI-5897869-S2077439-1"
+  },
   "workday:Accenture:ATCI-5897891-S2076264": {
     "company": "Accenture",
     "first_seen": "2026-11-20T18:57:15.546498+00:00",
@@ -423262,6 +423958,12 @@
     "first_seen": "2026-11-25T20:20:44.893237+00:00",
     "title": "Application Support Engineer",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kolkata/Application-Support-Engineer_ATCI-5905344-S2076947-1"
+  },
+  "workday:Accenture:ATCI-5905353-S2077384": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795007+00:00",
+    "title": "Operations Engineer",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Operations-Engineer_ATCI-5905353-S2077384-1"
   },
   "workday:Accenture:ATCI-5905376-S2076956": {
     "company": "Accenture",
@@ -425092,6 +425794,12 @@
     "first_seen": "2026-11-23T22:25:14.537581+00:00",
     "title": "Application Support Engineer",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Hyderabad/Application-Support-Engineer_ATCI-5936830-S2076760-1"
+  },
+  "workday:Accenture:ATCI-5936835-S2077440": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795004+00:00",
+    "title": "Business Architect",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/Business-Architect_ATCI-5936835-S2077440-1"
   },
   "workday:Accenture:ATCI-5936878-S2077428": {
     "company": "Accenture",
@@ -438899,6 +439607,12 @@
     "title": "AI\u30a8\u30f3\u30b8\u30cb\u30a2",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Tokyo/AI_R00334427-1"
   },
+  "workday:Accenture:R00334435": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795009+00:00",
+    "title": "\u3014IT\u672a\u7d4c\u9a13\u6b53\u8fce - \u30ea\u30b9\u30ad\u30eb\u63a1\u7528\u3015IT\u30c8\u30e9\u30f3\u30b9\u30d5\u30a9\u30fc\u30e1\u30fc\u30b7\u30e7\u30f3\uff06\u30aa\u30d7\u30c6\u30a3\u30de\u30a4\u30bc\u30fc\u30b7\u30e7\u30f3",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Tokyo/XMLNAME--IT-Staff-Direct_R00334435"
+  },
   "workday:Accenture:R00334436": {
     "company": "Accenture",
     "first_seen": "2026-10-02T01:57:22.188160+00:00",
@@ -443645,6 +444359,12 @@
     "title": "Healthcare Consultant",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Dublin/Healthcare-Consultant_R00346571-1"
   },
+  "workday:Accenture:R00346601": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.794994+00:00",
+    "title": "IFS Cloud Service Management",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kuala-Lumpur-Exchange-106/IFS-Cloud-Service-Management_R00346601"
+  },
   "workday:Accenture:R00346612": {
     "company": "Accenture",
     "first_seen": "2026-09-08T14:51:53.627349+00:00",
@@ -443674,6 +444394,12 @@
     "first_seen": "2026-09-24T15:41:21.484954+00:00",
     "title": "SAP Business Data Cloud (BDC) Architect",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/London-30-Fenchurch-Street/SAP-Business-Data-Cloud--BDC--Architect_R00346630-2"
+  },
+  "workday:Accenture:R00346633": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.794973+00:00",
+    "title": "Management Consultant - Transmission & Distribution",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kuala-Lumpur-Exchange-106/Management-Consultant---Transmission---Distribution_R00346633"
   },
   "workday:Accenture:R00346652": {
     "company": "Accenture",
@@ -462059,6 +462785,12 @@
     "title": "API Sales Rep",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Dublin/API-Sales-Rep_R00361941"
   },
+  "workday:Accenture:R00361946": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795014+00:00",
+    "title": "Sales Capture Consultant Products Industry",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Madrid-Castellana-85/Sales-Capture-Consultant-Products-Industry_R00361946"
+  },
   "workday:Accenture:R00361948": {
     "company": "Accenture",
     "first_seen": "2026-11-27T04:44:28.569731+00:00",
@@ -473531,6 +474263,12 @@
     "title": "Senior Advertising Account Manager",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/IL---Chicago/Senior-Advertising-Account-Manager_R00374453"
   },
+  "workday:Accenture:R00374454": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795011+00:00",
+    "title": "Maximo (MAS ) Technical Specialist",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Alberta---Calgary/Maximo--MAS---Technical-Specialist_R00374454"
+  },
   "workday:Accenture:R00374456": {
     "company": "Accenture",
     "first_seen": "2026-11-24T20:58:41.160700+00:00",
@@ -473998,6 +474736,12 @@
     "first_seen": "2026-11-26T19:57:32.419385+00:00",
     "title": "UKG Pro WFM Consultant",
     "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Lisbon/UKG-Pro-WFM-Consultant_R00375148"
+  },
+  "workday:Accenture:R00375159": {
+    "company": "Accenture",
+    "first_seen": "2026-11-30T03:54:52.795045+00:00",
+    "title": "Consultant(e) en Strat\u00e9gie Data & IA - Cha\u00eene d\u2019approvisionnement et ing\u00e9nierie",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Paris/Consultant-e--en-Stratgie-Data---IA---Chane-d-approvisionnement-et-ingnierie_R00375159"
   },
   "workday:Accenture:R00375177": {
     "company": "Accenture",
@@ -560153,6 +560897,12 @@
     "title": "Asistente Banca Corporativa",
     "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/Asistente-Banca-Corporativa_261011430-1"
   },
+  "workday:Citi:261011440": {
+    "company": "Citi",
+    "first_seen": "2026-11-30T03:54:52.725843+00:00",
+    "title": "AVP, Payments Investigations",
+    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/1124-SHIVAJI-GARDENS-MOONLI/AVP--Payments-Investigations_261011440"
+  },
   "workday:Citi:261011441": {
     "company": "Citi",
     "first_seen": "2026-11-23T22:25:14.480058+00:00",
@@ -560723,6 +561473,18 @@
     "title": "Full Stack Engineering Lead",
     "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Mississauga-Ontario-Canada/Full-Stack-Engineering-Lead_261011966"
   },
+  "workday:Citi:261011967": {
+    "company": "Citi",
+    "first_seen": "2026-11-30T03:54:52.725841+00:00",
+    "title": "Architecture Lead Analyst (Vice President)",
+    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Architecture-Lead-Analyst--Vice-President-_261011967"
+  },
+  "workday:Citi:261011968": {
+    "company": "Citi",
+    "first_seen": "2026-11-30T03:54:52.725817+00:00",
+    "title": "Applications Developer Technology Lead Analyst (Vice President)",
+    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Applications-Developer-Technology-Lead-Analyst--Vice-President-_261011968-1"
+  },
   "workday:Citi:261011970": {
     "company": "Citi",
     "first_seen": "2026-11-25T20:20:44.825329+00:00",
@@ -560752,6 +561514,12 @@
     "first_seen": "2026-11-25T05:12:40.451654+00:00",
     "title": "Business Execution and Risk Control - Equity Brokerage",
     "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Shanghai-Shanghai-China/Business-Execution-and-Risk-Control---Equity-Brokerage_261011977"
+  },
+  "workday:Citi:261011981": {
+    "company": "Citi",
+    "first_seen": "2026-11-30T03:54:52.725839+00:00",
+    "title": "Client Onboard Intmd Analyst",
+    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Kuala-Lumpur-Selangor-Malaysia/Client-Onboard-Intmd-Analyst_261011981"
   },
   "workday:Citi:261011982": {
     "company": "Citi",
@@ -561160,6 +561928,12 @@
     "first_seen": "2026-11-27T19:46:34.422700+00:00",
     "title": "Transaction Capture Senior Analyst (Assistant Vice President)",
     "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Belfast--United-Kingdom/Transaction-Capture-Senior-Analyst--Assistant-Vice-President-_261012826"
+  },
+  "workday:Citi:261012838": {
+    "company": "Citi",
+    "first_seen": "2026-11-30T03:54:52.725835+00:00",
+    "title": "Citigold Sales Support Analyst",
+    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Singapore--Singapore/Citigold-Sales-Support-Analyst_261012838"
   },
   "workday:Citi:261012891": {
     "company": "Citi",
@@ -689651,6 +690425,12 @@
     "title": "Senior Project Manager - R&D",
     "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Raynham-Massachusetts-United-States-of-America/Senior-Project-Manager---R-D_R-110817-1"
   },
+  "workday:Johnson & Johnson:R-110823": {
+    "company": "Johnson & Johnson",
+    "first_seen": "2026-11-30T03:54:52.846313+00:00",
+    "title": "[MedTech] DS APAC Manager , Product Marketing ,Spine",
+    "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Chiyoda-Tokyo-Japan/XMLNAME--MedTech--DS-APAC-Manager---Product-Marketing--Spine_R-110823"
+  },
   "workday:Johnson & Johnson:R-110824": {
     "company": "Johnson & Johnson",
     "first_seen": "2026-11-12T18:41:00.318707+00:00",
@@ -692860,6 +693640,12 @@
     "first_seen": "2026-11-25T20:20:44.945478+00:00",
     "title": "Therapeutic Area Manager Immunology",
     "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Prague-Czechia/Therapeutic-Area-Manager-Immunology_R-112577"
+  },
+  "workday:Johnson & Johnson:R-112590": {
+    "company": "Johnson & Johnson",
+    "first_seen": "2026-11-30T03:54:52.846298+00:00",
+    "title": "GI-PAM-\u6e29\u5dde",
+    "url": "https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Hangzhou-Zhejiang-China/GI-PAM-_R-112590"
   },
   "workday:Johnson & Johnson:R-112595": {
     "company": "Johnson & Johnson",
@@ -712084,6 +712870,12 @@
     "first_seen": "2026-11-18T19:13:39.843768+00:00",
     "title": "Manager,\u00a0 Product Management, Cardholder Services",
     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Dubai-United-Arab-Emirates/Manager---Product-Management--Cardholder-Services_R-295699"
+  },
+  "workday:Mastercard:R-295808": {
+    "company": "Mastercard",
+    "first_seen": "2026-11-30T03:54:52.739955+00:00",
+    "title": "Senior Vice President, Finance Transformation",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Senior-Vice-President--Finance-Transformation_R-295808-1"
   },
   "workday:Mastercard:R-295969": {
     "company": "Mastercard",
@@ -739097,6 +739889,12 @@
     "title": "Senior Specialist Transportation & Import/Export",
     "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/NLD---North-Holland---Haarlem/Senior-Specialist-Transportation---Import-Export_R428124-1"
   },
+  "workday:Merck:R428125": {
+    "company": "Merck",
+    "first_seen": "2026-11-30T03:54:52.876197+00:00",
+    "title": "Sr. Product Manager,DIA",
+    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/CHN---Shanghai---Shanghai-Tower-A/Sr-Product-Manager-DIA_R428125-1"
+  },
   "workday:Merck:R428128": {
     "company": "Merck",
     "first_seen": "2026-11-18T19:13:39.999697+00:00",
@@ -739445,6 +740243,12 @@
     "title": "Director of Payments - Rahway, NJ",
     "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Director-of-Payments---Rahway--NJ_R428505-1"
   },
+  "workday:Merck:R428521": {
+    "company": "Merck",
+    "first_seen": "2026-11-30T03:54:52.876204+00:00",
+    "title": "Spclst , Infrastructure Engineering",
+    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Spclst---Infrastructure-Engineering_R428521-1"
+  },
   "workday:Merck:R428524": {
     "company": "Merck",
     "first_seen": "2026-11-25T05:12:40.591212+00:00",
@@ -739463,6 +740267,12 @@
     "title": "Sr. Territory Account Manager",
     "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/CHN---Shanghai---Shanghai-Tower-A/Sr-Territory-Account-Manager_R428538-1"
   },
+  "workday:Merck:R428542": {
+    "company": "Merck",
+    "first_seen": "2026-11-30T03:54:52.876206+00:00",
+    "title": "Spclst , Software Engineering",
+    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Spclst---Software-Engineering_R428542-1"
+  },
   "workday:Merck:R428544": {
     "company": "Merck",
     "first_seen": "2026-11-26T19:57:32.544213+00:00",
@@ -739474,6 +740284,12 @@
     "first_seen": "2026-11-20T18:57:15.676855+00:00",
     "title": "HR Business Partner",
     "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/TWN---Taipei---Taipei-City/HR-Business-Partner_R428550-1"
+  },
+  "workday:Merck:R428551": {
+    "company": "Merck",
+    "first_seen": "2026-11-30T03:54:52.876202+00:00",
+    "title": "Spclst , Cloud Engineering",
+    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/Spclst---Cloud-Engineering_R428551-1"
   },
   "workday:Merck:R428553": {
     "company": "Merck",
@@ -739595,6 +740411,12 @@
     "title": "Vaccine Customer Specialist",
     "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/POL---Mazowieckie-Wojewodztwo---Warsaw-Trade-Center/Vaccine-Customer-Specialist_R428816-2"
   },
+  "workday:Merck:R428828": {
+    "company": "Merck",
+    "first_seen": "2026-11-30T03:54:52.876188+00:00",
+    "title": "Sales and Marketing Executive",
+    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/MYS---Selangor---Petaling-Jaya-Ascent-Paradigm/Sales-and-Marketing-Executive_R428828"
+  },
   "workday:Merck:R428840": {
     "company": "Merck",
     "first_seen": "2026-11-26T19:57:32.544174+00:00",
@@ -739666,6 +740488,12 @@
     "first_seen": "2026-11-25T20:20:44.982799+00:00",
     "title": "Sr. Specilist, Safety & Environment",
     "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Virginia---Elkton/Sr-Specilist--Safety---Environment_R429017-1"
+  },
+  "workday:Merck:R429030": {
+    "company": "Merck",
+    "first_seen": "2026-11-30T03:54:52.876200+00:00",
+    "title": "ServiceNow Senior Developer, Manager",
+    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND---Telangana---Hyderabad-Hitec-City-Raidurg/ServiceNow-Senior-Developer--Manager_R429030-1"
   },
   "workday:Merck:R429034": {
     "company": "Merck",
@@ -749501,6 +750329,24 @@
     "title": "Fixed Income Division - Senior Associate/ Manager, Desk Strategist \u2013 ETF Primary and Secondary Trading Workflow (Mumbai)",
     "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Fixed-Income-Division---Senior-Associate--Manager--Desk-Strategist---ETF-Primary-and-Secondary-Trading-Workflow--Mumbai-_JR047150"
   },
+  "workday:Morgan Stanley:JR047154": {
+    "company": "Morgan Stanley",
+    "first_seen": "2026-11-30T03:54:50.219354+00:00",
+    "title": "Institutional Equity Division - Associate, Investor Services  Ops (Mumbai)",
+    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Institutional-Equity-Division---Associate--Investor-Services--Ops--Mumbai-_JR047154"
+  },
+  "workday:Morgan Stanley:JR047155": {
+    "company": "Morgan Stanley",
+    "first_seen": "2026-11-30T03:54:50.219350+00:00",
+    "title": "Institutional Equity Divison - Associate, Investor Services (Mumbai)",
+    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Institutional-Equity-Divison---Associate--Investor-Services--Mumbai-_JR047155"
+  },
+  "workday:Morgan Stanley:JR047156": {
+    "company": "Morgan Stanley",
+    "first_seen": "2026-11-30T03:54:50.219328+00:00",
+    "title": "Institutional Equity Division - Vice President, Portfolio Analytics (Mumbai)",
+    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/Institutional-Equity-Division---Vice-President--Portfolio-Analytics--Mumbai-_JR047156"
+  },
   "workday:Morgan Stanley:JR047159": {
     "company": "Morgan Stanley",
     "first_seen": "2026-11-27T19:46:31.582127+00:00",
@@ -749530,6 +750376,12 @@
     "first_seen": "2026-11-27T19:46:31.582120+00:00",
     "title": "ISG Management, Senior Associate/ Manager \u2013 Institutional Securities Group Central Risk Team (Third Party Risk), Mumbai",
     "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Mumbai-India/ISG-Management--Senior-Associate--Manager---Institutional-Securities-Group-Central-Risk-Team--Third-Party-Risk---Mumbai_JR047195"
+  },
+  "workday:Morgan Stanley:JR047209": {
+    "company": "Morgan Stanley",
+    "first_seen": "2026-11-30T03:54:50.219357+00:00",
+    "title": "Asia Pacific Investment Banking and Capital Markets Lawyer, Vice President (Hong Kong)",
+    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Hong-Kong-Hong-Kong/Asia-Pacific-Investment-Banking-and-Capital-Markets-Lawyer--Vice-President--Hong-Kong-_JR047209"
   },
   "workday:Morgan Stanley:PT-JR005515": {
     "company": "Morgan Stanley",
@@ -790835,6 +791687,12 @@
     "title": "Poland Medical Review Manager",
     "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Poland---Warsaw/Poland-Medical-Review-Manager_4968544-1"
   },
+  "workday:Pfizer:4968545": {
+    "company": "Pfizer",
+    "first_seen": "2026-11-30T03:54:52.904928+00:00",
+    "title": "Primary Care Portfolio Brand Manager-10 Month secondment",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Australia---New-South-Wales---Sydney/Primary-Care-Portfolio-Brand-Manager-10-Month-secondment_4968545-1"
+  },
   "workday:Pfizer:4968552": {
     "company": "Pfizer",
     "first_seen": "2026-11-25T20:20:45.016044+00:00",
@@ -790949,6 +791807,12 @@
     "title": "\u96f6\u552e\u5173\u952e\u5ba2\u6237\u4e13\u5458",
     "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Chongqing---Chongqing/_4968619"
   },
+  "workday:Pfizer:4968623": {
+    "company": "Pfizer",
+    "first_seen": "2026-11-30T03:54:52.904914+00:00",
+    "title": "\u96f6\u552e\u5173\u952e\u5ba2\u6237\u4e13\u5458",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Shanxi---Xian/_4968623"
+  },
   "workday:Pfizer:4968629": {
     "company": "Pfizer",
     "first_seen": "2026-11-27T19:46:34.639548+00:00",
@@ -790966,6 +791830,12 @@
     "first_seen": "2026-11-27T19:46:34.639547+00:00",
     "title": "MBU-\u9ad8\u7ea7\u533b\u5b66\u4fe1\u606f\u6c9f\u901a\u4e3b\u7ba1-\u676d\u5dde",
     "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Zhejiang---Hangzhou/MBU--_4968636-1"
+  },
+  "workday:Pfizer:4968647": {
+    "company": "Pfizer",
+    "first_seen": "2026-11-30T03:54:52.904926+00:00",
+    "title": "\u96f6\u552e\u4ee3\u8868",
+    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/CHN---XJ---Xinjiang/_4968647"
   },
   "workday:Prudential Financial:R-118222": {
     "company": "Prudential Financial",
@@ -850685,6 +851555,12 @@
     "title": "Target Security Specialist",
     "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/650-N-Congress-Ave-Boynton-Beach-FL-33426-3445/Target-Security-Specialist_R0000481609"
   },
+  "workday:Target:R0000481610": {
+    "company": "Target",
+    "first_seen": "2026-11-30T03:54:53.040201+00:00",
+    "title": "Executive Team Leader Service & Engagement (Assistant Manager Front End) - North Miami, FL",
+    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/16901-Miramar-Pkwy-MiramarFL-33027-4528/Executive-Team-Leader-Service---Engagement--Assistant-Manager-Front-End----North-Miami--FL_R0000481610"
+  },
   "workday:Target:R0000481612": {
     "company": "Target",
     "first_seen": "2026-11-20T18:57:15.922053+00:00",
@@ -851651,6 +852527,12 @@
     "title": "Target Security Specialist",
     "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/40-W-225th-St50-BronxNY-10463-7016/Target-Security-Specialist_R0000482073"
   },
+  "workday:Target:R0000482074": {
+    "company": "Target",
+    "first_seen": "2026-11-30T03:54:53.040223+00:00",
+    "title": "Operations Manager - Food Distribution Center - Thornton, CO",
+    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/15450-Washington-St-ThorntonCO-80023-9719/Operations-Manager---Food-Distribution-Center---Thornton--CO_R0000482074"
+  },
   "workday:Target:R0000482077": {
     "company": "Target",
     "first_seen": "2026-11-25T05:12:40.744734+00:00",
@@ -851759,6 +852641,12 @@
     "title": "LWW AR U2",
     "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/1000-Site-Pkwy-HamptonGA-30228/LWW-AR-U2_R0000482151-1"
   },
+  "workday:Target:R0000482152": {
+    "company": "Target",
+    "first_seen": "2026-11-30T03:54:53.040226+00:00",
+    "title": "Operations Manager - Regional Distribution Center - Huntsville, AL",
+    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/6175-GREENBRIER-PKWY-NW-MadisonAL-35756-4431/Operations-Manager---Regional-Distribution-Center---Huntsville--AL_R0000482152"
+  },
   "workday:Target:R0000482154": {
     "company": "Target",
     "first_seen": "2026-11-25T20:20:45.153035+00:00",
@@ -851866,6 +852754,12 @@
     "first_seen": "2026-11-27T19:46:34.801193+00:00",
     "title": "Visual Merchandiser",
     "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/101-N-Cattlemen-Rd-SarasotaFL-34243-4700/Visual-Merchandiser_R0000482231-1"
+  },
+  "workday:Target:R0000482278": {
+    "company": "Target",
+    "first_seen": "2026-11-30T03:54:53.040220+00:00",
+    "title": "Fulfillment Operations Team Leader",
+    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/809-N-Azusa-Ave-Azusa-CA-91702-2510/Fulfillment-Operations-Team-Leader_R0000482278-1"
   },
   "workday:Wisk Aero:JR100285": {
     "company": "Wisk Aero",
