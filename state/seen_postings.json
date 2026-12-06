@@ -29261,6 +29261,12 @@
     "title": "Senior Mission Software Engineer",
     "url": "https://jobs.ashbyhq.com/regent/2fbaf0f4-1663-4197-9593-d926744b8ac1"
   },
+  "ashby:REGENT:304978bb-65d9-4081-ac24-9bfb475ed1f7": {
+    "company": "REGENT",
+    "first_seen": "2026-12-06T03:40:36.977994+00:00",
+    "title": "Senior Avionics Engineer",
+    "url": "https://jobs.ashbyhq.com/REGENT/304978bb-65d9-4081-ac24-9bfb475ed1f7"
+  },
   "ashby:REGENT:32a1e224-6030-4cd6-943c-297f4181202e": {
     "company": "REGENT",
     "first_seen": "2026-12-05T04:02:13.171342+00:00",
@@ -46870,6 +46876,12 @@
     "first_seen": "2026-12-04T19:34:19.692830+00:00",
     "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8218346003"
+  },
+  "greenhouse:Affirm:8219408003": {
+    "company": "Affirm",
+    "first_seen": "2026-12-06T03:40:36.106421+00:00",
+    "title": "BSA Compliance Lead - Affirm Bank",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8219408003"
   },
   "greenhouse:Affirm:8219412003": {
     "company": "Affirm",
@@ -530638,6 +530650,12 @@
     "first_seen": "2026-12-05T19:01:49.842646+00:00",
     "title": "Manager, Process Manager: PULSE | Fee Billing & Switch Regression Manager (Hybrid)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Houston-TX/Manager--Process-Manager--PULSE---Fee-Billing---Switch-Regression-Manager--Hybrid-_R1006943-1"
+  },
+  "workday:Capital One:R1006944": {
+    "company": "Capital One",
+    "first_seen": "2026-12-06T03:40:36.367573+00:00",
+    "title": "Cloud Engineer (Multi-Cloud Architecture Patterns) - CORE Technologies",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1"
   },
   "workday:Capital One:R1006946": {
     "company": "Capital One",
