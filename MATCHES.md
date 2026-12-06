@@ -1,6 +1,6 @@
 # Open matches
 
-_44 postings scoring >= 40, of 19165 scanned. Updated 2026-12-06 03:40 UTC._
+_44 postings scoring >= 40, of 19173 scanned. Updated 2026-12-06 19:01 UTC._
 
 | Score | Role | Company | Location |
 |---:|---|---|---|
@@ -42,7 +42,7 @@ _44 postings scoring >= 40, of 19165 scanned. Updated 2026-12-06 03:40 UTC._
 | 45 | [2027 Summer IT Operations & Asset Management Intern](https://ursamajor.com/careers/?gh_jid=4746885005) | Ursa Major | Berthoud, Colorado |
 | 44 | [2027 Summer Internship - Fundamental Researcher, Canvas](https://boards.greenhouse.io/point72/jobs/8885693002?gh_jid=8885693002) | Point72 | New York, NY |
 | 43 | [Strategic Sourcing Intern](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) | Coinbase | Hybrid - New York, NY |
-| 42 | [Associate/eDiscovery (Forensic Services practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/5312426) | Charles River Associates | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; New York, NY, United States; Washington, DC, United States |
+| 42 | [Associate/eDiscovery (Forensic Services practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/5312426) | Charles River Associates | Boston, MA, United States; Chicago, IL, United States; New York, NY, United States; Washington, DC, United States |
 | 41 | [Deep Learning Research Intern - Summer 2027 - New York](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101) | IMC Trading | New York, United States |
 | 41 | [Product Regulatory and Privacy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) | Robinhood | New York, NY; Washington, DC |
 | 41 | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) | Ramp | New York, NY (HQ) |
