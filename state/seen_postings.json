@@ -9443,6 +9443,12 @@
     "title": "Deal Operations Analyst",
     "url": "https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a"
   },
+  "ashby:Harvey:17c2e1da-6d41-42b8-80c6-3043685209ee": {
+    "company": "Harvey",
+    "first_seen": "2026-12-07T03:58:44.491705+00:00",
+    "title": "Staff Product Security Engineer",
+    "url": "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-3043685209ee"
+  },
   "ashby:Harvey:18454695-e72d-40a5-a6c1-99677ef516ad": {
     "company": "Harvey",
     "first_seen": "2026-08-28T14:14:09.722072+00:00",
@@ -13229,6 +13235,12 @@
     "title": "Marketing Engineer",
     "url": "https://jobs.ashbyhq.com/harvey/e736b822-3d24-4c72-bf70-b8f5b2c7fad8"
   },
+  "ashby:Harvey:e791e8a0-10dc-4f6e-bcbd-8945c6884ed3": {
+    "company": "Harvey",
+    "first_seen": "2026-12-07T03:58:44.491730+00:00",
+    "title": "Senior Product Security Engineer",
+    "url": "https://jobs.ashbyhq.com/harvey/e791e8a0-10dc-4f6e-bcbd-8945c6884ed3"
+  },
   "ashby:Harvey:e7c3042e-f221-43a1-a566-4ffdd187bbb3": {
     "company": "Harvey",
     "first_seen": "2026-09-21T16:45:34.258319+00:00",
@@ -13318,6 +13330,12 @@
     "first_seen": "2026-08-28T14:14:09.721853+00:00",
     "title": "Applied Legal Researcher",
     "url": "https://jobs.ashbyhq.com/harvey/ec074cbf-8d48-4661-b26c-1fdfb01df783"
+  },
+  "ashby:Harvey:ec3d3b54-226c-450f-ac0a-842126d91309": {
+    "company": "Harvey",
+    "first_seen": "2026-12-07T03:58:44.491726+00:00",
+    "title": "GTM Product Enablement Manager",
+    "url": "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91309"
   },
   "ashby:Harvey:ec9e2cd5-af31-4f9c-8b12-d2088a83753a": {
     "company": "Harvey",
@@ -41962,6 +41980,12 @@
     "first_seen": "2026-08-28T14:14:09.999489+00:00",
     "title": "Senior District Manager, Enterprise Acquisition",
     "url": "https://jobs.ashbyhq.com/snowflake/fb51e627-5a43-41aa-9abd-8977994efa35"
+  },
+  "ashby:Snowflake:fb9bb236-860d-460a-8305-fccd0658e21a": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-07T03:58:44.890486+00:00",
+    "title": "Senior Auditor, Business",
+    "url": "https://jobs.ashbyhq.com/snowflake/fb9bb236-860d-460a-8305-fccd0658e21a"
   },
   "ashby:Snowflake:fbe83368-7436-4ef1-b7b3-ee7941961709": {
     "company": "Snowflake",
@@ -82841,6 +82865,12 @@
     "title": "Fluids Systems Engineer, Space Emerging Talent",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317205007?gh_jid=5317205007"
   },
+  "greenhouse:Anduril Industries:5317396007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-07T03:58:42.705247+00:00",
+    "title": "Manufacturing / NPI Technician",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317396007?gh_jid=5317396007"
+  },
   "greenhouse:Anduril Industries:5317438007": {
     "company": "Anduril Industries",
     "first_seen": "2026-12-05T04:02:12.931239+00:00",
@@ -116074,6 +116104,12 @@
     "first_seen": "2026-12-02T08:26:03.684202+00:00",
     "title": "Solutions Architect, CustomerLake",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967232002"
+  },
+  "greenhouse:Databricks:8967979002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-07T03:58:43.375893+00:00",
+    "title": "Specialist Solutions Architect - Data Engineering (Digital Native Business)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002"
   },
   "greenhouse:Databricks:8968061002": {
     "company": "Databricks",
@@ -156527,6 +156563,12 @@
     "title": "Mechanical Design Engineer",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8218948003"
   },
+  "greenhouse:Rocket Lab:8219003003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-07T03:58:42.308440+00:00",
+    "title": "Senior HITL Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8219003003"
+  },
   "greenhouse:Rocket Lab:8219680003": {
     "company": "Rocket Lab",
     "first_seen": "2026-11-30T23:53:35.741590+00:00",
@@ -196835,6 +196877,12 @@
     "title": "Food Services Specialist - Temporary (Bastrop)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8967870002?gh_jid=8967870002"
   },
+  "greenhouse:SpaceX:8967878002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-07T03:58:42.205715+00:00",
+    "title": "Manager, Gateway Electronics Engineering (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8967878002?gh_jid=8967878002"
+  },
   "greenhouse:SpaceX:8967880002": {
     "company": "SpaceX",
     "first_seen": "2026-12-02T08:26:02.535805+00:00",
@@ -197212,6 +197260,12 @@
     "first_seen": "2026-12-04T11:25:02.528416+00:00",
     "title": "Manager, Spaceport Transportation (Bastrop)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8970765002?gh_jid=8970765002"
+  },
+  "greenhouse:SpaceX:8970772002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-07T03:58:42.205735+00:00",
+    "title": "Manager, Spaceport Operations",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8970772002?gh_jid=8970772002"
   },
   "greenhouse:SpaceX:8970810002": {
     "company": "SpaceX",
@@ -208348,6 +208402,12 @@
     "first_seen": "2026-12-03T13:04:30.857365+00:00",
     "title": "Sales Manager, Startups & AI AUNZ",
     "url": "https://stripe.com/jobs/search?gh_jid=8440260"
+  },
+  "greenhouse:Stripe:8441541": {
+    "company": "Stripe",
+    "first_seen": "2026-12-07T03:58:43.411970+00:00",
+    "title": "Account Executive, China (Grower)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8441541"
   },
   "greenhouse:Stripe:8442867": {
     "company": "Stripe",
@@ -528358,6 +528418,12 @@
     "first_seen": "2026-11-19T19:18:48.390602+00:00",
     "title": "Senior Manager, Product Design",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Senior-Manager--Product-Design_R1005862-1"
+  },
+  "workday:Capital One:R1005866": {
+    "company": "Capital One",
+    "first_seen": "2026-12-07T03:58:42.057544+00:00",
+    "title": "Senior Relationship Management and Business Development",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/London-Eng/Senior-Relationship-Management-and-Business-Development_R1005866-1"
   },
   "workday:Capital One:R1005868": {
     "company": "Capital One",

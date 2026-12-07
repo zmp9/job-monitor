@@ -1,6 +1,6 @@
 # Open matches
 
-_44 postings scoring >= 40, of 19173 scanned. Updated 2026-12-06 19:01 UTC._
+_43 postings scoring >= 40, of 19171 scanned. Updated 2026-12-07 03:58 UTC._
 
 | Score | Role | Company | Location |
 |---:|---|---|---|
@@ -44,14 +44,13 @@ _44 postings scoring >= 40, of 19173 scanned. Updated 2026-12-06 19:01 UTC._
 | 43 | [Strategic Sourcing Intern](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) | Coinbase | Hybrid - New York, NY |
 | 42 | [Associate/eDiscovery (Forensic Services practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/5312426) | Charles River Associates | Boston, MA, United States; Chicago, IL, United States; New York, NY, United States; Washington, DC, United States |
 | 41 | [Deep Learning Research Intern - Summer 2027 - New York](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101) | IMC Trading | New York, United States |
-| 41 | [Product Regulatory and Privacy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) | Robinhood | New York, NY; Washington, DC |
 | 41 | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) | Ramp | New York, NY (HQ) |
 | 40 | [Sales Intern](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551) | Coinbase | Hybrid - New York, NY |
 | 40 | [Tax Information Reporting Intern](https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241) | Coinbase | Hybrid - New York, NY |
 
 ## By company
 
-- **Robinhood** (16) — top [Finance and Strategy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) at 81
+- **Robinhood** (15) — top [Finance and Strategy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) at 81
 - **Coinbase** (5) — top [People Analytics Intern](https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517) at 48
 - **Schonfeld** (4) — top [2027 Compensation Accounting Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) at 91
 - **Charles River Associates** (4) — top [(2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8160288) at 84
