@@ -7895,6 +7895,12 @@
     "title": "Head of Impact & Sustainability",
     "url": "https://jobs.ashbyhq.com/cohere/04a50498-eefa-43db-b6d8-0aea8064d186"
   },
+  "ashby:Cohere:04bc8710-3c77-4190-b757-d5e04d4f601a": {
+    "company": "Cohere",
+    "first_seen": "2026-12-12T12:06:45.710218+00:00",
+    "title": "Senior Account Executive - Public Sector (Defence & Intelligence)",
+    "url": "https://jobs.ashbyhq.com/cohere/04bc8710-3c77-4190-b757-d5e04d4f601a"
+  },
   "ashby:Cohere:061d7ee4-91c5-4a13-aff6-20d05bf80abb": {
     "company": "Cohere",
     "first_seen": "2026-08-28T14:14:09.570620+00:00",
@@ -41812,6 +41818,12 @@
     "first_seen": "2026-08-28T14:14:09.999059+00:00",
     "title": "Staff Software Engineer - Workspaces",
     "url": "https://jobs.ashbyhq.com/snowflake/b3418869-2cbf-4bb0-9286-e25852dc1506"
+  },
+  "ashby:Snowflake:b3d23599-8cd2-48b4-8607-ada1648010fb": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-12T12:06:46.062030+00:00",
+    "title": "Senior Solution Engineer, Manufacturing",
+    "url": "https://jobs.ashbyhq.com/snowflake/b3d23599-8cd2-48b4-8607-ada1648010fb"
   },
   "ashby:Snowflake:b3fab313-f31f-44b6-8c32-222084f93259": {
     "company": "Snowflake",
@@ -213832,6 +213844,12 @@
     "first_seen": "2026-09-30T16:38:17.099232+00:00",
     "title": "Abuse Research Engineer",
     "url": "https://stripe.com/jobs/search?gh_jid=8240322"
+  },
+  "greenhouse:Stripe:8240576": {
+    "company": "Stripe",
+    "first_seen": "2026-12-12T12:06:45.122685+00:00",
+    "title": "Social Media Lead",
+    "url": "https://stripe.com/jobs/search?gh_jid=8240576"
   },
   "greenhouse:Stripe:8241260": {
     "company": "Stripe",
