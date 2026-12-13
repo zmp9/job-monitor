@@ -8531,11 +8531,23 @@
     "title": "Senior/Staff Software Engineer, Developer Experience",
     "url": "https://jobs.ashbyhq.com/cohere/6d499dbb-8209-4f02-ae57-a1f1efa9ecbb"
   },
+  "ashby:Cohere:6e49d40c-c789-40cf-9032-9a9db986feeb": {
+    "company": "Cohere",
+    "first_seen": "2026-12-13T02:31:57.217920+00:00",
+    "title": "Senior Account Executive - Public Sector (Federal Civilian)",
+    "url": "https://jobs.ashbyhq.com/cohere/6e49d40c-c789-40cf-9032-9a9db986feeb"
+  },
   "ashby:Cohere:6ebac60b-0758-4bb8-8299-44328d4926cb": {
     "company": "Cohere",
     "first_seen": "2026-08-28T14:14:09.570815+00:00",
     "title": "Senior Full-Stack Engineer, North Tools & Retrieval",
     "url": "https://jobs.ashbyhq.com/cohere/6ebac60b-0758-4bb8-8299-44328d4926cb"
+  },
+  "ashby:Cohere:6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2": {
+    "company": "Cohere",
+    "first_seen": "2026-12-13T02:31:57.217892+00:00",
+    "title": "Senior Account Executive - Public Sector (Federal Civilian)",
+    "url": "https://jobs.ashbyhq.com/cohere/6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2"
   },
   "ashby:Cohere:6feace09-9785-4f66-92e7-a310dd513cb0": {
     "company": "Cohere",
@@ -9046,6 +9058,12 @@
     "first_seen": "2026-11-16T20:46:52.687987+00:00",
     "title": "Staff Software Engineer, Data Infrastructure",
     "url": "https://jobs.ashbyhq.com/cohere/c4192057-43fa-45c9-a40e-6f29131bf11d"
+  },
+  "ashby:Cohere:c6629143-1348-434e-9fb1-0c20b45f88e5": {
+    "company": "Cohere",
+    "first_seen": "2026-12-13T02:31:57.217917+00:00",
+    "title": "Directeur(trice) de comptes principal(e) \u2013 Secteur public (Montr\u00e9al et Est du Canada) / Senior Account Executive - Public Sector (Montreal & Eastern Canada)",
+    "url": "https://jobs.ashbyhq.com/cohere/c6629143-1348-434e-9fb1-0c20b45f88e5"
   },
   "ashby:Cohere:c80f0fe9-3fc4-49fe-9f26-a7115350b1fc": {
     "company": "Cohere",
@@ -108791,11 +108809,23 @@
     "title": "Network Engineer",
     "url": "https://www.coinbase.com/careers/positions/8474238?gh_jid=8474238"
   },
+  "greenhouse:Coinbase:8477646": {
+    "company": "Coinbase",
+    "first_seen": "2026-12-13T02:31:55.540495+00:00",
+    "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
+    "url": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646"
+  },
   "greenhouse:Coinbase:8477722": {
     "company": "Coinbase",
     "first_seen": "2026-12-12T03:55:36.780959+00:00",
     "title": "Specialist, Custody Product Operations",
     "url": "https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722"
+  },
+  "greenhouse:Coinbase:8480111": {
+    "company": "Coinbase",
+    "first_seen": "2026-12-13T02:31:55.540469+00:00",
+    "title": "Senior Technical Program Manager, CDP & Coinbase for Agents",
+    "url": "https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111"
   },
   "greenhouse:DRW:5100405": {
     "company": "DRW",
@@ -151241,6 +151271,12 @@
     "title": "Sr Avionics PCBA Development Engineer",
     "url": "https://boards.greenhouse.io/relativity/jobs/8982348002?gh_jid=8982348002"
   },
+  "greenhouse:Relativity Space:8982353002": {
+    "company": "Relativity Space",
+    "first_seen": "2026-12-13T02:31:57.708238+00:00",
+    "title": "Senior Avionics Test Systems Engineer",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8982353002?gh_jid=8982353002"
+  },
   "greenhouse:Relativity Space:8982705002": {
     "company": "Relativity Space",
     "first_seen": "2026-12-12T03:55:39.027912+00:00",
@@ -162484,6 +162520,12 @@
     "first_seen": "2026-12-12T03:55:37.220405+00:00",
     "title": "Manufacturing Engineer II \u2013 Tooling",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8229068003"
+  },
+  "greenhouse:Rocket Lab:8229070003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-13T02:31:55.950265+00:00",
+    "title": "Senior Manufacturing Engineer I \u2013 Optomechanical",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8229070003"
   },
   "greenhouse:Rocket Lab:8229087003": {
     "company": "Rocket Lab",
@@ -203597,6 +203639,12 @@
     "title": "Production Coordinator (Starship)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8970119002?gh_jid=8970119002"
   },
+  "greenhouse:SpaceX:8970537002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-13T02:31:55.902408+00:00",
+    "title": "Sr. Government Affairs Manager (Permitting/ Compliance)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8970537002?gh_jid=8970537002"
+  },
   "greenhouse:SpaceX:8970652002": {
     "company": "SpaceX",
     "first_seen": "2026-12-05T19:01:49.936507+00:00",
@@ -205991,6 +206039,12 @@
     "title": "Regional Manager, Field Sales (Starlink) - East",
     "url": "https://boards.greenhouse.io/spacex/jobs/8982312002?gh_jid=8982312002"
   },
+  "greenhouse:SpaceX:8982383002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-13T02:31:55.902411+00:00",
+    "title": "Supervisor, Environmental Health & Safety",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8982383002?gh_jid=8982383002"
+  },
   "greenhouse:SpaceX:8982836002": {
     "company": "SpaceX",
     "first_seen": "2026-12-12T03:55:37.171838+00:00",
@@ -206080,6 +206134,12 @@
     "first_seen": "2026-12-12T03:55:37.171863+00:00",
     "title": "Sr. Scheduler (Power Generation)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8984309002?gh_jid=8984309002"
+  },
+  "greenhouse:SpaceX:8984555002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-13T02:31:55.902386+00:00",
+    "title": "Manager, Supply Chain - New Supercomputer Deployment",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8984555002?gh_jid=8984555002"
   },
   "greenhouse:Squarepoint Capital:1163559": {
     "company": "Squarepoint Capital",
