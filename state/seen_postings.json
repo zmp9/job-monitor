@@ -8693,6 +8693,12 @@
     "title": "Senior Research Scientist, Model Evaluation",
     "url": "https://jobs.ashbyhq.com/cohere/830c613b-d4bf-4673-ab33-46ccc12cc415"
   },
+  "ashby:Cohere:8482aa72-ee61-4b6b-8b8b-a9bca856e5c2": {
+    "company": "Cohere",
+    "first_seen": "2026-12-14T02:19:01.145165+00:00",
+    "title": "Senior Internal Events Manager",
+    "url": "https://jobs.ashbyhq.com/cohere/8482aa72-ee61-4b6b-8b8b-a9bca856e5c2"
+  },
   "ashby:Cohere:854ce13b-5a63-4d19-99e7-756a6e8bb84b": {
     "company": "Cohere",
     "first_seen": "2026-08-28T14:14:09.570751+00:00",
@@ -27688,6 +27694,12 @@
     "first_seen": "2026-10-17T00:59:51.202749+00:00",
     "title": "Member of Technical Staff (Software Engineer, Enterprise Trust & Governance)",
     "url": "https://jobs.ashbyhq.com/perplexity/63785f62-07ac-4dc5-8f68-57779dddb1f3"
+  },
+  "ashby:Perplexity:63abf041-c7ba-4bd6-840c-1a4ac7925dee": {
+    "company": "Perplexity",
+    "first_seen": "2026-12-14T02:19:01.100532+00:00",
+    "title": "Member of Technical Staff (Application Security Engineer)",
+    "url": "https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee"
   },
   "ashby:Perplexity:656b4b2e-5670-411c-9091-f355983a92a0": {
     "company": "Perplexity",
@@ -85631,6 +85643,12 @@
     "title": "Senior Robotics Software Engineer, Air Vehicle Autonomy",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323447007?gh_jid=5323447007"
   },
+  "greenhouse:Anduril Industries:5323469007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-14T02:18:59.959787+00:00",
+    "title": "Senior Technical Program Manager",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323469007?gh_jid=5323469007"
+  },
   "greenhouse:Anduril Industries:5323472007": {
     "company": "Anduril Industries",
     "first_seen": "2026-12-11T04:04:47.243263+00:00",
@@ -96245,6 +96263,12 @@
     "title": "AI Success Architect",
     "url": "https://www.asana.com/jobs/apply/8350819?gh_jid=8350819"
   },
+  "greenhouse:Asana:8350821": {
+    "company": "Asana",
+    "first_seen": "2026-12-14T02:19:00.542524+00:00",
+    "title": "Customer Success Manager (Korean speaking)",
+    "url": "https://www.asana.com/jobs/apply/8350821?gh_jid=8350821"
+  },
   "greenhouse:Asana:8355820": {
     "company": "Asana",
     "first_seen": "2026-11-05T18:28:11.921695+00:00",
@@ -96394,6 +96418,12 @@
     "first_seen": "2026-12-05T04:02:13.508494+00:00",
     "title": "Enterprise Account Executive",
     "url": "https://www.asana.com/jobs/apply/8418174?gh_jid=8418174"
+  },
+  "greenhouse:Asana:8431829": {
+    "company": "Asana",
+    "first_seen": "2026-12-14T02:19:00.542543+00:00",
+    "title": "Enterprise Account Executive",
+    "url": "https://www.asana.com/jobs/apply/8431829?gh_jid=8431829"
   },
   "greenhouse:Asana:8439638": {
     "company": "Asana",
@@ -105466,6 +105496,12 @@
     "first_seen": "2026-12-12T03:55:36.882340+00:00",
     "title": "Sales Development Representative",
     "url": "https://boards.greenhouse.io/chime/jobs/8972273002?gh_jid=8972273002"
+  },
+  "greenhouse:Chime:8975326002": {
+    "company": "Chime",
+    "first_seen": "2026-12-14T02:18:59.178978+00:00",
+    "title": "Director, Operational & Technology Risk",
+    "url": "https://boards.greenhouse.io/chime/jobs/8975326002?gh_jid=8975326002"
   },
   "greenhouse:Chime:8975337002": {
     "company": "Chime",
@@ -115589,6 +115625,12 @@
     "title": "Sr. Forward Deployed Engineer",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8632188002"
   },
+  "greenhouse:Databricks:8632280002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-14T02:19:00.443233+00:00",
+    "title": "Sr. Director of Corporate Communications",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8632280002"
+  },
   "greenhouse:Databricks:8632282002": {
     "company": "Databricks",
     "first_seen": "2026-09-25T01:07:25.019705+00:00",
@@ -120574,6 +120616,12 @@
     "first_seen": "2026-12-10T11:00:44.744197+00:00",
     "title": "Sr. Director of Accenture Business Group - Americas",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979992002"
+  },
+  "greenhouse:Databricks:8980004002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-14T02:19:00.443213+00:00",
+    "title": "Director, Field Engineering \u2013 CustomerLake (AMER)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002"
   },
   "greenhouse:Databricks:8980913002": {
     "company": "Databricks",
@@ -206158,6 +206206,18 @@
     "first_seen": "2026-12-13T02:31:55.902386+00:00",
     "title": "Manager, Supply Chain - New Supercomputer Deployment",
     "url": "https://boards.greenhouse.io/spacex/jobs/8984555002?gh_jid=8984555002"
+  },
+  "greenhouse:SpaceX:8984557002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-14T02:18:59.529498+00:00",
+    "title": "Civil Engineer",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8984557002?gh_jid=8984557002"
+  },
+  "greenhouse:SpaceX:8984559002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-14T02:18:59.529519+00:00",
+    "title": "Sr. Civil Engineer",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8984559002?gh_jid=8984559002"
   },
   "greenhouse:Squarepoint Capital:1163559": {
     "company": "Squarepoint Capital",
