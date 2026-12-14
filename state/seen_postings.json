@@ -377,6 +377,12 @@
     "title": "Senior Manager, Financial Crime Compliance, Suspicious Activity Reporting",
     "url": "https://jobs.ashbyhq.com/airwallex/0c9f8b58-f582-422f-8a6a-023ea51c8a84"
   },
+  "ashby:Airwallex:0cac0f40-891f-4084-9808-4224e8301e2c": {
+    "company": "Airwallex",
+    "first_seen": "2026-12-14T10:25:20.306702+00:00",
+    "title": "Senior Software Engineer, GTPN",
+    "url": "https://jobs.ashbyhq.com/airwallex/0cac0f40-891f-4084-9808-4224e8301e2c"
+  },
   "ashby:Airwallex:0cb20e05-a11e-4006-80d5-f32b58dd2f2a": {
     "company": "Airwallex",
     "first_seen": "2026-11-09T21:16:46.516053+00:00",
@@ -2717,6 +2723,12 @@
     "title": "Senior Product Manager, Regulatory Reporting",
     "url": "https://jobs.ashbyhq.com/airwallex/63e23642-7e0c-4e6c-a993-184dc0f39c5e"
   },
+  "ashby:Airwallex:64293f4b-8714-4ee2-b688-71609595a8f0": {
+    "company": "Airwallex",
+    "first_seen": "2026-12-14T10:25:20.306722+00:00",
+    "title": "Software Engineer II, Spend",
+    "url": "https://jobs.ashbyhq.com/airwallex/64293f4b-8714-4ee2-b688-71609595a8f0"
+  },
   "ashby:Airwallex:645f8a8d-0cdd-4e35-b24f-4df41d9cce82": {
     "company": "Airwallex",
     "first_seen": "2026-11-12T18:41:00.065446+00:00",
@@ -3652,6 +3664,12 @@
     "first_seen": "2026-11-25T05:12:40.391797+00:00",
     "title": "Corporate Security Engineer",
     "url": "https://jobs.ashbyhq.com/airwallex/85153dd1-27d1-43c8-a06e-41b3ff33b02f"
+  },
+  "ashby:Airwallex:853ed8d6-9c57-46e7-b09f-a32022b6dbd3": {
+    "company": "Airwallex",
+    "first_seen": "2026-12-14T10:25:20.306719+00:00",
+    "title": "Senior Software Engineer, Developer Experience",
+    "url": "https://jobs.ashbyhq.com/airwallex/853ed8d6-9c57-46e7-b09f-a32022b6dbd3"
   },
   "ashby:Airwallex:854ab469-f1af-4b60-a673-9da94b54d68a": {
     "company": "Airwallex",
@@ -8656,6 +8674,12 @@
     "first_seen": "2026-10-14T01:34:27.988446+00:00",
     "title": "Senior Full-Stack Engineer, Cohere Dashboard",
     "url": "https://jobs.ashbyhq.com/cohere/7e0e08ed-4b12-4aaa-8dda-ad6292992061"
+  },
+  "ashby:Cohere:7ee4a779-dc7d-48ea-af81-0a8b0a79f1cd": {
+    "company": "Cohere",
+    "first_seen": "2026-12-14T10:25:19.709879+00:00",
+    "title": "Solutions Architect",
+    "url": "https://jobs.ashbyhq.com/cohere/7ee4a779-dc7d-48ea-af81-0a8b0a79f1cd"
   },
   "ashby:Cohere:80c4460f-21f8-4162-aa28-fd8ad294b715": {
     "company": "Cohere",
@@ -26333,6 +26357,12 @@
     "title": "RTL Design Engineer, Networking / NoC",
     "url": "https://jobs.ashbyhq.com/openai/ead83ff6-7a58-43dd-b7da-b85e7ddd679c"
   },
+  "ashby:OpenAI:eb0fb75f-82f0-4906-a815-c32f3d22ad95": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-14T10:25:19.579437+00:00",
+    "title": "Manager, Cyber - Applied AI Architect",
+    "url": "https://jobs.ashbyhq.com/openai/eb0fb75f-82f0-4906-a815-c32f3d22ad95"
+  },
   "ashby:OpenAI:eb112d35-cd7e-45a4-8633-5d7ade298a39": {
     "company": "OpenAI",
     "first_seen": "2026-10-22T01:10:21.662402+00:00",
@@ -26962,6 +26992,12 @@
     "first_seen": "2026-11-25T20:20:43.998172+00:00",
     "title": "Applied AI Architect, Large Enterprise",
     "url": "https://jobs.ashbyhq.com/openai/f9818cd7-66b3-4d68-a354-868ea1ce976e"
+  },
+  "ashby:OpenAI:f9c0b8a4-d62f-417d-9650-9cb36dd18ed2": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-14T10:25:19.579456+00:00",
+    "title": "Applied AI Architect, Cyber | Korea",
+    "url": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2"
   },
   "ashby:OpenAI:f9c64ecf-d52a-44f0-9d9f-99575ae80d7f": {
     "company": "OpenAI",
@@ -77171,6 +77207,12 @@
     "title": "Hardware Systems Integration Engineer",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5266146007?gh_jid=5266146007"
   },
+  "greenhouse:Anduril Industries:5266170007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-14T10:25:18.485534+00:00",
+    "title": "Manager, System Safety Engineering",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5266170007?gh_jid=5266170007"
+  },
   "greenhouse:Anduril Industries:5266201007": {
     "company": "Anduril Industries",
     "first_seen": "2026-10-15T01:11:43.659614+00:00",
@@ -94571,6 +94613,12 @@
     "title": "Data Center Mechanical Engineer",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008"
   },
+  "greenhouse:Anthropic:5508534008": {
+    "company": "Anthropic",
+    "first_seen": "2026-12-14T10:25:19.033771+00:00",
+    "title": "International Infrastructure Accounting",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508534008"
+  },
   "greenhouse:Anthropic:5508560008": {
     "company": "Anthropic",
     "first_seen": "2026-12-11T11:54:18.002405+00:00",
@@ -94588,6 +94636,18 @@
     "first_seen": "2026-12-12T03:55:37.944986+00:00",
     "title": "EHS Lead: LifeScience R&D Labs",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508906008"
+  },
+  "greenhouse:Anthropic:5509432008": {
+    "company": "Anthropic",
+    "first_seen": "2026-12-14T10:25:19.033756+00:00",
+    "title": "Cybersecurity Sales Specialist",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509432008"
+  },
+  "greenhouse:Anthropic:5509434008": {
+    "company": "Anthropic",
+    "first_seen": "2026-12-14T10:25:19.033767+00:00",
+    "title": "Cybersecurity Sales Specialist",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509434008"
   },
   "greenhouse:Asana:6174752": {
     "company": "Asana",
@@ -124775,6 +124835,12 @@
     "title": "L&D & Onboarding Partner",
     "url": "https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004"
   },
+  "greenhouse:Figma:6281612004": {
+    "company": "Figma",
+    "first_seen": "2026-12-14T10:25:19.039087+00:00",
+    "title": "Technical Support Engineer, Plugin & Apps (Bengaluru, India)",
+    "url": "https://boards.greenhouse.io/figma/jobs/6281612004?gh_jid=6281612004"
+  },
   "greenhouse:Figma:6282422004": {
     "company": "Figma",
     "first_seen": "2026-12-11T04:04:47.947367+00:00",
@@ -124804,6 +124870,12 @@
     "first_seen": "2026-12-10T01:14:58.782677+00:00",
     "title": "Solutions Consultant, Strategic",
     "url": "https://boards.greenhouse.io/figma/jobs/6284146004?gh_jid=6284146004"
+  },
+  "greenhouse:Figma:6288969004": {
+    "company": "Figma",
+    "first_seen": "2026-12-14T10:25:19.039083+00:00",
+    "title": "Senior Account Executive - Figma Weave (Tokyo, Japan)",
+    "url": "https://boards.greenhouse.io/figma/jobs/6288969004?gh_jid=6288969004"
   },
   "greenhouse:Flexport:5578487": {
     "company": "Flexport",
@@ -129515,6 +129587,12 @@
     "title": "Data Platform Operations Engineer \u2013 Performance",
     "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4826897101"
   },
+  "greenhouse:IMC Trading:4827292101": {
+    "company": "IMC Trading",
+    "first_seen": "2026-12-14T10:25:17.005659+00:00",
+    "title": "Marketing and Brand Lead",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4827292101"
+  },
   "greenhouse:IMC Trading:4829785101": {
     "company": "IMC Trading",
     "first_seen": "2026-08-14T15:46:34.031398+00:00",
@@ -130648,6 +130726,12 @@
     "first_seen": "2026-11-27T04:44:24.211292+00:00",
     "title": "Corporate Development Manager - Seoul",
     "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5051843101"
+  },
+  "greenhouse:IMC Trading:5054548101": {
+    "company": "IMC Trading",
+    "first_seen": "2026-12-14T10:25:17.005679+00:00",
+    "title": "PhD Sourcing Specialist",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5054548101"
   },
   "greenhouse:IMC Trading:5058661101": {
     "company": "IMC Trading",
@@ -136756,6 +136840,12 @@
     "first_seen": "2026-12-12T03:55:37.984159+00:00",
     "title": "Senior Software Engineer, iOS",
     "url": "https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002"
+  },
+  "greenhouse:Lyft:8982346002": {
+    "company": "Lyft",
+    "first_seen": "2026-12-14T10:25:19.077942+00:00",
+    "title": "Software Engineer, Risk - Accident Reporting",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002"
   },
   "greenhouse:Lyft:8984324002": {
     "company": "Lyft",
@@ -206015,6 +206105,12 @@
     "title": "Metallization Process Engineer, Solar Cells (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8981571002?gh_jid=8981571002"
   },
+  "greenhouse:SpaceX:8981618002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-14T10:25:18.063512+00:00",
+    "title": "Wet Etch Process Engineer, Solar Cells (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8981618002?gh_jid=8981618002"
+  },
   "greenhouse:SpaceX:8981705002": {
     "company": "SpaceX",
     "first_seen": "2026-12-11T04:04:46.718176+00:00",
@@ -215914,6 +216010,12 @@
     "first_seen": "2026-11-07T02:30:56.160086+00:00",
     "title": "Backend Engineer, Internationalisation",
     "url": "https://stripe.com/jobs/search?gh_jid=8353516"
+  },
+  "greenhouse:Stripe:8353947": {
+    "company": "Stripe",
+    "first_seen": "2026-12-14T10:25:19.009113+00:00",
+    "title": "Product Support Manager",
+    "url": "https://stripe.com/jobs/search?gh_jid=8353947"
   },
   "greenhouse:Stripe:8353949": {
     "company": "Stripe",
