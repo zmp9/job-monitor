@@ -17939,6 +17939,12 @@
     "title": "Customer Education, Content & Systems Operations Lead",
     "url": "https://jobs.ashbyhq.com/openai/2250b09d-f6fb-4ebc-9d27-dfd34d2ccbec"
   },
+  "ashby:OpenAI:2283bb05-5ed7-439f-88c9-4e0888bb8c71": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-16T10:03:38.247243+00:00",
+    "title": "Head of Korea Policy, Global Affairs",
+    "url": "https://jobs.ashbyhq.com/openai/2283bb05-5ed7-439f-88c9-4e0888bb8c71"
+  },
   "ashby:OpenAI:22997a8a-ff5c-4603-af6a-6b6ab6799179": {
     "company": "OpenAI",
     "first_seen": "2026-08-14T15:49:08.017224+00:00",
@@ -19420,6 +19426,12 @@
     "first_seen": "2026-08-14T15:49:08.016257+00:00",
     "title": "Software Engineer, Platform Systems",
     "url": "https://jobs.ashbyhq.com/openai/4349f80b-3518-4e4d-b9eb-3e5e9b490cc7"
+  },
+  "ashby:OpenAI:435a8ae6-a435-488f-9a48-c160a00a3b2d": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-16T10:03:38.247235+00:00",
+    "title": "Child Safety Manager",
+    "url": "https://jobs.ashbyhq.com/openai/435a8ae6-a435-488f-9a48-c160a00a3b2d"
   },
   "ashby:OpenAI:43ba8b53-4643-4544-bb21-f13efe99e0a0": {
     "company": "OpenAI",
@@ -36767,6 +36779,12 @@
     "title": "Enterprise Sales Leader",
     "url": "https://jobs.ashbyhq.com/sierra/3795f221-3cdf-4022-96cf-17d1e13acbb5"
   },
+  "ashby:Sierra:3866e100-fade-4d29-bc54-8f2782447768": {
+    "company": "Sierra",
+    "first_seen": "2026-12-16T10:03:38.521907+00:00",
+    "title": "Regional VP, Sales",
+    "url": "https://jobs.ashbyhq.com/Sierra/3866e100-fade-4d29-bc54-8f2782447768"
+  },
   "ashby:Sierra:38f06024-4ee9-47d6-a36f-f2791ac1e412": {
     "company": "Sierra",
     "first_seen": "2026-08-28T14:14:09.843268+00:00",
@@ -39839,6 +39857,12 @@
     "title": "Software Engineer Intern AI/ML - Warsaw (2027)",
     "url": "https://jobs.ashbyhq.com/snowflake/418a8f32-1658-47d9-9450-ed3a6e947215"
   },
+  "ashby:Snowflake:41d2a8ca-5bcc-4e83-9076-f5cf7473da67": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-16T10:03:38.625003+00:00",
+    "title": "Cloud DevOps Engineer",
+    "url": "https://jobs.ashbyhq.com/snowflake/41d2a8ca-5bcc-4e83-9076-f5cf7473da67"
+  },
   "ashby:Snowflake:41e65c6c-a01e-4f40-af14-ae75d3b95e27": {
     "company": "Snowflake",
     "first_seen": "2026-08-28T14:14:09.998855+00:00",
@@ -39892,6 +39916,12 @@
     "first_seen": "2026-08-28T14:14:09.998834+00:00",
     "title": "Solutions Architect",
     "url": "https://jobs.ashbyhq.com/snowflake/440ec976-a307-4575-abab-554aef8151a4"
+  },
+  "ashby:Snowflake:4458a3a8-1ccf-49a4-8887-cebd537151ec": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-16T10:03:38.624999+00:00",
+    "title": "Senior Cloud Infrastructure Engineer",
+    "url": "https://jobs.ashbyhq.com/snowflake/4458a3a8-1ccf-49a4-8887-cebd537151ec"
   },
   "ashby:Snowflake:44a8bfd1-593c-4024-8745-a01cca587cb6": {
     "company": "Snowflake",
@@ -61469,6 +61499,12 @@
     "title": "Senior Product Quality Engineer",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5177039007?gh_jid=5177039007"
   },
+  "greenhouse:Anduril Industries:5177085007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-16T10:03:37.523981+00:00",
+    "title": "Senior Radar Engineer- Software/Algorithms",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5177085007?gh_jid=5177085007"
+  },
   "greenhouse:Anduril Industries:5177195007": {
     "company": "Anduril Industries",
     "first_seen": "2026-09-24T15:41:19.559256+00:00",
@@ -68824,6 +68860,12 @@
     "first_seen": "2026-08-27T20:55:14.345659+00:00",
     "title": "Lead Security Engineer, GRC",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5222663007?gh_jid=5222663007"
+  },
+  "greenhouse:Anduril Industries:5222676007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-16T10:03:37.523984+00:00",
+    "title": "Staff Global Sourcing Manager, International Supply Chain Strategy",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5222676007?gh_jid=5222676007"
   },
   "greenhouse:Anduril Industries:5222695007": {
     "company": "Anduril Industries",
@@ -87154,6 +87196,12 @@
     "first_seen": "2026-12-16T04:55:29.407176+00:00",
     "title": "Manufacturing Engineer, Radar Systems",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328219007?gh_jid=5328219007"
+  },
+  "greenhouse:Anduril Industries:5328223007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-16T10:03:37.523963+00:00",
+    "title": "Senior Production Software Engineer, Radar Systems",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5328223007?gh_jid=5328223007"
   },
   "greenhouse:Anthropic:4017331008": {
     "company": "Anthropic",
@@ -129214,6 +129262,12 @@
     "first_seen": "2026-12-16T04:55:29.841292+00:00",
     "title": "Senior Ocean Procurement Manager, ISC",
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8491306"
+  },
+  "greenhouse:Flexport:8492621": {
+    "company": "Flexport",
+    "first_seen": "2026-12-16T10:03:37.906299+00:00",
+    "title": "Senior Associate, Account Management",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8492621"
   },
   "greenhouse:Gusto:6625049": {
     "company": "Gusto",
