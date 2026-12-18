@@ -1343,6 +1343,12 @@
     "title": "Bilingual Account Executive, SME & Growth",
     "url": "https://jobs.ashbyhq.com/airwallex/2ce410bf-9236-4d2d-861e-3afffe591891"
   },
+  "ashby:Airwallex:2cff9191-b1c3-4252-b3d4-d024efb43a4a": {
+    "company": "Airwallex",
+    "first_seen": "2026-12-18T16:35:47.102481+00:00",
+    "title": "Senior Manager, AI Strategy",
+    "url": "https://jobs.ashbyhq.com/airwallex/2cff9191-b1c3-4252-b3d4-d024efb43a4a"
+  },
   "ashby:Airwallex:2d3255fd-260e-4b7b-9d2b-c4588bae4e3b": {
     "company": "Airwallex",
     "first_seen": "2026-08-28T14:14:10.301849+00:00",
@@ -18425,6 +18431,12 @@
     "title": "Senior Counsel, AI & Product Compliance",
     "url": "https://jobs.ashbyhq.com/openai/2afc5695-a2f8-4832-bf66-a2ca5f0615dc"
   },
+  "ashby:OpenAI:2b03dcd0-e75e-4212-ab2e-f00e024049af": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-18T16:35:46.557586+00:00",
+    "title": "Strategic Sourcing Manager \u2013 ASICs",
+    "url": "https://jobs.ashbyhq.com/openai/2b03dcd0-e75e-4212-ab2e-f00e024049af"
+  },
   "ashby:OpenAI:2b148425-b807-46a5-97e1-fae307aacb80": {
     "company": "OpenAI",
     "first_seen": "2026-08-14T15:49:08.017177+00:00",
@@ -20255,6 +20267,12 @@
     "title": "Product Communications Lead, Business",
     "url": "https://jobs.ashbyhq.com/openai/54d56768-ba4b-4e57-8e3d-6eacd3e88a42"
   },
+  "ashby:OpenAI:54d62cf0-405f-4436-9400-dccf783a8673": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-18T16:35:46.557614+00:00",
+    "title": "Value Engineer, APAC",
+    "url": "https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673"
+  },
   "ashby:OpenAI:550d0123-238c-4ad8-aaee-ea4a5a484639": {
     "company": "OpenAI",
     "first_seen": "2026-08-14T15:49:08.016614+00:00",
@@ -20614,6 +20632,12 @@
     "first_seen": "2026-08-14T15:49:08.015872+00:00",
     "title": "Manager, Forward Deployed Engineering",
     "url": "https://jobs.ashbyhq.com/openai/5bbc43df-558a-4e4b-a0cf-83f185c664d7"
+  },
+  "ashby:OpenAI:5bc13791-4083-4ad9-98a3-db868876ddec": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-18T16:35:46.557621+00:00",
+    "title": "Technical Program Manager, AI for Chip Design",
+    "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec"
   },
   "ashby:OpenAI:5bc79fde-2f1d-4bb2-8186-4a700ecff37c": {
     "company": "OpenAI",
@@ -23225,6 +23249,12 @@
     "title": "Events Designer, Business Marketing",
     "url": "https://jobs.ashbyhq.com/openai/9711a982-851c-4f55-a5ae-080ea4bad520"
   },
+  "ashby:OpenAI:97295baa-ca7e-4650-bffb-cf18bd74b9a8": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-18T16:35:46.557608+00:00",
+    "title": "Strategic Sourcing Manager \u2013 EDA, Third-Party IP, and Emulation",
+    "url": "https://jobs.ashbyhq.com/openai/97295baa-ca7e-4650-bffb-cf18bd74b9a8"
+  },
   "ashby:OpenAI:972ad402-3747-41d3-8407-51ac6178aa9c": {
     "company": "OpenAI",
     "first_seen": "2026-11-23T22:25:13.886786+00:00",
@@ -23518,6 +23548,12 @@
     "first_seen": "2026-08-14T15:49:08.015965+00:00",
     "title": "Prototyping Lab Technician, Robotics",
     "url": "https://jobs.ashbyhq.com/openai/9ba938cb-f0c3-4e01-a8ea-1019a8175201"
+  },
+  "ashby:OpenAI:9bd42fb4-5017-410e-bb3f-7b1e4636cdfb": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-18T16:35:46.557622+00:00",
+    "title": "Applied AI Engineer, Plugins",
+    "url": "https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb"
   },
   "ashby:OpenAI:9bfc3ebf-c154-4037-8fef-900d3a49ec89": {
     "company": "OpenAI",
@@ -23866,6 +23902,12 @@
     "first_seen": "2026-08-14T15:49:08.017337+00:00",
     "title": "Forward Deployed Engineer (FDE), Healthcare - Seattle",
     "url": "https://jobs.ashbyhq.com/openai/a4332746-163e-4506-b62a-90758fb7a950"
+  },
+  "ashby:OpenAI:a433a2d5-dda5-434f-aae2-4675a90a0d3f": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-18T16:35:46.557619+00:00",
+    "title": "Technical Program Manager, AI Infrastructure & Software Optimization",
+    "url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f"
   },
   "ashby:OpenAI:a4453a40-6853-4361-a7c0-99accafae797": {
     "company": "OpenAI",
@@ -25091,6 +25133,12 @@
     "title": "Business Systems Lead, Procure-to-Pay",
     "url": "https://jobs.ashbyhq.com/openai/c0e1f65b-4731-48b3-ac60-93a269266494"
   },
+  "ashby:OpenAI:c0e5a9ff-f9ed-4809-a2d4-212f77d4f016": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-18T16:35:46.557611+00:00",
+    "title": "Solutions Engineer, Ads Solutions",
+    "url": "https://jobs.ashbyhq.com/openai/c0e5a9ff-f9ed-4809-a2d4-212f77d4f016"
+  },
   "ashby:OpenAI:c0f0136e-f4e7-43ca-b3d5-4d7aee5eed7f": {
     "company": "OpenAI",
     "first_seen": "2026-09-02T00:47:33.538845+00:00",
@@ -25745,6 +25793,12 @@
     "title": "ISV Partnerships Lead",
     "url": "https://jobs.ashbyhq.com/openai/cd3f8166-9f07-4d1b-944d-a4a6593a196a"
   },
+  "ashby:OpenAI:cd843946-276d-47ef-a188-f33266c64955": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-18T16:35:46.557613+00:00",
+    "title": "Executive Recruiter, APAC & Japan",
+    "url": "https://jobs.ashbyhq.com/openai/cd843946-276d-47ef-a188-f33266c64955"
+  },
   "ashby:OpenAI:cda6eab0-edab-4dfc-8923-40ca3b0928b5": {
     "company": "OpenAI",
     "first_seen": "2026-11-06T03:04:18.134567+00:00",
@@ -26020,6 +26074,12 @@
     "first_seen": "2026-08-14T15:49:08.016234+00:00",
     "title": "Support Vendor Manager",
     "url": "https://jobs.ashbyhq.com/openai/d4084bb6-f9fa-46df-87ef-da6caed88455"
+  },
+  "ashby:OpenAI:d40e865d-d400-4ff6-a0d1-4b621689723a": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-18T16:35:46.557616+00:00",
+    "title": "Analog Design Engineer, AI for Chip Design",
+    "url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a"
   },
   "ashby:OpenAI:d44d9fac-3a9f-4731-a4fc-7a6759ddb427": {
     "company": "OpenAI",
@@ -26896,6 +26956,12 @@
     "first_seen": "2026-11-03T03:49:32.666270+00:00",
     "title": "Senior Counsel, Trademark",
     "url": "https://jobs.ashbyhq.com/openai/e74c8ec3-3317-4fea-bb66-703dc2d55a51"
+  },
+  "ashby:OpenAI:e7562d50-063b-498e-a834-a8ff067e3b3e": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-18T16:35:46.557618+00:00",
+    "title": "Workday Integrations Engineer",
+    "url": "https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e"
   },
   "ashby:OpenAI:e7594296-a38b-43a1-b4f8-01253a3b7732": {
     "company": "OpenAI",
@@ -29093,6 +29159,12 @@
     "title": "Program Manager, Onboarding & Learning",
     "url": "https://jobs.ashbyhq.com/Perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c"
   },
+  "ashby:Perplexity:cb38c5e7-b3ec-449c-ab4b-b749cc735863": {
+    "company": "Perplexity",
+    "first_seen": "2026-12-18T16:35:46.621690+00:00",
+    "title": "Sr. Technical Recruiter",
+    "url": "https://jobs.ashbyhq.com/Perplexity/cb38c5e7-b3ec-449c-ab4b-b749cc735863"
+  },
   "ashby:Perplexity:cc22684f-b419-4ab8-8aa0-b4a393d3beb9": {
     "company": "Perplexity",
     "first_seen": "2026-10-25T00:45:58.505052+00:00",
@@ -30929,6 +31001,12 @@
     "title": "Senior Data Scientist - Network Value",
     "url": "https://jobs.ashbyhq.com/plaid/fe492bdf-699c-4d70-97e3-4fb9d69b1287"
   },
+  "ashby:Plaid:fe58a130-5893-48fe-9557-663e0753f6a7": {
+    "company": "Plaid",
+    "first_seen": "2026-12-18T16:35:45.339793+00:00",
+    "title": "Data Engineer",
+    "url": "https://jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7"
+  },
   "ashby:Plaid:fe9fab1a-5d42-455d-88d3-908214291927": {
     "company": "Plaid",
     "first_seen": "2026-11-14T02:53:28.552344+00:00",
@@ -32098,6 +32176,12 @@
     "first_seen": "2026-11-13T03:06:33.976747+00:00",
     "title": "CSM, Mid-Market | Lifecycle",
     "url": "https://jobs.ashbyhq.com/ramp/498d0fa0-d6e2-4755-9004-736dcae47d81"
+  },
+  "ashby:Ramp:4ab7e941-5a47-45d5-8d7f-976d7d75389a": {
+    "company": "Ramp",
+    "first_seen": "2026-12-18T16:35:45.297890+00:00",
+    "title": "Lead Creative Producer, Product Launches",
+    "url": "https://jobs.ashbyhq.com/ramp/4ab7e941-5a47-45d5-8d7f-976d7d75389a"
   },
   "ashby:Ramp:4b3063cb-bb07-40d5-93d3-b7ce556f96e8": {
     "company": "Ramp",
@@ -39521,6 +39605,12 @@
     "title": "Senior Software Engineer - Observability",
     "url": "https://jobs.ashbyhq.com/snowflake/1ed263be-f6d1-41fb-8cd7-fc99112c2ca1"
   },
+  "ashby:Snowflake:1f1eeeed-ac1d-42c7-a2d8-a8836a8945df": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-18T16:35:46.957284+00:00",
+    "title": "Enterprise Account Executive",
+    "url": "https://jobs.ashbyhq.com/snowflake/1f1eeeed-ac1d-42c7-a2d8-a8836a8945df"
+  },
   "ashby:Snowflake:1f6848bd-6899-4b11-b530-30de2865f314": {
     "company": "Snowflake",
     "first_seen": "2026-08-28T14:14:09.998848+00:00",
@@ -39653,6 +39743,12 @@
     "title": "Senior Solution Engineer, Retail & Consumer Goods",
     "url": "https://jobs.ashbyhq.com/snowflake/23e604d6-991a-49f8-8ab3-44966a5e131a"
   },
+  "ashby:Snowflake:2486b423-5e68-49b0-b07c-50d0942ad1c3": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-18T16:35:46.957287+00:00",
+    "title": "Principal Services Solutions Manager",
+    "url": "https://jobs.ashbyhq.com/snowflake/2486b423-5e68-49b0-b07c-50d0942ad1c3"
+  },
   "ashby:Snowflake:24d53deb-4c56-460e-a3d1-ef302aab7938": {
     "company": "Snowflake",
     "first_seen": "2026-08-28T14:14:09.999368+00:00",
@@ -39670,6 +39766,12 @@
     "first_seen": "2026-10-15T01:11:44.592357+00:00",
     "title": "Director, Field Sales Operations",
     "url": "https://jobs.ashbyhq.com/snowflake/2513a03f-7e67-4358-a48b-330ad1644a3f"
+  },
+  "ashby:Snowflake:2518cce7-95de-45f3-9c12-f01aa7ecb45a": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-18T16:35:46.957263+00:00",
+    "title": "Senior Manager, Technical Account Management",
+    "url": "https://jobs.ashbyhq.com/snowflake/2518cce7-95de-45f3-9c12-f01aa7ecb45a"
   },
   "ashby:Snowflake:25e763a6-e66a-4f65-9b71-9e12a2c2b588": {
     "company": "Snowflake",
@@ -41783,6 +41885,12 @@
     "title": "Senior Product Marketing Manager Interoperable Lakehouse",
     "url": "https://jobs.ashbyhq.com/snowflake/83614d9d-daa6-4a1e-b18e-b02ef6c5a84c"
   },
+  "ashby:Snowflake:8378433e-9070-43f5-a48c-227bae59c3c1": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-18T16:35:46.957289+00:00",
+    "title": "Manager, Solution Engineering",
+    "url": "https://jobs.ashbyhq.com/snowflake/8378433e-9070-43f5-a48c-227bae59c3c1"
+  },
   "ashby:Snowflake:83f7f33a-9c74-459a-a324-b2dea2e709dd": {
     "company": "Snowflake",
     "first_seen": "2026-08-28T14:14:09.999667+00:00",
@@ -42724,6 +42832,12 @@
     "first_seen": "2026-08-28T14:14:09.999409+00:00",
     "title": "Senior Product Marketing Engineer",
     "url": "https://jobs.ashbyhq.com/snowflake/ab43c4b4-49d0-4f15-b970-ecfc561ee145"
+  },
+  "ashby:Snowflake:ab750f26-0ea6-4cd3-890a-2a653525dcb3": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-18T16:35:46.957288+00:00",
+    "title": "Principal Solution Engineer, Public Sector",
+    "url": "https://jobs.ashbyhq.com/snowflake/ab750f26-0ea6-4cd3-890a-2a653525dcb3"
   },
   "ashby:Snowflake:ac1ccf75-4e70-4b9f-97f3-c753be92b5d2": {
     "company": "Snowflake",
@@ -49685,6 +49799,12 @@
     "title": "Administrative Assistant IV",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8224082003"
   },
+  "greenhouse:Affirm:8227076003": {
+    "company": "Affirm",
+    "first_seen": "2026-12-18T16:35:45.141280+00:00",
+    "title": "Security Risk Management Lead (Security Risk & Compliance)",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8227076003"
+  },
   "greenhouse:Affirm:8227155003": {
     "company": "Affirm",
     "first_seen": "2026-12-12T03:55:36.817532+00:00",
@@ -51857,6 +51977,12 @@
     "title": "Financial Reporting Director",
     "url": "https://www.alixpartners.com/careers/8220929003?gh_jid=8220929003"
   },
+  "greenhouse:AlixPartners:8221107003": {
+    "company": "AlixPartners",
+    "first_seen": "2026-12-18T16:35:44.478160+00:00",
+    "title": "Private Equity / Mergers & Acquisitions - Director",
+    "url": "https://www.alixpartners.com/careers/8221107003?gh_jid=8221107003"
+  },
   "greenhouse:AlixPartners:8221228003": {
     "company": "AlixPartners",
     "first_seen": "2026-12-03T21:58:36.256527+00:00",
@@ -51958,6 +52084,18 @@
     "first_seen": "2026-12-16T04:55:28.036272+00:00",
     "title": "Tax Manager - EMEA",
     "url": "https://www.alixpartners.com/careers/8236384003?gh_jid=8236384003"
+  },
+  "greenhouse:AlixPartners:8238473003": {
+    "company": "AlixPartners",
+    "first_seen": "2026-12-18T16:35:44.478162+00:00",
+    "title": "Retail Fashion- Management Consultant",
+    "url": "https://www.alixpartners.com/careers/8238473003?gh_jid=8238473003"
+  },
+  "greenhouse:AlixPartners:8238704003": {
+    "company": "AlixPartners",
+    "first_seen": "2026-12-18T16:35:44.478136+00:00",
+    "title": "Disputes & Valuations Director",
+    "url": "https://www.alixpartners.com/careers/8238704003?gh_jid=8238704003"
   },
   "greenhouse:Anduril Industries:4159543007": {
     "company": "Anduril Industries",
@@ -87455,6 +87593,12 @@
     "title": "Diagnostic and Repair Technician",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5324454007?gh_jid=5324454007"
   },
+  "greenhouse:Anduril Industries:5324501007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-18T16:35:45.785033+00:00",
+    "title": "Master Production Scheduler",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5324501007?gh_jid=5324501007"
+  },
   "greenhouse:Anduril Industries:5324605007": {
     "company": "Anduril Industries",
     "first_seen": "2026-12-12T03:55:37.485544+00:00",
@@ -87646,6 +87790,12 @@
     "first_seen": "2026-12-17T02:58:29.362870+00:00",
     "title": "Technical Program Manager, Engineering Automation Product",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326482007?gh_jid=5326482007"
+  },
+  "greenhouse:Anduril Industries:5326492007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-18T16:35:45.785011+00:00",
+    "title": "Commercial Manager",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5326492007?gh_jid=5326492007"
   },
   "greenhouse:Anduril Industries:5326514007": {
     "company": "Anduril Industries",
@@ -88385,6 +88535,12 @@
     "title": "Legal Counsel, Construction",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330268007?gh_jid=5330268007"
   },
+  "greenhouse:Anduril Industries:5330295007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-18T16:35:45.785035+00:00",
+    "title": "Senior Business Process Engineer, Business Process & Procedures",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330295007?gh_jid=5330295007"
+  },
   "greenhouse:Anduril Industries:5330322007": {
     "company": "Anduril Industries",
     "first_seen": "2026-12-18T01:55:39.507477+00:00",
@@ -88421,11 +88577,47 @@
     "title": "Director of Compensation Partners",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330556007?gh_jid=5330556007"
   },
+  "greenhouse:Anduril Industries:5330587007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-18T16:35:45.785029+00:00",
+    "title": "Financial Accountant",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330587007?gh_jid=5330587007"
+  },
   "greenhouse:Anduril Industries:5330591007": {
     "company": "Anduril Industries",
     "first_seen": "2026-12-18T01:55:39.507494+00:00",
     "title": "Quality Engineer, Radar Systems",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330591007?gh_jid=5330591007"
+  },
+  "greenhouse:Anduril Industries:5330842007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-18T16:35:45.785032+00:00",
+    "title": "Global Trade Operations Regional Manager, APAC",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330842007?gh_jid=5330842007"
+  },
+  "greenhouse:Anduril Industries:5331130007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-18T16:35:45.785040+00:00",
+    "title": "Supplier Industrialization Engineering, Electronics, Sentry",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331130007?gh_jid=5331130007"
+  },
+  "greenhouse:Anduril Industries:5331131007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-18T16:35:45.785037+00:00",
+    "title": "Senior Supplier Industrialization Engineering, Mechanical, Sentry",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331131007?gh_jid=5331131007"
+  },
+  "greenhouse:Anduril Industries:5331134007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-18T16:35:45.785039+00:00",
+    "title": "Senior Supplier Industrialization Engineering, Mechanical, Sentry",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331134007?gh_jid=5331134007"
+  },
+  "greenhouse:Anduril Industries:5331142007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-18T16:35:45.785042+00:00",
+    "title": "Weapons Integration Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5331142007?gh_jid=5331142007"
   },
   "greenhouse:Anthropic:4017331008": {
     "company": "Anthropic",
@@ -97205,6 +97397,18 @@
     "title": "Legal Operations Engineer",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510279008"
   },
+  "greenhouse:Anthropic:5510545008": {
+    "company": "Anthropic",
+    "first_seen": "2026-12-18T16:35:46.163166+00:00",
+    "title": "Infrastructure Capex Accounting",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510545008"
+  },
+  "greenhouse:Anthropic:5510700008": {
+    "company": "Anthropic",
+    "first_seen": "2026-12-18T16:35:46.163178+00:00",
+    "title": "Infrastructure Supply Chain Accounting",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510700008"
+  },
   "greenhouse:Anthropic:5510744008": {
     "company": "Anthropic",
     "first_seen": "2026-12-15T08:12:45.685881+00:00",
@@ -99179,6 +99383,12 @@
     "title": "Senior Product Designer, Platform (Integrations & Permissions)",
     "url": "https://www.asana.com/jobs/apply/8415618?gh_jid=8415618"
   },
+  "greenhouse:Asana:8418067": {
+    "company": "Asana",
+    "first_seen": "2026-12-18T16:35:46.198944+00:00",
+    "title": "Lead Salesforce Developer, CX Systems",
+    "url": "https://www.asana.com/jobs/apply/8418067?gh_jid=8418067"
+  },
   "greenhouse:Asana:8418131": {
     "company": "Asana",
     "first_seen": "2026-12-03T21:58:38.230088+00:00",
@@ -101044,6 +101254,12 @@
     "first_seen": "2026-12-10T01:14:58.225198+00:00",
     "title": "Senior IT Systems Engineer",
     "url": "https://job-boards.greenhouse.io/astranis/jobs/4734821006"
+  },
+  "greenhouse:Astranis:4737314006": {
+    "company": "Astranis",
+    "first_seen": "2026-12-18T16:35:45.613159+00:00",
+    "title": "PCBA Associate Manufacturing Engineer (Winter 2027)",
+    "url": "https://job-boards.greenhouse.io/astranis/jobs/4737314006"
   },
   "greenhouse:Betterment:6209414": {
     "company": "Betterment",
@@ -113639,6 +113855,12 @@
     "title": "Discover DRW Trading",
     "url": "https://job-boards.greenhouse.io/drweng/jobs/8474234"
   },
+  "greenhouse:DRW:8476101": {
+    "company": "DRW",
+    "first_seen": "2026-12-18T16:35:44.605165+00:00",
+    "title": "HPC Solutions Engineer",
+    "url": "https://job-boards.greenhouse.io/drweng/jobs/8476101"
+  },
   "greenhouse:DRW:8476610": {
     "company": "DRW",
     "first_seen": "2026-12-12T03:55:36.177696+00:00",
@@ -113680,6 +113902,12 @@
     "first_seen": "2026-12-16T04:55:28.170406+00:00",
     "title": "HPC Solutions Engineer - Enterprise Infrastructure",
     "url": "https://job-boards.greenhouse.io/drweng/jobs/8488767"
+  },
+  "greenhouse:DRW:8497710": {
+    "company": "DRW",
+    "first_seen": "2026-12-18T16:35:44.605179+00:00",
+    "title": "Risk Analyst - Risk Management",
+    "url": "https://job-boards.greenhouse.io/drweng/jobs/8497710"
   },
   "greenhouse:DRW:981628": {
     "company": "DRW",
@@ -120706,6 +120934,12 @@
     "first_seen": "2026-10-07T02:01:26.364261+00:00",
     "title": "Sr. Solutions Architect",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8782816002"
+  },
+  "greenhouse:Databricks:8783416002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-18T16:35:46.123630+00:00",
+    "title": "Specialist Solutions Architect - Data Engineering & Warehousing",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002"
   },
   "greenhouse:Databricks:8783420002": {
     "company": "Databricks",
@@ -128195,6 +128429,18 @@
     "title": "International Communications Manager (London, United Kingdom)",
     "url": "https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004"
   },
+  "greenhouse:Figma:6295398004": {
+    "company": "Figma",
+    "first_seen": "2026-12-18T16:35:46.167184+00:00",
+    "title": "Sales Operations Manager (London, United Kingdom)",
+    "url": "https://boards.greenhouse.io/figma/jobs/6295398004?gh_jid=6295398004"
+  },
+  "greenhouse:Figma:6298084004": {
+    "company": "Figma",
+    "first_seen": "2026-12-18T16:35:46.167187+00:00",
+    "title": "Technical Program Manager, Business Systems",
+    "url": "https://boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004"
+  },
   "greenhouse:Flexport:5578487": {
     "company": "Flexport",
     "first_seen": "2026-08-14T15:48:36.370404+00:00",
@@ -132274,6 +132520,12 @@
     "first_seen": "2026-12-08T00:16:36.937225+00:00",
     "title": "Senior Recruiter, Product + Data",
     "url": "https://job-boards.greenhouse.io/gusto/jobs/8319106"
+  },
+  "greenhouse:Gusto:8325629": {
+    "company": "Gusto",
+    "first_seen": "2026-12-18T16:35:46.203695+00:00",
+    "title": "GPro Expansion Sales Manager",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8325629"
   },
   "greenhouse:Gusto:8329271": {
     "company": "Gusto",
@@ -147827,6 +148079,12 @@
     "title": "User Access Certification Analyst",
     "url": "https://boards.greenhouse.io/point72/jobs/8985354002?gh_jid=8985354002"
   },
+  "greenhouse:Point72:8987317002": {
+    "company": "Point72",
+    "first_seen": "2026-12-18T16:35:44.574191+00:00",
+    "title": "Windows Support Engineer",
+    "url": "https://boards.greenhouse.io/point72/jobs/8987317002?gh_jid=8987317002"
+  },
   "greenhouse:Point72:8989629002": {
     "company": "Point72",
     "first_seen": "2026-12-17T02:58:27.848013+00:00",
@@ -150346,6 +150604,12 @@
     "first_seen": "2026-12-17T17:02:02.929799+00:00",
     "title": "Revenue Strategy & Operations Lead",
     "url": "https://job-boards.greenhouse.io/reddit/jobs/8498140"
+  },
+  "greenhouse:Reddit:8500842": {
+    "company": "Reddit",
+    "first_seen": "2026-12-18T16:35:46.192986+00:00",
+    "title": "Trust & Safety Policy - Senior User Rights Policy Senior Specialist (IE)",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/8500842"
   },
   "greenhouse:Relativity Space:7196730002": {
     "company": "Relativity Space",
@@ -155489,6 +155753,12 @@
     "title": "Senior Materials & Processes Engineer, Stage",
     "url": "https://boards.greenhouse.io/relativity/jobs/8990971002?gh_jid=8990971002"
   },
+  "greenhouse:Relativity Space:8991945002": {
+    "company": "Relativity Space",
+    "first_seen": "2026-12-18T16:35:47.109895+00:00",
+    "title": "Avionics Test Automation Engineer I",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8991945002?gh_jid=8991945002"
+  },
   "greenhouse:Robinhood:4738660": {
     "company": "Robinhood",
     "first_seen": "2026-08-14T15:46:43.194879+00:00",
@@ -158350,6 +158620,12 @@
     "first_seen": "2026-12-15T08:12:44.618628+00:00",
     "title": "Fraud Investigator",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8477226?t=gh_src=&gh_jid=8477226"
+  },
+  "greenhouse:Robinhood:8477277": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-18T16:35:44.994522+00:00",
+    "title": "Workplace Operations Specialist",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8477277?t=gh_src=&gh_jid=8477277"
   },
   "greenhouse:Robinhood:8477674": {
     "company": "Robinhood",
@@ -167459,6 +167735,12 @@
     "title": "Senior Quality Technician",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238024003"
   },
+  "greenhouse:Rocket Lab:8238033003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-18T16:35:45.554979+00:00",
+    "title": "Inventory Coordinator II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238033003"
+  },
   "greenhouse:Rocket Lab:8238145003": {
     "company": "Rocket Lab",
     "first_seen": "2026-12-18T01:55:39.155021+00:00",
@@ -167482,6 +167764,18 @@
     "first_seen": "2026-12-18T01:55:39.155018+00:00",
     "title": "Senior Spacecraft Operations Engineer I",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238322003"
+  },
+  "greenhouse:Rocket Lab:8238616003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-18T16:35:45.554995+00:00",
+    "title": "Test Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238616003"
+  },
+  "greenhouse:Rocket Lab:8238645003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-18T16:35:45.554993+00:00",
+    "title": "Test Engineer I",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8238645003"
   },
   "greenhouse:Samsara:5868615": {
     "company": "Samsara",
@@ -210689,6 +210983,12 @@
     "title": "Electrical Engineer, Hardware Reliability (Starship Avionics)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8980051002?gh_jid=8980051002"
   },
+  "greenhouse:SpaceX:8980069002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-18T16:35:45.461112+00:00",
+    "title": "Sr. Technical Account Manager (Supercompute)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8980069002?gh_jid=8980069002"
+  },
   "greenhouse:SpaceX:8980073002": {
     "company": "SpaceX",
     "first_seen": "2026-12-10T11:00:43.690641+00:00",
@@ -211240,6 +211540,12 @@
     "first_seen": "2026-12-13T02:31:55.902411+00:00",
     "title": "Supervisor, Environmental Health & Safety",
     "url": "https://boards.greenhouse.io/spacex/jobs/8982383002?gh_jid=8982383002"
+  },
+  "greenhouse:SpaceX:8982389002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-18T16:35:45.461116+00:00",
+    "title": "Supplier Development Engineer, PCBA (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8982389002?gh_jid=8982389002"
   },
   "greenhouse:SpaceX:8982836002": {
     "company": "SpaceX",
@@ -211979,6 +212285,12 @@
     "title": "Mechanical Engineer, Infrastructure (Palo Alto)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8987889002?gh_jid=8987889002"
   },
+  "greenhouse:SpaceX:8987895002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-18T16:35:45.461114+00:00",
+    "title": "Supplier Development Engineer, Harnessing (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8987895002?gh_jid=8987895002"
+  },
   "greenhouse:SpaceX:8988314002": {
     "company": "SpaceX",
     "first_seen": "2026-12-17T17:02:01.756609+00:00",
@@ -212585,6 +212897,12 @@
     "title": "Supervisor, Field Sales (Starlink) - East",
     "url": "https://boards.greenhouse.io/spacex/jobs/8990065002?gh_jid=8990065002"
   },
+  "greenhouse:SpaceX:8990066002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-18T16:35:45.461106+00:00",
+    "title": "Lead Electrical Engineer (Power Plant)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8990066002?gh_jid=8990066002"
+  },
   "greenhouse:SpaceX:8990068002": {
     "company": "SpaceX",
     "first_seen": "2026-12-17T17:02:01.756646+00:00",
@@ -212675,6 +212993,12 @@
     "title": "Supervisor, Field Sales (Starlink) - East",
     "url": "https://boards.greenhouse.io/spacex/jobs/8990111002?gh_jid=8990111002"
   },
+  "greenhouse:SpaceX:8990454002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-18T16:35:45.461108+00:00",
+    "title": "Manager, Engineering (Power Generation & Utilities)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8990454002?gh_jid=8990454002"
+  },
   "greenhouse:SpaceX:8990529002": {
     "company": "SpaceX",
     "first_seen": "2026-12-17T17:02:01.756600+00:00",
@@ -212741,11 +213065,23 @@
     "title": "Sheet Metal Technician (Starship Mechanisms)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8991835002?gh_jid=8991835002"
   },
+  "greenhouse:SpaceX:8991848002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-18T16:35:45.461111+00:00",
+    "title": "Sr. Technical Account Manager (Supercompute)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8991848002?gh_jid=8991848002"
+  },
   "greenhouse:SpaceX:8991867002": {
     "company": "SpaceX",
     "first_seen": "2026-12-18T01:55:39.050051+00:00",
     "title": "Software Engineer (Falcon)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002"
+  },
+  "greenhouse:SpaceX:8992031002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-18T16:35:45.461089+00:00",
+    "title": "Combo Welder, Travel",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8992031002?gh_jid=8992031002"
   },
   "greenhouse:Squarepoint Capital:1163559": {
     "company": "Squarepoint Capital",
@@ -223673,6 +224009,12 @@
     "title": "Account Executive, Product (Payouts Velocity Lifecycle)",
     "url": "https://stripe.com/jobs/search?gh_jid=8467498"
   },
+  "greenhouse:Stripe:8468513": {
+    "company": "Stripe",
+    "first_seen": "2026-12-18T16:35:46.144141+00:00",
+    "title": "Business Systems Engineer, ProServ Operations",
+    "url": "https://stripe.com/jobs/search?gh_jid=8468513"
+  },
   "greenhouse:Stripe:8469387": {
     "company": "Stripe",
     "first_seen": "2026-12-10T01:14:58.761180+00:00",
@@ -223828,6 +224170,12 @@
     "first_seen": "2026-12-18T01:55:40.125154+00:00",
     "title": "Finance & Strategy Intern",
     "url": "https://stripe.com/jobs/search?gh_jid=8496305"
+  },
+  "greenhouse:Stripe:8498667": {
+    "company": "Stripe",
+    "first_seen": "2026-12-18T16:35:46.144155+00:00",
+    "title": "Head of AMER Deal Strategy",
+    "url": "https://stripe.com/jobs/search?gh_jid=8498667"
   },
   "greenhouse:Stripe:8499408": {
     "company": "Stripe",
@@ -230146,6 +230494,12 @@
     "first_seen": "2026-12-10T01:14:58.206618+00:00",
     "title": "Director of Security Engineering",
     "url": "https://www.zipline.com/open-roles/8230044003?gh_jid=8230044003"
+  },
+  "greenhouse:Zipline:8231805003": {
+    "company": "Zipline",
+    "first_seen": "2026-12-18T16:35:45.587696+00:00",
+    "title": "Director, Aviation Regulatory Affairs, Africa",
+    "url": "https://www.zipline.com/open-roles/8231805003?gh_jid=8231805003"
   },
   "greenhouse:Zipline:8234607003": {
     "company": "Zipline",
@@ -548123,6 +548477,18 @@
     "title": "AI Engineer 3",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/AI-Engineer-3_R1007403-1"
   },
+  "workday:Capital One:R1007411": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362616+00:00",
+    "title": "Network Engineer 4",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Network-Engineer-4_R1007411-1"
+  },
+  "workday:Capital One:R1007413": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362632+00:00",
+    "title": "Staff Software Engineer",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/London-Eng/Staff-Software-Engineer_R1007413-1"
+  },
   "workday:Capital One:R1007414": {
     "company": "Capital One",
     "first_seen": "2026-12-12T03:55:37.067499+00:00",
@@ -548555,6 +548921,12 @@
     "title": "Principal Associate, Recruiter- Enterprise Services",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal-Associate--Recruiter--Enterprise-Services_R1007638-1"
   },
+  "workday:Capital One:R1007639": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362637+00:00",
+    "title": "Director, Project Management",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Director--Project-Management_R1007639-1"
+  },
   "workday:Capital One:R1007642": {
     "company": "Capital One",
     "first_seen": "2026-12-16T04:55:28.970637+00:00",
@@ -548945,11 +549317,29 @@
     "title": "Staff Engineer (Director IC) - Site Reliability Engineering",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Staff-Engineer--Director-IC----Site-Reliability-Engineering_R1007873-1"
   },
+  "workday:Capital One:R1007874": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362627+00:00",
+    "title": "Staff Engineer, Director (IC)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Staff-Engineer--Director--IC-_R1007874-2"
+  },
+  "workday:Capital One:R1007877": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362623+00:00",
+    "title": "Director, Business Development (Retail Media) - Capital One Ad Solutions (Remote)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Director--Business-Development--Retail-Media----Capital-One-Ad-Solutions--Remote-_R1007877-1"
+  },
   "workday:Capital One:R1007878": {
     "company": "Capital One",
     "first_seen": "2026-12-17T17:02:01.585674+00:00",
     "title": "Principal Auditor, AML",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/London-Eng/Principal-Auditor--AML_R1007878"
+  },
+  "workday:Capital One:R1007879": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362638+00:00",
+    "title": "Staff Software Engineer",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Nottingham--Eng/Staff-Software-Engineer_R1007879-1"
   },
   "workday:Capital One:R1007881": {
     "company": "Capital One",
@@ -548957,11 +549347,23 @@
     "title": "Senior Audit Manager, AML",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/London-Eng/Senior-Audit-Manager--AML_R1007881"
   },
+  "workday:Capital One:R1007882": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362640+00:00",
+    "title": "Lead Software Development Engineer",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Nottingham--Eng/Lead-Software-Development-Engineer_R1007882-1"
+  },
   "workday:Capital One:R1007883": {
     "company": "Capital One",
     "first_seen": "2026-12-17T17:02:01.585646+00:00",
     "title": "Principal Auditor",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/London-Eng/Principal-Auditor_R1007883"
+  },
+  "workday:Capital One:R1007884": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362642+00:00",
+    "title": "Senior Software Development Engineer",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Nottingham--Eng/Senior-Software-Development-Engineer_R1007884-1"
   },
   "workday:Capital One:R1007885": {
     "company": "Capital One",
@@ -548974,6 +549376,12 @@
     "first_seen": "2026-12-17T17:02:01.585679+00:00",
     "title": "Manager, Product Management - CreditWise",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Manager--Product-Management---CreditWise_R1007891"
+  },
+  "workday:Capital One:R1007893": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362625+00:00",
+    "title": "Principal Data Analyst",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Principal-Data-Analyst_R1007893-1"
   },
   "workday:Capital One:R1007905": {
     "company": "Capital One",
@@ -549005,11 +549413,59 @@
     "title": "Senior Principal Relationship Manager (Remote Eligible)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Senior-Principal-Relationship-Manager--Remote-Eligible-_R1007922-1"
   },
+  "workday:Capital One:R1007923": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362631+00:00",
+    "title": "Full-stack Engineer 5 (Manager, IC)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Manager--IC-_R1007923-1"
+  },
+  "workday:Capital One:R1007926": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362603+00:00",
+    "title": "Senior Manager, Business Development - Pulse",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Senior-Manager--Business-Development_R1007926-2"
+  },
   "workday:Capital One:R1007940": {
     "company": "Capital One",
     "first_seen": "2026-12-18T01:55:38.879108+00:00",
     "title": "Sr Manager, Brex Integration Advisory & Oversight",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Sr-Manager--Brex-Integration-Advisory---Oversight_R1007940-1"
+  },
+  "workday:Capital One:R1007954": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362629+00:00",
+    "title": "Business Manager, AI Underwriting Infrastructure",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Business-Manager--AI-Underwriting-Infrastructure_R1007954-1"
+  },
+  "workday:Capital One:R1007967": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362635+00:00",
+    "title": "Senior Data Analyst - Enterprise Services",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Data-Analyst---Enterprise-Services_R1007967-1"
+  },
+  "workday:Capital One:R1007982": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362646+00:00",
+    "title": "Manager, US Talent Acquisition",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Alabang-Muntinlupa-City/Manager--US-Talent-Acquisition_R1007982"
+  },
+  "workday:Capital One:R1007986": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362644+00:00",
+    "title": "Project Manager (HR)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Alabang-Muntinlupa-City/Project-Manager--HR-_R1007986"
+  },
+  "workday:Capital One:R1007992": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362618+00:00",
+    "title": "Senior Talent Acquisition Partner - Software Engineering",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Nottingham--Eng/Senior-Talent-Acquisition-Partner---Software-Engineering_R1007992-2"
+  },
+  "workday:Capital One:R1007998": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362620+00:00",
+    "title": "Director, Cyber Security (IAM Product Manager)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Director--Cyber-Security--IAM-Product-Manager-_R1007998-1"
   },
   "workday:Capital One:R210103": {
     "company": "Capital One",
@@ -559084,6 +559540,12 @@
     "first_seen": "2026-08-19T11:21:16.088578+00:00",
     "title": "Agency Closing Officer, Senior Manager",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Agency-Closing-Officer--Senior-Manager_R249527-1"
+  },
+  "workday:Capital One:R249534": {
+    "company": "Capital One",
+    "first_seen": "2026-12-18T16:35:45.362622+00:00",
+    "title": "Senior Data Analyst - Commercial Deposit Analytics",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Data-Analyst---Commercial-Deposit-Analytics_R249534-2"
   },
   "workday:Capital One:R249535": {
     "company": "Capital One",
