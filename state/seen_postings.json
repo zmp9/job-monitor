@@ -8783,6 +8783,12 @@
     "title": "Senior Full-Stack Engineer, Internal Applications",
     "url": "https://jobs.ashbyhq.com/cohere/7133d205-5421-4336-a8e2-6037b5f55073"
   },
+  "ashby:Cohere:72a20be2-ca94-4b48-9c5a-23d4046dd6fb": {
+    "company": "Cohere",
+    "first_seen": "2026-12-19T15:40:25.752337+00:00",
+    "title": "Senior Account Executive, US Federal Defense and Intelligence",
+    "url": "https://jobs.ashbyhq.com/cohere/72a20be2-ca94-4b48-9c5a-23d4046dd6fb"
+  },
   "ashby:Cohere:732c05f5-a9ec-43a3-9ae4-3ec7f7630fff": {
     "company": "Cohere",
     "first_seen": "2026-08-28T14:14:09.570708+00:00",
@@ -11224,6 +11230,12 @@
     "first_seen": "2026-08-28T14:14:09.722450+00:00",
     "title": "Legal Engineer - Custom Solutions",
     "url": "https://jobs.ashbyhq.com/harvey/50b4605a-5f3a-4805-ac3e-50c1d3c6a2e0"
+  },
+  "ashby:Harvey:5136dcd2-40d8-4ebb-81b0-833c2e1785e3": {
+    "company": "Harvey",
+    "first_seen": "2026-12-19T15:40:25.830482+00:00",
+    "title": "Technical CX, Japan",
+    "url": "https://jobs.ashbyhq.com/harvey/5136dcd2-40d8-4ebb-81b0-833c2e1785e3"
   },
   "ashby:Harvey:514b90b4-5b4c-4e64-bc9a-2ab2ca6cf456": {
     "company": "Harvey",
@@ -31877,6 +31889,12 @@
     "title": "Product Operations Specialist | Generalist",
     "url": "https://jobs.ashbyhq.com/ramp/081dbe29-8a06-4cb2-bda5-4b0bfb35c2e8"
   },
+  "ashby:Ramp:085e48b9-793b-4d35-840f-bd3f36640648": {
+    "company": "Ramp",
+    "first_seen": "2026-12-19T15:40:24.362232+00:00",
+    "title": "Organic Growth Lead, International",
+    "url": "https://jobs.ashbyhq.com/ramp/085e48b9-793b-4d35-840f-bd3f36640648"
+  },
   "ashby:Ramp:09360e92-fc95-4ba6-9611-dfefd60b13ce": {
     "company": "Ramp",
     "first_seen": "2026-10-23T01:10:12.927193+00:00",
@@ -32242,6 +32260,12 @@
     "first_seen": "2026-08-14T15:47:10.539581+00:00",
     "title": "Commercial Account Executive, Canada",
     "url": "https://jobs.ashbyhq.com/ramp/3f94674f-6af8-4e10-9631-77b1b0a410bf"
+  },
+  "ashby:Ramp:3ff6def4-63a5-4b36-b762-6e13c6f7f0c7": {
+    "company": "Ramp",
+    "first_seen": "2026-12-19T15:40:24.362237+00:00",
+    "title": "Field and Events Marketing Manager, Canada",
+    "url": "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7"
   },
   "ashby:Ramp:40295bb5-3b56-4544-b7fb-5c1b20383525": {
     "company": "Ramp",
@@ -33113,6 +33137,12 @@
     "title": "People Business Partner, G&A",
     "url": "https://jobs.ashbyhq.com/ramp/a5c7c68a-33f9-4f78-929e-29b58f26d22a"
   },
+  "ashby:Ramp:a6f959cb-1076-40d5-bfd1-7293cc77826b": {
+    "company": "Ramp",
+    "first_seen": "2026-12-19T15:40:24.362206+00:00",
+    "title": "Paid Growth Lead, International",
+    "url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b"
+  },
   "ashby:Ramp:a808d519-404a-4aee-9189-2b1ad62d0330": {
     "company": "Ramp",
     "first_seen": "2026-10-15T15:28:32.962913+00:00",
@@ -33616,6 +33646,12 @@
     "first_seen": "2026-10-19T17:18:32.839166+00:00",
     "title": "Technical Sourcer | Engineering (Contract)",
     "url": "https://jobs.ashbyhq.com/ramp/e8e96e0c-3780-42ed-8297-1ccfa505cd94"
+  },
+  "ashby:Ramp:e963a548-bf8f-4788-8a5f-25f25926def1": {
+    "company": "Ramp",
+    "first_seen": "2026-12-19T15:40:24.362235+00:00",
+    "title": "Field and Events Marketing Manager, UK",
+    "url": "https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1"
   },
   "ashby:Ramp:ea9f6e2d-8981-417a-ac96-87d421ccbf4c": {
     "company": "Ramp",
@@ -97990,6 +98026,12 @@
     "first_seen": "2026-12-19T01:51:45.049747+00:00",
     "title": "Contracts Manager",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514376008"
+  },
+  "greenhouse:Anthropic:5514560008": {
+    "company": "Anthropic",
+    "first_seen": "2026-12-19T15:40:25.244501+00:00",
+    "title": "Research Operations, Security Labs",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514560008"
   },
   "greenhouse:Anthropic:5514565008": {
     "company": "Anthropic",
@@ -214018,6 +214060,42 @@
     "first_seen": "2026-12-19T01:51:44.379540+00:00",
     "title": "Supervisor, Field Sales (Starlink) - East",
     "url": "https://boards.greenhouse.io/spacex/jobs/8994156002?gh_jid=8994156002"
+  },
+  "greenhouse:SpaceX:8994225002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-19T15:40:24.532086+00:00",
+    "title": "Supply Chain Planner (SpaceXSI)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8994225002?gh_jid=8994225002"
+  },
+  "greenhouse:SpaceX:8994232002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-19T15:40:24.532084+00:00",
+    "title": "Supply Chain Planner (SpaceXSI)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8994232002?gh_jid=8994232002"
+  },
+  "greenhouse:SpaceX:8994254002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-19T15:40:24.532081+00:00",
+    "title": "Supply Chain Planner (SpaceXSI)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8994254002?gh_jid=8994254002"
+  },
+  "greenhouse:SpaceX:8994257002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-19T15:40:24.532079+00:00",
+    "title": "Sr. Supply Chain Planner (SpaceXSI)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8994257002?gh_jid=8994257002"
+  },
+  "greenhouse:SpaceX:8994267002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-19T15:40:24.532077+00:00",
+    "title": "Sr. Supply Chain Planner (SpaceXSI)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8994267002?gh_jid=8994267002"
+  },
+  "greenhouse:SpaceX:8994268002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-19T15:40:24.532060+00:00",
+    "title": "Sr. Supply Chain Planner (SpaceXSI)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8994268002?gh_jid=8994268002"
   },
   "greenhouse:SpaceX:8994295002": {
     "company": "SpaceX",
