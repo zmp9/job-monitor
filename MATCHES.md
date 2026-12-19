@@ -1,6 +1,6 @@
 # Open matches
 
-_48 postings scoring >= 40, of 19191 scanned. Updated 2026-12-18 16:35 UTC._
+_47 postings scoring >= 40, of 19187 scanned. Updated 2026-12-19 01:51 UTC._
 
 | Score | Role | Company | Location |
 |---:|---|---|---|
@@ -11,7 +11,6 @@ _48 postings scoring >= 40, of 19191 scanned. Updated 2026-12-18 16:35 UTC._
 | 73 | [Enterprise Risk Management Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) | Robinhood | Washington, DC |
 | 71 | [(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300) | Charles River Associates | Boston, MA, United States; Chicago, IL, United States; New York, NY, United States; Oakland, CA, United States; Salt Lake City, UT, United States; Washington, DC, United States |
 | 70 | [Financial Reporting Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) | Robinhood | Menlo Park, CA |
-| 69 | [2027 Equity Middle Office Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8172068) | Schonfeld | New York, New York, United States |
 | 65 | [2027 Business Analytics Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171703) | Schonfeld | New York, New York, United States |
 | 65 | [Corporate Treasury Operations Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) | Robinhood | New York, NY; Washington, DC |
 | 64 | [Risk Strategy Intern](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109) | Ramp | New York, NY (HQ) |
@@ -56,7 +55,7 @@ _48 postings scoring >= 40, of 19191 scanned. Updated 2026-12-18 16:35 UTC._
 ## By company
 
 - **Robinhood** (17) — top [Finance and Strategy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) at 81
-- **Schonfeld** (6) — top [2027 Compensation Accounting Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) at 91
+- **Schonfeld** (5) — top [2027 Compensation Accounting Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) at 91
 - **Coinbase** (5) — top [People Analytics Intern](https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517) at 48
 - **Charles River Associates** (4) — top [(2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8160288) at 84
 - **Point72** (4) — top [2027 Summer Internship - Investment Services](https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002) at 81
