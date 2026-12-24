@@ -443,6 +443,12 @@
     "title": "Account Executive, Mid-Market (Spend)",
     "url": "https://jobs.ashbyhq.com/airwallex/0e651e5d-bb16-4c54-b521-543876d23e28"
   },
+  "ashby:Airwallex:0e8c8c47-5ed9-4c9a-8273-aca0e245c17f": {
+    "company": "Airwallex",
+    "first_seen": "2026-12-24T17:31:09.701862+00:00",
+    "title": "Senior Product Security Engineer",
+    "url": "https://jobs.ashbyhq.com/airwallex/0e8c8c47-5ed9-4c9a-8273-aca0e245c17f"
+  },
   "ashby:Airwallex:0ebbca42-1507-4cdb-b757-41bf96df37ac": {
     "company": "Airwallex",
     "first_seen": "2026-11-15T02:21:27.492376+00:00",
@@ -5219,6 +5225,12 @@
     "title": "Sales Development (Lead Generation) - SME & Growth, Hong Kong",
     "url": "https://jobs.ashbyhq.com/airwallex/bc2e2d5d-926f-461e-bb17-88e5698ff366"
   },
+  "ashby:Airwallex:bc6a6611-a774-4420-a1f8-0a480e479311": {
+    "company": "Airwallex",
+    "first_seen": "2026-12-24T17:31:09.701846+00:00",
+    "title": "Sales Development Representative (Leads Generation), SME & Growth, CN",
+    "url": "https://jobs.ashbyhq.com/airwallex/bc6a6611-a774-4420-a1f8-0a480e479311"
+  },
   "ashby:Airwallex:bc9c0595-e1ff-46ee-b57f-9eb41cbe7bab": {
     "company": "Airwallex",
     "first_seen": "2026-08-28T14:14:10.301181+00:00",
@@ -5674,6 +5686,12 @@
     "first_seen": "2026-09-15T15:25:50.159356+00:00",
     "title": "Senior Employment Counsel, Americas",
     "url": "https://jobs.ashbyhq.com/airwallex/cf934820-5369-4456-b383-23ae007a6659"
+  },
+  "ashby:Airwallex:cf955566-4762-4190-90b3-bcaf4910e1af": {
+    "company": "Airwallex",
+    "first_seen": "2026-12-24T17:31:09.701865+00:00",
+    "title": "Software Engineer, AI Tooling",
+    "url": "https://jobs.ashbyhq.com/airwallex/cf955566-4762-4190-90b3-bcaf4910e1af"
   },
   "ashby:Airwallex:d0079d54-4ee2-4995-b722-48b0fd3deed3": {
     "company": "Airwallex",
@@ -43084,6 +43102,12 @@
     "first_seen": "2026-08-28T14:14:09.999649+00:00",
     "title": "AI/ML Flex Solution Engineer",
     "url": "https://jobs.ashbyhq.com/snowflake/89617e94-de24-4e5d-bdff-c42ee01ca3e6"
+  },
+  "ashby:Snowflake:896c7fd4-7eb4-4d61-95f5-4b9d07502f52": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-24T17:31:09.442785+00:00",
+    "title": "Software Engineer Intern - Warsaw Security",
+    "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52"
   },
   "ashby:Snowflake:896da8fd-2829-44d4-a91c-0ce10daa4989": {
     "company": "Snowflake",
@@ -101825,6 +101849,12 @@
     "title": "Evangelist",
     "url": "https://www.asana.com/jobs/apply/8512552?gh_jid=8512552"
   },
+  "greenhouse:Asana:8512553": {
+    "company": "Asana",
+    "first_seen": "2026-12-24T17:31:08.112104+00:00",
+    "title": "Evangelist",
+    "url": "https://www.asana.com/jobs/apply/8512553?gh_jid=8512553"
+  },
   "greenhouse:Astranis:4002671006": {
     "company": "Astranis",
     "first_seen": "2026-09-25T01:07:24.507474+00:00",
@@ -108286,6 +108316,30 @@
     "first_seen": "2026-12-24T02:59:58.679435+00:00",
     "title": "Sales Enablement Manager",
     "url": "https://www.brex.com/careers/8999285002?gh_jid=8999285002"
+  },
+  "greenhouse:Brex:8999721002": {
+    "company": "Brex",
+    "first_seen": "2026-12-24T17:31:06.250786+00:00",
+    "title": "Senior Manager, Enterprise Customer Success",
+    "url": "https://www.brex.com/careers/8999721002?gh_jid=8999721002"
+  },
+  "greenhouse:Brex:8999725002": {
+    "company": "Brex",
+    "first_seen": "2026-12-24T17:31:06.250789+00:00",
+    "title": "Senior Manager, Enterprise Customer Success",
+    "url": "https://www.brex.com/careers/8999725002?gh_jid=8999725002"
+  },
+  "greenhouse:Brex:8999726002": {
+    "company": "Brex",
+    "first_seen": "2026-12-24T17:31:06.250792+00:00",
+    "title": "Senior Manager, Enterprise Customer Success",
+    "url": "https://www.brex.com/careers/8999726002?gh_jid=8999726002"
+  },
+  "greenhouse:Brex:8999727002": {
+    "company": "Brex",
+    "first_seen": "2026-12-24T17:31:06.250767+00:00",
+    "title": "Senior Manager, Enterprise Customer Success",
+    "url": "https://www.brex.com/careers/8999727002?gh_jid=8999727002"
   },
   "greenhouse:Carta:4914327003": {
     "company": "Carta",
@@ -118469,6 +118523,12 @@
     "title": "Senior Production Engineer - Realtime Products",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407875002"
   },
+  "greenhouse:Databricks:8407883002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-24T17:31:07.977215+00:00",
+    "title": "Sr. Technical Solutions Engineer",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407883002"
+  },
   "greenhouse:Databricks:8407895002": {
     "company": "Databricks",
     "first_seen": "2026-08-14T15:48:08.717504+00:00",
@@ -125831,6 +125891,12 @@
     "title": "Solutions Architect - Financial Services (Insurance)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8928995002"
   },
+  "greenhouse:Databricks:8928999002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-24T17:31:07.977217+00:00",
+    "title": "Strategic Core Account Executive - Retail",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8928999002"
+  },
   "greenhouse:Databricks:8929038002": {
     "company": "Databricks",
     "first_seen": "2026-11-04T02:52:27.049591+00:00",
@@ -126365,6 +126431,12 @@
     "title": "Manager, Field Engineering (Greater China)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963204002"
   },
+  "greenhouse:Databricks:8963292002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-24T17:31:07.977213+00:00",
+    "title": "Sr. Forward Deployed Engineer",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963292002"
+  },
   "greenhouse:Databricks:8963388002": {
     "company": "Databricks",
     "first_seen": "2026-11-27T19:46:32.835207+00:00",
@@ -126575,6 +126647,12 @@
     "title": "Sr. Executive Assistant",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8973446002"
   },
+  "greenhouse:Databricks:8974241002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-24T17:31:07.977207+00:00",
+    "title": "Solutions Architect (Pre-sales) \u2013 Manufacturing & Automotive",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8974241002"
+  },
   "greenhouse:Databricks:8974807002": {
     "company": "Databricks",
     "first_seen": "2026-12-10T01:14:58.740786+00:00",
@@ -126743,6 +126821,12 @@
     "title": "Delivery Solutions Architect",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980913002"
   },
+  "greenhouse:Databricks:8982361002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-24T17:31:07.977191+00:00",
+    "title": "Manager, Delivery Solutions Architects",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8982361002"
+  },
   "greenhouse:Databricks:8982504002": {
     "company": "Databricks",
     "first_seen": "2026-12-12T03:55:37.900442+00:00",
@@ -126880,6 +126964,18 @@
     "first_seen": "2026-12-23T17:42:25.333690+00:00",
     "title": "Solutions Architect (Pre-sales) \u2013 Manufacturing & Automotive",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002"
+  },
+  "greenhouse:Databricks:8998855002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-24T17:31:07.977219+00:00",
+    "title": "Workday Integration Developer",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002"
+  },
+  "greenhouse:Databricks:8999628002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-24T17:31:07.977211+00:00",
+    "title": "Specialist Solutions Architect (Data Warehousing)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002"
   },
   "greenhouse:Discord:8214127002": {
     "company": "Discord",
@@ -134015,6 +134111,12 @@
     "title": "Rotational Development Program",
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8512086"
   },
+  "greenhouse:Flexport:8512746": {
+    "company": "Flexport",
+    "first_seen": "2026-12-24T17:31:08.087076+00:00",
+    "title": "Group Product Manager",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8512746"
+  },
   "greenhouse:Gusto:6625049": {
     "company": "Gusto",
     "first_seen": "2026-08-14T15:49:06.363784+00:00",
@@ -137248,6 +137350,12 @@
     "first_seen": "2026-10-22T01:10:18.787394+00:00",
     "title": "Process Transformation Specialist",
     "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4988234101"
+  },
+  "greenhouse:IMC Trading:4988235101": {
+    "company": "IMC Trading",
+    "first_seen": "2026-12-24T17:31:05.539200+00:00",
+    "title": "Business Operations Transformation Project Lead",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4988235101"
   },
   "greenhouse:IMC Trading:4988565101": {
     "company": "IMC Trading",
@@ -149123,6 +149231,12 @@
     "title": "Sr. Client Partner, Mid-Market",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510403"
   },
+  "greenhouse:Pinterest:8510405": {
+    "company": "Pinterest",
+    "first_seen": "2026-12-24T17:31:08.097146+00:00",
+    "title": "Sr. Client Account Manager, Mid-Market, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510405"
+  },
   "greenhouse:Pinterest:8510409": {
     "company": "Pinterest",
     "first_seen": "2026-12-23T17:42:25.419619+00:00",
@@ -149135,6 +149249,12 @@
     "title": "Client Partner II",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510415"
   },
+  "greenhouse:Pinterest:8510417": {
+    "company": "Pinterest",
+    "first_seen": "2026-12-24T17:31:08.097141+00:00",
+    "title": "Client Partner, Mid-Market France",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510417"
+  },
   "greenhouse:Pinterest:8510427": {
     "company": "Pinterest",
     "first_seen": "2026-12-23T17:42:25.419620+00:00",
@@ -149146,6 +149266,18 @@
     "first_seen": "2026-12-23T17:42:25.419610+00:00",
     "title": "Client Account Manager II",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510429"
+  },
+  "greenhouse:Pinterest:8510433": {
+    "company": "Pinterest",
+    "first_seen": "2026-12-24T17:31:08.097144+00:00",
+    "title": "Industry Manager, Mid-Market, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510433"
+  },
+  "greenhouse:Pinterest:8510439": {
+    "company": "Pinterest",
+    "first_seen": "2026-12-24T17:31:08.097135+00:00",
+    "title": "Client Account Manager, Mid-Market France",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439"
   },
   "greenhouse:Point72:4644225002": {
     "company": "Point72",
@@ -151385,6 +151517,12 @@
     "title": "Macro Data Analyst Internship",
     "url": "https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002"
   },
+  "greenhouse:Point72:8985348002": {
+    "company": "Point72",
+    "first_seen": "2026-12-24T17:31:05.323654+00:00",
+    "title": "Software Engineer, BPA",
+    "url": "https://boards.greenhouse.io/point72/jobs/8985348002?gh_jid=8985348002"
+  },
   "greenhouse:Point72:8985349002": {
     "company": "Point72",
     "first_seen": "2026-12-15T16:23:21.533238+00:00",
@@ -151414,6 +151552,12 @@
     "first_seen": "2026-12-17T02:58:27.848013+00:00",
     "title": "FX Market Microstructure Quant",
     "url": "https://boards.greenhouse.io/point72/jobs/8989629002?gh_jid=8989629002"
+  },
+  "greenhouse:Point72:8996505002": {
+    "company": "Point72",
+    "first_seen": "2026-12-24T17:31:05.323636+00:00",
+    "title": "Application Support Engineer, Risk Technology",
+    "url": "https://boards.greenhouse.io/point72/jobs/8996505002?gh_jid=8996505002"
   },
   "greenhouse:Reddit:6469397": {
     "company": "Reddit",
@@ -176303,6 +176447,12 @@
     "title": "Mid-Market Sales Engineer",
     "url": "https://www.samsara.com/company/careers/roles/8433469?gh_jid=8433469"
   },
+  "greenhouse:Samsara:8433718": {
+    "company": "Samsara",
+    "first_seen": "2026-12-24T17:31:08.073762+00:00",
+    "title": "Program Manager, Finance \u2013 Order-to-Cash Escalations",
+    "url": "https://www.samsara.com/company/careers/roles/8433718?gh_jid=8433718"
+  },
   "greenhouse:Samsara:8435201": {
     "company": "Samsara",
     "first_seen": "2026-12-02T08:26:03.772200+00:00",
@@ -176410,6 +176560,12 @@
     "first_seen": "2026-12-18T01:55:40.183944+00:00",
     "title": "Technical Recruiter",
     "url": "https://www.samsara.com/company/careers/roles/8486458?gh_jid=8486458"
+  },
+  "greenhouse:Samsara:8487570": {
+    "company": "Samsara",
+    "first_seen": "2026-12-24T17:31:08.073751+00:00",
+    "title": "Counsel",
+    "url": "https://www.samsara.com/company/careers/roles/8487570?gh_jid=8487570"
   },
   "greenhouse:Samsara:8489312": {
     "company": "Samsara",
@@ -541474,6 +541630,12 @@
     "first_seen": "2026-10-21T01:13:59.667419+00:00",
     "title": "Senior Manager, Product Management - Core Processing",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Senior-Manager--Product-Management---Core-Processing_R1002481-1"
+  },
+  "workday:Capital One:R1002483": {
+    "company": "Capital One",
+    "first_seen": "2026-12-24T17:31:06.585635+00:00",
+    "title": "Full-stack Engineer 5",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1002483-2"
   },
   "workday:Capital One:R1002484": {
     "company": "Capital One",
