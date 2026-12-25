@@ -8843,6 +8843,12 @@
     "title": "Forward Deployed Engineer, Agentic Platform (UK Public Sector)",
     "url": "https://jobs.ashbyhq.com/cohere/691982e3-9357-42e4-b4c3-a65cae906935"
   },
+  "ashby:Cohere:6986213a-a2c4-4fc4-9679-6c444d37dce3": {
+    "company": "Cohere",
+    "first_seen": "2026-12-25T02:53:14.370672+00:00",
+    "title": "Senior Software Engineer, North Foundation",
+    "url": "https://jobs.ashbyhq.com/cohere/6986213a-a2c4-4fc4-9679-6c444d37dce3"
+  },
   "ashby:Cohere:69a9ab2e-a7eb-4c4f-825a-5c25cf063900": {
     "company": "Cohere",
     "first_seen": "2026-08-28T14:14:09.570554+00:00",
@@ -9022,6 +9028,12 @@
     "first_seen": "2026-12-14T10:25:19.709879+00:00",
     "title": "Solutions Architect",
     "url": "https://jobs.ashbyhq.com/cohere/7ee4a779-dc7d-48ea-af81-0a8b0a79f1cd"
+  },
+  "ashby:Cohere:7f4b2bb9-0de4-4c98-944e-2607fd72e51a": {
+    "company": "Cohere",
+    "first_seen": "2026-12-25T02:53:14.370681+00:00",
+    "title": "Talent Attraction & Experience Lead (Contract)",
+    "url": "https://jobs.ashbyhq.com/cohere/7f4b2bb9-0de4-4c98-944e-2607fd72e51a"
   },
   "ashby:Cohere:80c4460f-21f8-4162-aa28-fd8ad294b715": {
     "company": "Cohere",
@@ -19822,6 +19834,12 @@
     "first_seen": "2026-09-16T01:01:23.481521+00:00",
     "title": "Software Engineer, Manufacturing Infrastructure",
     "url": "https://jobs.ashbyhq.com/openai/3b08148d-085e-4835-9934-1b7f60e0fdce"
+  },
+  "ashby:OpenAI:3b20d48a-a3a9-47cd-8f59-7a87d00e7e23": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-25T02:53:14.185767+00:00",
+    "title": "Head of Strategic Buying Programs",
+    "url": "https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23"
   },
   "ashby:OpenAI:3b2d32bd-2549-43d0-8dc2-8469bece5336": {
     "company": "OpenAI",
@@ -42784,6 +42802,12 @@
     "first_seen": "2026-09-25T01:07:26.405487+00:00",
     "title": "Software Engineer Intern (Database Engineering) - Spring 2027",
     "url": "https://jobs.ashbyhq.com/snowflake/7bd393df-67d7-4009-ba4f-1cd79a82b0be"
+  },
+  "ashby:Snowflake:7c2df064-0f9b-4ff8-b170-90ca2a0fd9db": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-25T02:53:14.875275+00:00",
+    "title": "Enterprise Account Executive",
+    "url": "https://jobs.ashbyhq.com/snowflake/7c2df064-0f9b-4ff8-b170-90ca2a0fd9db"
   },
   "ashby:Snowflake:7cfc07dd-927e-4bb5-8a31-a4028cc00a17": {
     "company": "Snowflake",
@@ -108341,6 +108365,12 @@
     "title": "Senior Manager, Enterprise Customer Success",
     "url": "https://www.brex.com/careers/8999727002?gh_jid=8999727002"
   },
+  "greenhouse:Brex:8999765002": {
+    "company": "Brex",
+    "first_seen": "2026-12-25T02:53:11.719668+00:00",
+    "title": "Senior Product Marketing Manager",
+    "url": "https://www.brex.com/careers/8999765002?gh_jid=8999765002"
+  },
   "greenhouse:Carta:4914327003": {
     "company": "Carta",
     "first_seen": "2026-08-14T15:47:06.439817+00:00",
@@ -133679,6 +133709,12 @@
     "title": "Account Executive, SMB",
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8406328"
   },
+  "greenhouse:Flexport:8410830": {
+    "company": "Flexport",
+    "first_seen": "2026-12-25T02:53:13.540132+00:00",
+    "title": "Ocean Freight Manager",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8410830"
+  },
   "greenhouse:Flexport:8411338": {
     "company": "Flexport",
     "first_seen": "2026-11-26T19:57:30.612403+00:00",
@@ -149237,11 +149273,23 @@
     "title": "Sr. Client Account Manager, Mid-Market, Germany",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510405"
   },
+  "greenhouse:Pinterest:8510407": {
+    "company": "Pinterest",
+    "first_seen": "2026-12-25T02:53:13.550427+00:00",
+    "title": "Sr. Client Partner, Mid-Market, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510407"
+  },
   "greenhouse:Pinterest:8510409": {
     "company": "Pinterest",
     "first_seen": "2026-12-23T17:42:25.419619+00:00",
     "title": "Client Partner II, Mid-Market",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510409"
+  },
+  "greenhouse:Pinterest:8510413": {
+    "company": "Pinterest",
+    "first_seen": "2026-12-25T02:53:13.550425+00:00",
+    "title": "Sr. Client Account Manager, Mid-Market",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510413"
   },
   "greenhouse:Pinterest:8510415": {
     "company": "Pinterest",
@@ -149254,6 +149302,12 @@
     "first_seen": "2026-12-24T17:31:08.097141+00:00",
     "title": "Client Partner, Mid-Market France",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510417"
+  },
+  "greenhouse:Pinterest:8510419": {
+    "company": "Pinterest",
+    "first_seen": "2026-12-25T02:53:13.550424+00:00",
+    "title": "Client Partner, Mid-Market, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510419"
   },
   "greenhouse:Pinterest:8510427": {
     "company": "Pinterest",
@@ -149273,11 +149327,29 @@
     "title": "Industry Manager, Mid-Market, Germany",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510433"
   },
+  "greenhouse:Pinterest:8510435": {
+    "company": "Pinterest",
+    "first_seen": "2026-12-25T02:53:13.550421+00:00",
+    "title": "Client Partner, Mid-Market Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510435"
+  },
   "greenhouse:Pinterest:8510439": {
     "company": "Pinterest",
     "first_seen": "2026-12-24T17:31:08.097135+00:00",
     "title": "Client Account Manager, Mid-Market France",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439"
+  },
+  "greenhouse:Pinterest:8510441": {
+    "company": "Pinterest",
+    "first_seen": "2026-12-25T02:53:13.550412+00:00",
+    "title": "Client Account Manager, Mid-Market, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510441"
+  },
+  "greenhouse:Pinterest:8510445": {
+    "company": "Pinterest",
+    "first_seen": "2026-12-25T02:53:13.550419+00:00",
+    "title": "Client Partner, Mid-Marker, Germany",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510445"
   },
   "greenhouse:Point72:4644225002": {
     "company": "Point72",
@@ -149645,6 +149717,12 @@
     "title": "Quant Researcher, Power Dispatch Modeling",
     "url": "https://boards.greenhouse.io/point72/jobs/8004302002?gh_jid=8004302002"
   },
+  "greenhouse:Point72:8005710002": {
+    "company": "Point72",
+    "first_seen": "2026-12-25T02:53:10.764380+00:00",
+    "title": "Data Operations Analyst - Reference Data",
+    "url": "https://boards.greenhouse.io/point72/jobs/8005710002?gh_jid=8005710002"
+  },
   "greenhouse:Point72:8018850002": {
     "company": "Point72",
     "first_seen": "2026-08-14T15:46:05.830688+00:00",
@@ -149668,6 +149746,12 @@
     "first_seen": "2026-08-14T15:46:05.830785+00:00",
     "title": "Quantitative Software Developer",
     "url": "https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002"
+  },
+  "greenhouse:Point72:8033188002": {
+    "company": "Point72",
+    "first_seen": "2026-12-25T02:53:10.764395+00:00",
+    "title": "Data Operations Analyst - Reference Data",
+    "url": "https://boards.greenhouse.io/point72/jobs/8033188002?gh_jid=8033188002"
   },
   "greenhouse:Point72:8036928002": {
     "company": "Point72",
@@ -150064,6 +150148,12 @@
     "first_seen": "2026-08-14T15:46:05.830665+00:00",
     "title": "Mission Control Specialist",
     "url": "https://boards.greenhouse.io/point72/jobs/8479488002?gh_jid=8479488002"
+  },
+  "greenhouse:Point72:8486835002": {
+    "company": "Point72",
+    "first_seen": "2026-12-25T02:53:10.764400+00:00",
+    "title": "Quantitative Researcher Intern",
+    "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002"
   },
   "greenhouse:Point72:8487494002": {
     "company": "Point72",
@@ -151558,6 +151648,18 @@
     "first_seen": "2026-12-24T17:31:05.323636+00:00",
     "title": "Application Support Engineer, Risk Technology",
     "url": "https://boards.greenhouse.io/point72/jobs/8996505002?gh_jid=8996505002"
+  },
+  "greenhouse:Point72:8999284002": {
+    "company": "Point72",
+    "first_seen": "2026-12-25T02:53:10.764402+00:00",
+    "title": "Quantitative Researcher Intern",
+    "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002"
+  },
+  "greenhouse:Point72:8999287002": {
+    "company": "Point72",
+    "first_seen": "2026-12-25T02:53:10.764398+00:00",
+    "title": "Quantitative Researcher Intern",
+    "url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002"
   },
   "greenhouse:Reddit:6469397": {
     "company": "Reddit",
@@ -218236,6 +218338,30 @@
     "first_seen": "2026-12-24T02:59:59.113777+00:00",
     "title": "Technical Recruiter, Infosec",
     "url": "https://boards.greenhouse.io/spacex/jobs/8999433002?gh_jid=8999433002"
+  },
+  "greenhouse:SpaceX:8999746002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-25T02:53:12.227521+00:00",
+    "title": "Sr. SOC/ASIC DFT Engineer (Silicon Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8999746002?gh_jid=8999746002"
+  },
+  "greenhouse:SpaceX:8999749002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-25T02:53:12.227519+00:00",
+    "title": "Sr. SOC/ASIC DFT Engineer (Silicon Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8999749002?gh_jid=8999749002"
+  },
+  "greenhouse:SpaceX:8999754002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-25T02:53:12.227501+00:00",
+    "title": "Principal DFT Engineer (Silicon Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8999754002?gh_jid=8999754002"
+  },
+  "greenhouse:SpaceX:8999756002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-25T02:53:12.227515+00:00",
+    "title": "Principal DFT Engineer (Silicon Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8999756002?gh_jid=8999756002"
   },
   "greenhouse:Squarepoint Capital:1163559": {
     "company": "Squarepoint Capital",
