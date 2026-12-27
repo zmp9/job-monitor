@@ -1,6 +1,6 @@
 # Open matches
 
-_46 postings scoring >= 40, of 19185 scanned. Updated 2026-12-26 16:45 UTC._
+_47 postings scoring >= 40, of 19183 scanned. Updated 2026-12-27 02:12 UTC._
 
 | Score | Role | Company | Location |
 |---:|---|---|---|
@@ -22,6 +22,7 @@ _46 postings scoring >= 40, of 19185 scanned. Updated 2026-12-26 16:45 UTC._
 | 59 | [2027 Cybersecurity Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171696) | Schonfeld | New York, New York, United States |
 | 59 | [Crypto Partnership Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) | Robinhood | New York, NY |
 | 57 | [Crypto Compliance Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) | Robinhood | New York, NY |
+| 57 | [People Partner Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) | Robinhood | New York, NY |
 | 56 | [Capital Markets Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) | Robinhood | New York, NY |
 | 53 | [2027 Equity Middle Office Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498226) | Schonfeld | Greenwich, Connecticut, United States |
 | 53 | [Internal Audit Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) | Robinhood | Chicago, IL; Menlo Park, CA |
@@ -53,7 +54,7 @@ _46 postings scoring >= 40, of 19185 scanned. Updated 2026-12-26 16:45 UTC._
 
 ## By company
 
-- **Robinhood** (17) — top [Finance and Strategy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) at 81
+- **Robinhood** (18) — top [Finance and Strategy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) at 81
 - **Schonfeld** (5) — top [2027 Compensation Accounting Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) at 91
 - **Charles River Associates** (4) — top [(2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8160288) at 84
 - **Point72** (4) — top [2027 Summer Internship - Investment Services](https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002) at 81

@@ -29999,6 +29999,12 @@
     "title": "IP Paralegal",
     "url": "https://jobs.ashbyhq.com/perplexity/e03bf342-0407-45aa-b084-9aaf6939eea5"
   },
+  "ashby:Perplexity:e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2": {
+    "company": "Perplexity",
+    "first_seen": "2026-12-27T02:12:48.592745+00:00",
+    "title": "AI Insights Lead",
+    "url": "https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2"
+  },
   "ashby:Perplexity:e0e8188a-9c92-4795-82a5-7384f1b25bc7": {
     "company": "Perplexity",
     "first_seen": "2026-08-28T14:14:09.454158+00:00",
@@ -99838,6 +99844,24 @@
     "first_seen": "2026-12-24T03:00:00.260687+00:00",
     "title": "Procurement Operations Business Partner, R&D Hardware",
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519125008"
+  },
+  "greenhouse:Anthropic:5519901008": {
+    "company": "Anthropic",
+    "first_seen": "2026-12-27T02:12:47.897574+00:00",
+    "title": "Compute & Infrastructure Counsel, Hardware",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519901008"
+  },
+  "greenhouse:Anthropic:5519906008": {
+    "company": "Anthropic",
+    "first_seen": "2026-12-27T02:12:47.897571+00:00",
+    "title": "Commercial Counsel, Japan",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519906008"
+  },
+  "greenhouse:Anthropic:5519911008": {
+    "company": "Anthropic",
+    "first_seen": "2026-12-27T02:12:47.897547+00:00",
+    "title": "Commercial Counsel, EMEA",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
   },
   "greenhouse:Asana:5694272": {
     "company": "Asana",
