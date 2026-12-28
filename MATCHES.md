@@ -1,6 +1,6 @@
 # Open matches
 
-_49 postings scoring >= 40, of 19169 scanned. Updated 2026-12-28 02:38 UTC._
+_48 postings scoring >= 40, of 19131 scanned. Updated 2026-12-28 21:19 UTC._
 
 | Score | Role | Company | Location |
 |---:|---|---|---|
@@ -29,7 +29,6 @@ _49 postings scoring >= 40, of 19169 scanned. Updated 2026-12-28 02:38 UTC._
 | 53 | [2027 Equity Middle Office Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498226) | Schonfeld | Greenwich, Connecticut, United States |
 | 53 | [Internal Audit Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) | Robinhood | Chicago, IL; Menlo Park, CA |
 | 51 | [Corporate and Commercial Legal Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) | Robinhood | Washington, DC |
-| 51 | [Supply Chain Business Operations Intern (Summer 2027)](https://www.zipline.com/open-roles/7891328003?gh_jid=7891328003) | Zipline | South San Francisco, California, USA |
 | 51 | [2027 Business Operations Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) | Anduril Industries | Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States |
 | 50 | [(2028 Bachelor's/Master's graduates) Cyber and Forensic Technology Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8128811) | Charles River Associates | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Washington, DC, United States |
 | 50 | [Research Analyst Intern - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4823946101) | IMC Trading | Chicago, United States |
@@ -66,6 +65,5 @@ _49 postings scoring >= 40, of 19169 scanned. Updated 2026-12-28 02:38 UTC._
 - **Ramp** (2) — top [Risk Strategy Intern](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109) at 64
 - **IMC Trading** (2) — top [Research Analyst Intern - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4823946101) at 50
 - **REGENT** (1) — top [Commercial Business Development, Data Intern (Spring Co-Op/Summer)](https://jobs.ashbyhq.com/REGENT/c32af35c-d7bc-4124-834b-7d35cf51dc7b) at 60
-- **Zipline** (1) — top [Supply Chain Business Operations Intern (Summer 2027)](https://www.zipline.com/open-roles/7891328003?gh_jid=7891328003) at 51
 - **Anduril Industries** (1) — top [2027 Business Operations Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) at 51
 - **SpaceX** (1) — top [Summer 2027 Business Operations Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002) at 45
