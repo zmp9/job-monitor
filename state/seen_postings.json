@@ -29021,6 +29021,12 @@
     "title": "Member of Technical Staff (Secure Intelligence Institute)",
     "url": "https://jobs.ashbyhq.com/perplexity/32a36cae-ad73-4198-9354-a72b141ff055"
   },
+  "ashby:Perplexity:33da1084-9d78-4dd0-bb64-6c9aae3d1836": {
+    "company": "Perplexity",
+    "first_seen": "2026-12-29T18:28:51.749292+00:00",
+    "title": "Engineering Manager (Agent Engine)",
+    "url": "https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836"
+  },
   "ashby:Perplexity:35eb74aa-63e6-485a-a1da-061d4004ab50": {
     "company": "Perplexity",
     "first_seen": "2026-11-21T03:43:51.027139+00:00",
@@ -29560,6 +29566,12 @@
     "first_seen": "2026-08-28T14:14:09.454077+00:00",
     "title": "Internship - Search Machine Learning Engineer",
     "url": "https://jobs.ashbyhq.com/perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2"
+  },
+  "ashby:Perplexity:941866a9-b1aa-4b2d-ba21-91b8e07c68d4": {
+    "company": "Perplexity",
+    "first_seen": "2026-12-29T18:28:51.749310+00:00",
+    "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
+    "url": "https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4"
   },
   "ashby:Perplexity:94ccf41e-d3e1-41aa-9569-c3bcbffc4184": {
     "company": "Perplexity",
@@ -41356,6 +41368,12 @@
     "first_seen": "2026-08-28T14:14:09.999116+00:00",
     "title": "GTM Engineer - ABM, Advertising and Growth Marketing",
     "url": "https://jobs.ashbyhq.com/snowflake/38bd7f7f-d78b-4cd9-b307-8d183b902abb"
+  },
+  "ashby:Snowflake:38c3c584-a906-496a-baad-18001788a44a": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-29T18:28:52.194875+00:00",
+    "title": "Senior Solution Engineer",
+    "url": "https://jobs.ashbyhq.com/snowflake/38c3c584-a906-496a-baad-18001788a44a"
   },
   "ashby:Snowflake:39edc34d-fe15-47f5-a785-f527074362ba": {
     "company": "Snowflake",
@@ -129431,6 +129449,12 @@
     "title": "Senior Account Manager - Fulfillment",
     "url": "https://boards.greenhouse.io/faire/jobs/8996109002?gh_jid=8996109002"
   },
+  "greenhouse:Faire:8996138002": {
+    "company": "Faire",
+    "first_seen": "2026-12-29T18:28:52.198392+00:00",
+    "title": "GTM AI Engineer",
+    "url": "https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002"
+  },
   "greenhouse:Faire:8999197002": {
     "company": "Faire",
     "first_seen": "2026-12-24T03:00:01.466743+00:00",
@@ -135551,6 +135575,12 @@
     "title": "Employee Relations Manager",
     "url": "https://job-boards.greenhouse.io/gusto/jobs/8241810"
   },
+  "greenhouse:Gusto:8243505": {
+    "company": "Gusto",
+    "first_seen": "2026-12-29T18:28:51.192341+00:00",
+    "title": "Senior Staff Software Engineer, Money Group",
+    "url": "https://job-boards.greenhouse.io/gusto/jobs/8243505"
+  },
   "greenhouse:Gusto:8244949": {
     "company": "Gusto",
     "first_seen": "2026-11-19T03:57:26.579944+00:00",
@@ -137932,6 +137962,12 @@
     "first_seen": "2026-12-23T17:42:23.543507+00:00",
     "title": "Network Engineer",
     "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5087619101"
+  },
+  "greenhouse:IMC Trading:5089655101": {
+    "company": "IMC Trading",
+    "first_seen": "2026-12-29T18:28:49.232061+00:00",
+    "title": "Office Manager (6 Month Fixed Term Contract)",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5089655101"
   },
   "greenhouse:Instacart:4949335": {
     "company": "Instacart",
@@ -141286,6 +141322,18 @@
     "first_seen": "2026-12-22T03:40:02.704644+00:00",
     "title": "Workplace Experience Partner, Shanghai",
     "url": "https://www.jumptrading.com/hr/job?gh_jid=8505849"
+  },
+  "greenhouse:Jump Trading:8520981": {
+    "company": "Jump Trading",
+    "first_seen": "2026-12-29T18:28:49.107048+00:00",
+    "title": "Junior Tech Services Helpdesk",
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8520981"
+  },
+  "greenhouse:Jump Trading:8520988": {
+    "company": "Jump Trading",
+    "first_seen": "2026-12-29T18:28:49.107064+00:00",
+    "title": "Tech Services Helpdesk",
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8520988"
   },
   "greenhouse:Lyft:8289497002": {
     "company": "Lyft",
@@ -151907,6 +151955,12 @@
     "title": "Windows Support Engineer",
     "url": "https://boards.greenhouse.io/point72/jobs/8987317002?gh_jid=8987317002"
   },
+  "greenhouse:Point72:8987319002": {
+    "company": "Point72",
+    "first_seen": "2026-12-29T18:28:49.061797+00:00",
+    "title": "EMEA Data Center Engineer",
+    "url": "https://boards.greenhouse.io/point72/jobs/8987319002?gh_jid=8987319002"
+  },
   "greenhouse:Point72:8989629002": {
     "company": "Point72",
     "first_seen": "2026-12-17T02:58:27.848013+00:00",
@@ -159677,6 +159731,18 @@
     "title": "Staff Avionics Integration Engineer",
     "url": "https://boards.greenhouse.io/relativity/jobs/8997933002?gh_jid=8997933002"
   },
+  "greenhouse:Relativity Space:8999083002": {
+    "company": "Relativity Space",
+    "first_seen": "2026-12-29T18:28:52.391512+00:00",
+    "title": "Sr Avionics RF Test Systems Engineer",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8999083002?gh_jid=8999083002"
+  },
+  "greenhouse:Relativity Space:8999086002": {
+    "company": "Relativity Space",
+    "first_seen": "2026-12-29T18:28:52.391493+00:00",
+    "title": "Avionics Test Engineer I",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8999086002?gh_jid=8999086002"
+  },
   "greenhouse:Robinhood:4738660": {
     "company": "Robinhood",
     "first_seen": "2026-08-14T15:46:43.194879+00:00",
@@ -162736,6 +162802,12 @@
     "first_seen": "2026-12-24T02:59:58.454965+00:00",
     "title": "Markets & Risk Operations Specialist",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8512420?t=gh_src=&gh_jid=8512420"
+  },
+  "greenhouse:Robinhood:8521254": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-29T18:28:49.585494+00:00",
+    "title": "Support Engineer",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&gh_jid=8521254"
   },
   "greenhouse:Rocket Lab:5557802003": {
     "company": "Rocket Lab",
@@ -171959,6 +172031,24 @@
     "title": "Electrical Engineer II - Sustaining Engineer",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240226003"
   },
+  "greenhouse:Rocket Lab:8240228003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327866+00:00",
+    "title": "Electrical Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240228003"
+  },
+  "greenhouse:Rocket Lab:8240230003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327876+00:00",
+    "title": "Senior Electrical Engineer I - Sustaining Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240230003"
+  },
+  "greenhouse:Rocket Lab:8240236003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327873+00:00",
+    "title": "Senior Electrical Engineer II - Responsible Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8240236003"
+  },
   "greenhouse:Rocket Lab:8240244003": {
     "company": "Rocket Lab",
     "first_seen": "2026-12-23T03:03:28.998741+00:00",
@@ -172151,11 +172241,23 @@
     "title": "Principal Systems Engineer",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241839003"
   },
+  "greenhouse:Rocket Lab:8241847003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327874+00:00",
+    "title": "Senior Electrical Engineer I - Responsible Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241847003"
+  },
   "greenhouse:Rocket Lab:8241863003": {
     "company": "Rocket Lab",
     "first_seen": "2026-12-23T03:03:28.998704+00:00",
     "title": "Development Engineer- Neutron Thermal Protection Systems",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241863003"
+  },
+  "greenhouse:Rocket Lab:8241866003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327846+00:00",
+    "title": "Electrical Engineer I",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241866003"
   },
   "greenhouse:Rocket Lab:8241939003": {
     "company": "Rocket Lab",
@@ -172192,6 +172294,18 @@
     "first_seen": "2026-12-23T03:03:28.998754+00:00",
     "title": "Senior Wastewater Technician - Day Shift (B)",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241958003"
+  },
+  "greenhouse:Rocket Lab:8241961003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327886+00:00",
+    "title": "Senior Mechanical Development & Test Engineer  I",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241961003"
+  },
+  "greenhouse:Rocket Lab:8241964003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327887+00:00",
+    "title": "Senior Mechanical Development & Test Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8241964003"
   },
   "greenhouse:Rocket Lab:8241972003": {
     "company": "Rocket Lab",
@@ -172258,6 +172372,54 @@
     "first_seen": "2026-12-24T02:59:59.308161+00:00",
     "title": "Business Systems Engineer II",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242629003"
+  },
+  "greenhouse:Rocket Lab:8244035003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327869+00:00",
+    "title": "Lead Manufacturing Engineer - Integration & Test",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244035003"
+  },
+  "greenhouse:Rocket Lab:8244046003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327871+00:00",
+    "title": "Lead Manufacturing Engineer \u2013 Structures & Mechanical",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244046003"
+  },
+  "greenhouse:Rocket Lab:8244066003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327884+00:00",
+    "title": "Senior Manufacturing Engineer I \u2013 Solar Array",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244066003"
+  },
+  "greenhouse:Rocket Lab:8244068003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327881+00:00",
+    "title": "Senior Manufacturing Engineer I - Electric Propulsion",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244068003"
+  },
+  "greenhouse:Rocket Lab:8244070003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327883+00:00",
+    "title": "Senior Manufacturing Engineer II \u2013 Factory & Capital Equipment",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244070003"
+  },
+  "greenhouse:Rocket Lab:8244215003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327889+00:00",
+    "title": "Senior Program Manager I",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244215003"
+  },
+  "greenhouse:Rocket Lab:8244849003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327891+00:00",
+    "title": "Senior Program Manager II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244849003"
+  },
+  "greenhouse:Rocket Lab:8244853003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-29T18:28:50.327879+00:00",
+    "title": "Senior Inventory Coordinator I",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244853003"
   },
   "greenhouse:Samsara:5868615": {
     "company": "Samsara",
@@ -181492,6 +181654,12 @@
     "first_seen": "2026-12-28T21:19:36.718480+00:00",
     "title": "Originations Specialist (OMS)",
     "url": "https://sofi.com/careers/job/8243875003?gh_jid=8243875003"
+  },
+  "greenhouse:SoFi:8243973003": {
+    "company": "SoFi",
+    "first_seen": "2026-12-29T18:28:49.778423+00:00",
+    "title": "Commercial Loan Servicing Representative IV",
+    "url": "https://sofi.com/careers/job/8243973003?gh_jid=8243973003"
   },
   "greenhouse:SoFi:8243977003": {
     "company": "SoFi",
@@ -217007,6 +217175,12 @@
     "title": "Electromagnetic Effects Test Engineer (Space Environments)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8987366002?gh_jid=8987366002"
   },
+  "greenhouse:SpaceX:8987367002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157387+00:00",
+    "title": "Material Planner",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8987367002?gh_jid=8987367002"
+  },
   "greenhouse:SpaceX:8987428002": {
     "company": "SpaceX",
     "first_seen": "2026-12-19T01:51:44.379535+00:00",
@@ -218177,6 +218351,12 @@
     "title": "Supplier Development Engineer, Materials and Special Processes (Satellites)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8993405002?gh_jid=8993405002"
   },
+  "greenhouse:SpaceX:8993538002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157390+00:00",
+    "title": "Operations Engineer (Supercomputer)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8993538002?gh_jid=8993538002"
+  },
   "greenhouse:SpaceX:8993568002": {
     "company": "SpaceX",
     "first_seen": "2026-12-21T20:01:40.116737+00:00",
@@ -218428,6 +218608,24 @@
     "first_seen": "2026-12-22T03:40:04.184684+00:00",
     "title": "Executive Assistant (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8996132002?gh_jid=8996132002"
+  },
+  "greenhouse:SpaceX:8996173002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157403+00:00",
+    "title": "Sr. Design Verification Engineer (Silicon Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8996173002?gh_jid=8996173002"
+  },
+  "greenhouse:SpaceX:8996189002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157401+00:00",
+    "title": "Sr. Design Verification Engineer (Silicon Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8996189002?gh_jid=8996189002"
+  },
+  "greenhouse:SpaceX:8996194002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157353+00:00",
+    "title": "Design Verification Engineer (Silicon Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8996194002?gh_jid=8996194002"
   },
   "greenhouse:SpaceX:8996216002": {
     "company": "SpaceX",
@@ -218933,6 +219131,42 @@
     "title": "Principal DFT Engineer (Silicon Engineering)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8999756002?gh_jid=8999756002"
   },
+  "greenhouse:SpaceX:8999785002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157384+00:00",
+    "title": "Master Scheduler, Mobile Construction",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8999785002?gh_jid=8999785002"
+  },
+  "greenhouse:SpaceX:8999787002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157377+00:00",
+    "title": "Field Production Scheduler, Supercomputer Construction",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8999787002?gh_jid=8999787002"
+  },
+  "greenhouse:SpaceX:9000233002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157407+00:00",
+    "title": "Water Treatment Engineer, Solar Cell Factory (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9000233002?gh_jid=9000233002"
+  },
+  "greenhouse:SpaceX:9000237002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157404+00:00",
+    "title": "Sr. Water Treatment Engineer, Solar Cell Factory (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9000237002?gh_jid=9000237002"
+  },
+  "greenhouse:SpaceX:9000356002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157395+00:00",
+    "title": "Principal Water Treatment Engineer, Solar Cell Factory (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9000356002?gh_jid=9000356002"
+  },
+  "greenhouse:SpaceX:9000390002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157378+00:00",
+    "title": "Fluid Systems Engineer, Solar Cell Factory (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9000390002?gh_jid=9000390002"
+  },
   "greenhouse:SpaceX:9000395002": {
     "company": "SpaceX",
     "first_seen": "2026-12-28T21:19:37.197061+00:00",
@@ -218993,11 +219227,29 @@
     "title": "Sr. Manager, Environmental Health & Safety",
     "url": "https://boards.greenhouse.io/spacex/jobs/9000849002?gh_jid=9000849002"
   },
+  "greenhouse:SpaceX:9000878002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157382+00:00",
+    "title": "Manager, Purchasing",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9000878002?gh_jid=9000878002"
+  },
   "greenhouse:SpaceX:9000885002": {
     "company": "SpaceX",
     "first_seen": "2026-12-28T21:19:37.197050+00:00",
     "title": "Sr. Mechanical Engineer (HVAC)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9000885002?gh_jid=9000885002"
+  },
+  "greenhouse:SpaceX:9000896002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157392+00:00",
+    "title": "Operations Systems and Controls Analyst",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9000896002?gh_jid=9000896002"
+  },
+  "greenhouse:SpaceX:9000921002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157397+00:00",
+    "title": "Recruiting Coordinator (Cape Canaveral)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9000921002?gh_jid=9000921002"
   },
   "greenhouse:SpaceX:9000933002": {
     "company": "SpaceX",
@@ -219010,6 +219262,12 @@
     "first_seen": "2026-12-28T21:19:37.196975+00:00",
     "title": "DFT Engineer (Silicon Engineering)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9000974002?gh_jid=9000974002"
+  },
+  "greenhouse:SpaceX:9000996002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157373+00:00",
+    "title": "DFT Engineer (Silicon Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9000996002?gh_jid=9000996002"
   },
   "greenhouse:SpaceX:9001001002": {
     "company": "SpaceX",
@@ -219035,11 +219293,23 @@
     "title": "Launch Engineer, Control & Flight Operations (Falcon Launch Ops)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9001131002?gh_jid=9001131002"
   },
+  "greenhouse:SpaceX:9001199002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157399+00:00",
+    "title": "RFIC Engineer (Starshield Silicon)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001199002?gh_jid=9001199002"
+  },
   "greenhouse:SpaceX:9001259002": {
     "company": "SpaceX",
     "first_seen": "2026-12-29T04:32:35.847204+00:00",
     "title": "Dimensional Inspector - Turbine Wheels",
     "url": "https://boards.greenhouse.io/spacex/jobs/9001259002?gh_jid=9001259002"
+  },
+  "greenhouse:SpaceX:9001671002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-29T18:28:50.157380+00:00",
+    "title": "Internal Fleet Driver",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001671002?gh_jid=9001671002"
   },
   "greenhouse:Squarepoint Capital:1163559": {
     "company": "Squarepoint Capital",
@@ -230176,6 +230446,12 @@
     "first_seen": "2026-12-16T04:55:29.798499+00:00",
     "title": "Monetization and Contract Success (MACS) Specialist",
     "url": "https://stripe.com/jobs/search?gh_jid=8486680"
+  },
+  "greenhouse:Stripe:8486682": {
+    "company": "Stripe",
+    "first_seen": "2026-12-29T18:28:51.116893+00:00",
+    "title": "Program Manager, Strategic Support",
+    "url": "https://stripe.com/jobs/search?gh_jid=8486682"
   },
   "greenhouse:Stripe:8486684": {
     "company": "Stripe",
@@ -555737,6 +556013,12 @@
     "title": "AML Sr. Investigator I - Sanctions Escalations",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/AML-Sr-Investigator-I---Sanctions-Escalations_R1007955-1"
   },
+  "workday:Capital One:R1007958": {
+    "company": "Capital One",
+    "first_seen": "2026-12-29T18:28:50.024563+00:00",
+    "title": "Staff Software Engineer | E360",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Staff-Software-Engineer---E360_R1007958-1"
+  },
   "workday:Capital One:R1007965": {
     "company": "Capital One",
     "first_seen": "2026-12-19T01:51:44.287136+00:00",
@@ -555808,6 +556090,12 @@
     "first_seen": "2026-12-18T16:35:45.362620+00:00",
     "title": "Director, Cyber Security (IAM Product Manager)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Director--Cyber-Security--IAM-Product-Manager-_R1007998-1"
+  },
+  "workday:Capital One:R1008001": {
+    "company": "Capital One",
+    "first_seen": "2026-12-29T18:28:50.024587+00:00",
+    "title": "Full-stack Engineer 4",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4_R1008001-1"
   },
   "workday:Capital One:R1008003": {
     "company": "Capital One",
@@ -556001,6 +556289,12 @@
     "title": "Mobile Engineer 4 (iOS Engineer)",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Mobile-Engineer-4--iOS-Engineer-_R1008138-1"
   },
+  "workday:Capital One:R1008143": {
+    "company": "Capital One",
+    "first_seen": "2026-12-29T18:28:50.024590+00:00",
+    "title": "Site Reliability Engineer - CORE Technologies (VPNs, Proxies and Secure Web Gateways, NTP, DDoS)",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Site-Reliability-Engineer---CORE-Technologies--VPNs--Proxies-and-Secure-Web-Gateways--NTP--DDoS-_R1008143-2"
+  },
   "workday:Capital One:R1008144": {
     "company": "Capital One",
     "first_seen": "2026-12-23T17:42:24.393971+00:00",
@@ -556030,6 +556324,12 @@
     "first_seen": "2026-12-23T03:03:28.799752+00:00",
     "title": "Inside Sales Manager",
     "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Inside-Sales-Manager_R1008154-1"
+  },
+  "workday:Capital One:R1008165": {
+    "company": "Capital One",
+    "first_seen": "2026-12-29T18:28:50.024583+00:00",
+    "title": "Senior Manager, Senior Counsel - Retail Bank Product & Platforms",
+    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Manager--Senior-Counsel---Retail-Bank-Product---Platforms_R1008165-1"
   },
   "workday:Capital One:R210103": {
     "company": "Capital One",
