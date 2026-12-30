@@ -28085,6 +28085,12 @@
     "title": "Operating Systems Engineer, Linux Kernel | Consumer Devices",
     "url": "https://jobs.ashbyhq.com/openai/f0529a1d-fb6a-4229-a590-8caff1785bb3"
   },
+  "ashby:OpenAI:f05882b9-9e4c-403a-84ce-3afc0a4c55ca": {
+    "company": "OpenAI",
+    "first_seen": "2026-12-30T03:13:45.278731+00:00",
+    "title": "Deal Operations, AMER",
+    "url": "https://jobs.ashbyhq.com/openai/f05882b9-9e4c-403a-84ce-3afc0a4c55ca"
+  },
   "ashby:OpenAI:f0885aed-a422-4237-8e98-9c5311ed7ae0": {
     "company": "OpenAI",
     "first_seen": "2026-08-14T15:49:08.016704+00:00",
@@ -51190,6 +51196,18 @@
     "first_seen": "2026-12-28T21:19:36.645981+00:00",
     "title": "Senior Product Manager",
     "url": "https://job-boards.greenhouse.io/affirm/jobs/8240896003"
+  },
+  "greenhouse:Affirm:8241577003": {
+    "company": "Affirm",
+    "first_seen": "2026-12-30T03:13:43.395015+00:00",
+    "title": "Senior Manager, Operations Enablement",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8241577003"
+  },
+  "greenhouse:Affirm:8241579003": {
+    "company": "Affirm",
+    "first_seen": "2026-12-30T03:13:43.395035+00:00",
+    "title": "Senior Manager, Operations Enablement",
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8241579003"
   },
   "greenhouse:Airtable:7909563002": {
     "company": "Airtable",
@@ -87893,6 +87911,12 @@
     "title": "Master Data, Production Analyst",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317803007?gh_jid=5317803007"
   },
+  "greenhouse:Anduril Industries:5317805007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266102+00:00",
+    "title": "Electrical Sustainment Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317805007?gh_jid=5317805007"
+  },
   "greenhouse:Anduril Industries:5317808007": {
     "company": "Anduril Industries",
     "first_seen": "2026-12-05T04:02:12.931226+00:00",
@@ -88780,6 +88804,12 @@
     "first_seen": "2026-12-22T03:40:04.691083+00:00",
     "title": "Lab Technician",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323611007?gh_jid=5323611007"
+  },
+  "greenhouse:Anduril Industries:5323616007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266132+00:00",
+    "title": "Senior Software Engineer, Radar",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323616007?gh_jid=5323616007"
   },
   "greenhouse:Anduril Industries:5323632007": {
     "company": "Anduril Industries",
@@ -90850,6 +90880,114 @@
     "first_seen": "2026-12-28T21:19:37.819777+00:00",
     "title": "Senior Failure Analysis & Supplier Quality Engineer (Electronics/PCBA)",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5338915007?gh_jid=5338915007"
+  },
+  "greenhouse:Anduril Industries:5340366007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266126+00:00",
+    "title": "Senior Embedded Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340366007?gh_jid=5340366007"
+  },
+  "greenhouse:Anduril Industries:5340368007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266105+00:00",
+    "title": "Field Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340368007?gh_jid=5340368007"
+  },
+  "greenhouse:Anduril Industries:5340370007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266107+00:00",
+    "title": "FPGA Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340370007?gh_jid=5340370007"
+  },
+  "greenhouse:Anduril Industries:5340372007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266117+00:00",
+    "title": "Radar Algorithms Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340372007?gh_jid=5340372007"
+  },
+  "greenhouse:Anduril Industries:5340377007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266121+00:00",
+    "title": "Radar Research Scientist",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340377007?gh_jid=5340377007"
+  },
+  "greenhouse:Anduril Industries:5340379007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266113+00:00",
+    "title": "Product Sourcing Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340379007?gh_jid=5340379007"
+  },
+  "greenhouse:Anduril Industries:5340381007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266124+00:00",
+    "title": "Senior Algorithms Engineer, Radar",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340381007?gh_jid=5340381007"
+  },
+  "greenhouse:Anduril Industries:5340383007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266130+00:00",
+    "title": "Senior Radar Engineer- Software/Algorithms",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340383007?gh_jid=5340383007"
+  },
+  "greenhouse:Anduril Industries:5340385007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266122+00:00",
+    "title": "Senior Algorithms Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340385007?gh_jid=5340385007"
+  },
+  "greenhouse:Anduril Industries:5340387007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266110+00:00",
+    "title": "Integrations Lead, Radar",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340387007?gh_jid=5340387007"
+  },
+  "greenhouse:Anduril Industries:5340389007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266119+00:00",
+    "title": "Radar Integrations Lead",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340389007?gh_jid=5340389007"
+  },
+  "greenhouse:Anduril Industries:5340391007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266128+00:00",
+    "title": "Senior Product Security Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340391007?gh_jid=5340391007"
+  },
+  "greenhouse:Anduril Industries:5340393007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266134+00:00",
+    "title": "Senior Systems Security Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340393007?gh_jid=5340393007"
+  },
+  "greenhouse:Anduril Industries:5340396007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266136+00:00",
+    "title": "Software Quality Engineer, Radar",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340396007?gh_jid=5340396007"
+  },
+  "greenhouse:Anduril Industries:5340397007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266098+00:00",
+    "title": "DevOps Engineer, Radar",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340397007?gh_jid=5340397007"
+  },
+  "greenhouse:Anduril Industries:5340398007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266074+00:00",
+    "title": "DevOps Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340398007?gh_jid=5340398007"
+  },
+  "greenhouse:Anduril Industries:5340400007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266138+00:00",
+    "title": "Staff Software Engineer",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340400007?gh_jid=5340400007"
+  },
+  "greenhouse:Anduril Industries:5340401007": {
+    "company": "Anduril Industries",
+    "first_seen": "2026-12-30T03:13:44.266140+00:00",
+    "title": "Staff Software Engineer, Radar",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5340401007?gh_jid=5340401007"
   },
   "greenhouse:Anthropic:4017331008": {
     "company": "Anthropic",
@@ -125027,6 +125165,12 @@
     "title": "Sr. Recruiter",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8872760002"
   },
+  "greenhouse:Databricks:8872880002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-30T03:13:44.714804+00:00",
+    "title": "Sr. Strategic Core Account Executive - Telco",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8872880002"
+  },
   "greenhouse:Databricks:8873053002": {
     "company": "Databricks",
     "first_seen": "2026-10-07T17:39:19.029601+00:00",
@@ -126976,6 +127120,12 @@
     "first_seen": "2026-12-12T03:55:37.900424+00:00",
     "title": "Geo Core Account Executive- Gaming",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977380002"
+  },
+  "greenhouse:Databricks:8977382002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-30T03:13:44.714789+00:00",
+    "title": "Geo Core Account Executive- Sports Vertical",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977382002"
   },
   "greenhouse:Databricks:8977871002": {
     "company": "Databricks",
@@ -134422,6 +134572,12 @@
     "first_seen": "2026-12-24T17:31:08.087076+00:00",
     "title": "Group Product Manager",
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8512746"
+  },
+  "greenhouse:Flexport:8521552": {
+    "company": "Flexport",
+    "first_seen": "2026-12-30T03:13:44.792605+00:00",
+    "title": "Sales Manager, Mexico City",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8521552"
   },
   "greenhouse:Gusto:6625049": {
     "company": "Gusto",
@@ -144460,6 +144616,42 @@
     "first_seen": "2026-12-29T04:32:37.103691+00:00",
     "title": "Director, Chief of Staff, Chief People Officer",
     "url": "https://app.careerpuck.com/job-board/lyft/job/9001162002?gh_jid=9001162002"
+  },
+  "greenhouse:Lyft:9003091002": {
+    "company": "Lyft",
+    "first_seen": "2026-12-30T03:13:44.807749+00:00",
+    "title": "Software Engineer",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002"
+  },
+  "greenhouse:Lyft:9003096002": {
+    "company": "Lyft",
+    "first_seen": "2026-12-30T03:13:44.807747+00:00",
+    "title": "Data Scientist",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002"
+  },
+  "greenhouse:Lyft:9003102002": {
+    "company": "Lyft",
+    "first_seen": "2026-12-30T03:13:44.807739+00:00",
+    "title": "Analytics Lead",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003102002?gh_jid=9003102002"
+  },
+  "greenhouse:Lyft:9003104002": {
+    "company": "Lyft",
+    "first_seen": "2026-12-30T03:13:44.807751+00:00",
+    "title": "Software Engineer",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002"
+  },
+  "greenhouse:Lyft:9003107002": {
+    "company": "Lyft",
+    "first_seen": "2026-12-30T03:13:44.807744+00:00",
+    "title": "Analytics Manager",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003107002?gh_jid=9003107002"
+  },
+  "greenhouse:Lyft:9003112002": {
+    "company": "Lyft",
+    "first_seen": "2026-12-30T03:13:44.807752+00:00",
+    "title": "Software Engineer",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002"
   },
   "greenhouse:Marqeta:6908099": {
     "company": "Marqeta",
@@ -158579,6 +158771,12 @@
     "title": "Manager, Accounts Payable",
     "url": "https://boards.greenhouse.io/relativity/jobs/8922903002?gh_jid=8922903002"
   },
+  "greenhouse:Relativity Space:8922920002": {
+    "company": "Relativity Space",
+    "first_seen": "2026-12-30T03:13:46.001474+00:00",
+    "title": "Structures Technician I, First Shift",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8922920002?gh_jid=8922920002"
+  },
   "greenhouse:Relativity Space:8924090002": {
     "company": "Relativity Space",
     "first_seen": "2026-10-30T02:23:01.329111+00:00",
@@ -159731,6 +159929,12 @@
     "title": "Staff Avionics Integration Engineer",
     "url": "https://boards.greenhouse.io/relativity/jobs/8997933002?gh_jid=8997933002"
   },
+  "greenhouse:Relativity Space:8998107002": {
+    "company": "Relativity Space",
+    "first_seen": "2026-12-30T03:13:46.001455+00:00",
+    "title": "Product Counsel",
+    "url": "https://boards.greenhouse.io/relativity/jobs/8998107002?gh_jid=8998107002"
+  },
   "greenhouse:Relativity Space:8999083002": {
     "company": "Relativity Space",
     "first_seen": "2026-12-29T18:28:52.391512+00:00",
@@ -159742,6 +159946,12 @@
     "first_seen": "2026-12-29T18:28:52.391493+00:00",
     "title": "Avionics Test Engineer I",
     "url": "https://boards.greenhouse.io/relativity/jobs/8999086002?gh_jid=8999086002"
+  },
+  "greenhouse:Relativity Space:9001252002": {
+    "company": "Relativity Space",
+    "first_seen": "2026-12-30T03:13:46.001477+00:00",
+    "title": "TA Manager, Manufacturing",
+    "url": "https://boards.greenhouse.io/relativity/jobs/9001252002?gh_jid=9001252002"
   },
   "greenhouse:Robinhood:4738660": {
     "company": "Robinhood",
@@ -162767,6 +162977,12 @@
     "title": "Engineering Manager, Margin Investing",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8506240?t=gh_src=&gh_jid=8506240"
   },
+  "greenhouse:Robinhood:8506673": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-30T03:13:43.260475+00:00",
+    "title": "Senior Data Scientist, Finance & Strategy",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8506673?t=gh_src=&gh_jid=8506673"
+  },
   "greenhouse:Robinhood:8506828": {
     "company": "Robinhood",
     "first_seen": "2026-12-21T20:01:39.627009+00:00",
@@ -162808,6 +163024,18 @@
     "first_seen": "2026-12-29T18:28:49.585494+00:00",
     "title": "Support Engineer",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&gh_jid=8521254"
+  },
+  "greenhouse:Robinhood:8521259": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-30T03:13:43.260454+00:00",
+    "title": "Insider Threat Investigator",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8521259?t=gh_src=&gh_jid=8521259"
+  },
+  "greenhouse:Robinhood:8521264": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-30T03:13:43.260478+00:00",
+    "title": "Senior Security Engineer, Insider Trust",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264"
   },
   "greenhouse:Rocket Lab:5557802003": {
     "company": "Rocket Lab",
@@ -172373,6 +172601,24 @@
     "title": "Business Systems Engineer II",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242629003"
   },
+  "greenhouse:Rocket Lab:8242852003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-30T03:13:43.956894+00:00",
+    "title": "Mechanical Design Engineer",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242852003"
+  },
+  "greenhouse:Rocket Lab:8242854003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-30T03:13:43.956914+00:00",
+    "title": "Program Manager \u2013 Reaction Wheels",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8242854003"
+  },
+  "greenhouse:Rocket Lab:8244001003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-30T03:13:43.956922+00:00",
+    "title": "Senior Integration & Test Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244001003"
+  },
   "greenhouse:Rocket Lab:8244035003": {
     "company": "Rocket Lab",
     "first_seen": "2026-12-29T18:28:50.327869+00:00",
@@ -172420,6 +172666,36 @@
     "first_seen": "2026-12-29T18:28:50.327879+00:00",
     "title": "Senior Inventory Coordinator I",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244853003"
+  },
+  "greenhouse:Rocket Lab:8244864003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-30T03:13:43.956917+00:00",
+    "title": "Senior Avionics Test Engineer I",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244864003"
+  },
+  "greenhouse:Rocket Lab:8244991003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-30T03:13:43.956919+00:00",
+    "title": "Senior Integration & Test Engineer I",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244991003"
+  },
+  "greenhouse:Rocket Lab:8245055003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-30T03:13:43.956925+00:00",
+    "title": "Systems Engineer I",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8245055003"
+  },
+  "greenhouse:Rocket Lab:8245057003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-30T03:13:43.956927+00:00",
+    "title": "Systems Engineer II",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8245057003"
+  },
+  "greenhouse:Rocket Lab:8245099003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-30T03:13:43.956923+00:00",
+    "title": "Senior Ops Support Technician",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8245099003"
   },
   "greenhouse:Samsara:5868615": {
     "company": "Samsara",
@@ -180203,6 +180479,12 @@
     "title": "Data Analyst",
     "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8511406"
   },
+  "greenhouse:Schonfeld:8521476": {
+    "company": "Schonfeld",
+    "first_seen": "2026-12-30T03:13:42.873288+00:00",
+    "title": "Talent Acquisition Associate",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8521476"
+  },
   "greenhouse:SoFi:6604009003": {
     "company": "SoFi",
     "first_seen": "2026-08-14T15:47:02.335985+00:00",
@@ -181678,6 +181960,12 @@
     "first_seen": "2026-12-28T21:19:36.718477+00:00",
     "title": "Director, Student Lending Credit Risk",
     "url": "https://sofi.com/careers/job/8244022003?gh_jid=8244022003"
+  },
+  "greenhouse:SoFi:8244906003": {
+    "company": "SoFi",
+    "first_seen": "2026-12-30T03:13:43.457579+00:00",
+    "title": "Cybersecurity Incident Commander",
+    "url": "https://sofi.com/careers/job/8244906003?gh_jid=8244906003"
   },
   "greenhouse:SpaceX:8216065002": {
     "company": "SpaceX",
@@ -217301,6 +217589,12 @@
     "title": "Project Manager, Construction (Palo Alto)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8987882002?gh_jid=8987882002"
   },
+  "greenhouse:SpaceX:8987884002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834252+00:00",
+    "title": "Manufacturing Engineer - Supplier Development (Starlink Aviation)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8987884002?gh_jid=8987884002"
+  },
   "greenhouse:SpaceX:8987887002": {
     "company": "SpaceX",
     "first_seen": "2026-12-18T01:55:39.050040+00:00",
@@ -218549,6 +218843,12 @@
     "title": "Recruiter, SpaceX Legal and Regulatory (Washington, D.C.)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8995433002?gh_jid=8995433002"
   },
+  "greenhouse:SpaceX:8995483002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834266+00:00",
+    "title": "Sr. Partnerships Managers (Starlink Mobile)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8995483002?gh_jid=8995483002"
+  },
   "greenhouse:SpaceX:8995496002": {
     "company": "SpaceX",
     "first_seen": "2026-12-21T20:01:40.116739+00:00",
@@ -218579,6 +218879,12 @@
     "title": "Starlink Production Technician   - Entry Level",
     "url": "https://boards.greenhouse.io/spacex/jobs/8995844002?gh_jid=8995844002"
   },
+  "greenhouse:SpaceX:8996007002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834249+00:00",
+    "title": "Lead Environmental Engineer",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8996007002?gh_jid=8996007002"
+  },
   "greenhouse:SpaceX:8996077002": {
     "company": "SpaceX",
     "first_seen": "2026-12-24T02:59:59.113773+00:00",
@@ -218590,6 +218896,12 @@
     "first_seen": "2026-12-23T17:42:24.536358+00:00",
     "title": "Strategic Account Executive, Retail, Hospitality and Entertainment",
     "url": "https://boards.greenhouse.io/spacex/jobs/8996097002?gh_jid=8996097002"
+  },
+  "greenhouse:SpaceX:8996102002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834250+00:00",
+    "title": "Manufacturing Engineer - Supplier Development, Materials & Processes (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8996102002?gh_jid=8996102002"
   },
   "greenhouse:SpaceX:8996107002": {
     "company": "SpaceX",
@@ -218741,6 +219053,12 @@
     "title": "Sr. Counsel, Litigation",
     "url": "https://boards.greenhouse.io/spacex/jobs/8997665002?gh_jid=8997665002"
   },
+  "greenhouse:SpaceX:8997749002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834244+00:00",
+    "title": "Inventory Specialist, Starlink Operations (Materials Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8997749002?gh_jid=8997749002"
+  },
   "greenhouse:SpaceX:8997753002": {
     "company": "SpaceX",
     "first_seen": "2026-12-23T03:03:28.910757+00:00",
@@ -218794,6 +219112,12 @@
     "first_seen": "2026-12-29T04:32:35.847256+00:00",
     "title": "Starlink Production Technician",
     "url": "https://boards.greenhouse.io/spacex/jobs/8997829002?gh_jid=8997829002"
+  },
+  "greenhouse:SpaceX:8997837002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834279+00:00",
+    "title": "Supervisor, Tool & Die Machining (Starlink) - 2nd Shift",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8997837002?gh_jid=8997837002"
   },
   "greenhouse:SpaceX:8997841002": {
     "company": "SpaceX",
@@ -218885,6 +219209,12 @@
     "title": "Sr. RFIC Layout Designer (RFIC Engineering)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8997908002?gh_jid=8997908002"
   },
+  "greenhouse:SpaceX:8997909002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834214+00:00",
+    "title": "CNC Programmer (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8997909002?gh_jid=8997909002"
+  },
   "greenhouse:SpaceX:8997915002": {
     "company": "SpaceX",
     "first_seen": "2026-12-23T03:03:28.910725+00:00",
@@ -218896,6 +219226,12 @@
     "first_seen": "2026-12-23T03:03:28.910752+00:00",
     "title": "Sr. High-Speed Electro-Optical IC Engineer (RFIC Engineering)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8997923002?gh_jid=8997923002"
+  },
+  "greenhouse:SpaceX:8997931002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834240+00:00",
+    "title": "EDM Machinist (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8997931002?gh_jid=8997931002"
   },
   "greenhouse:SpaceX:8997938002": {
     "company": "SpaceX",
@@ -219257,6 +219593,12 @@
     "title": "Buyer, Construction (SpaceXSI)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9000933002?gh_jid=9000933002"
   },
+  "greenhouse:SpaceX:9000948002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834255+00:00",
+    "title": "Porter",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9000948002?gh_jid=9000948002"
+  },
   "greenhouse:SpaceX:9000974002": {
     "company": "SpaceX",
     "first_seen": "2026-12-28T21:19:37.196975+00:00",
@@ -219287,11 +219629,41 @@
     "title": "Principal Wi-Fi Software Engineer (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9001090002?gh_jid=9001090002"
   },
+  "greenhouse:SpaceX:9001098002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834254+00:00",
+    "title": "Materials Engineer, Packaging (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001098002?gh_jid=9001098002"
+  },
   "greenhouse:SpaceX:9001131002": {
     "company": "SpaceX",
     "first_seen": "2026-12-29T04:32:35.847232+00:00",
     "title": "Launch Engineer, Control & Flight Operations (Falcon Launch Ops)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9001131002?gh_jid=9001131002"
+  },
+  "greenhouse:SpaceX:9001169002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834269+00:00",
+    "title": "Sr. Security Engineer, GRC Fintech & Financial Services",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001169002?gh_jid=9001169002"
+  },
+  "greenhouse:SpaceX:9001178002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834272+00:00",
+    "title": "Sr. Security Engineer, GRC Fintech & Financial Services",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001178002?gh_jid=9001178002"
+  },
+  "greenhouse:SpaceX:9001179002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834267+00:00",
+    "title": "Sr. Security Engineer, GRC Fintech & Financial Services",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001179002?gh_jid=9001179002"
+  },
+  "greenhouse:SpaceX:9001181002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834273+00:00",
+    "title": "Sr. Security Engineer, GRC Fintech & Financial Services",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001181002?gh_jid=9001181002"
   },
   "greenhouse:SpaceX:9001199002": {
     "company": "SpaceX",
@@ -219310,6 +219682,54 @@
     "first_seen": "2026-12-29T18:28:50.157380+00:00",
     "title": "Internal Fleet Driver",
     "url": "https://boards.greenhouse.io/spacex/jobs/9001671002?gh_jid=9001671002"
+  },
+  "greenhouse:SpaceX:9002377002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834242+00:00",
+    "title": "Environmental Engineer (AI Supercomputer)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9002377002?gh_jid=9002377002"
+  },
+  "greenhouse:SpaceX:9002662002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834257+00:00",
+    "title": "Sr. Full Stack Software Engineer (CI/CD)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9002662002?gh_jid=9002662002"
+  },
+  "greenhouse:SpaceX:9002812002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834278+00:00",
+    "title": "Supervisor, Materials Management (Starlink) - Night Shift",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9002812002?gh_jid=9002812002"
+  },
+  "greenhouse:SpaceX:9003028002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834276+00:00",
+    "title": "Supervisor, Machining & Fabrication (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003028002?gh_jid=9003028002"
+  },
+  "greenhouse:SpaceX:9003035002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834275+00:00",
+    "title": "Supervisor, Build & Integration",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003035002?gh_jid=9003035002"
+  },
+  "greenhouse:SpaceX:9003056002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834235+00:00",
+    "title": "Data Center Technician",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003056002?gh_jid=9003056002"
+  },
+  "greenhouse:SpaceX:9003060002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834246+00:00",
+    "title": "IT Network Infrastructure Technician",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003060002?gh_jid=9003060002"
+  },
+  "greenhouse:SpaceX:9003106002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-30T03:13:43.834281+00:00",
+    "title": "Supervisor, Transportation & Logistics (Materials Management) - 3rd Shift",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003106002?gh_jid=9003106002"
   },
   "greenhouse:Squarepoint Capital:1163559": {
     "company": "Squarepoint Capital",
@@ -233411,6 +233831,12 @@
     "title": "Account Executive, Startups, Activations",
     "url": "https://job-boards.greenhouse.io/vercel/jobs/6298893004"
   },
+  "greenhouse:Vercel:6308512004": {
+    "company": "Vercel",
+    "first_seen": "2026-12-30T03:13:45.811541+00:00",
+    "title": "Anti-Abuse Automation Engineer, Trust & Safety",
+    "url": "https://job-boards.greenhouse.io/vercel/jobs/6308512004"
+  },
   "greenhouse:Zipline:4444402003": {
     "company": "Zipline",
     "first_seen": "2026-11-05T18:28:10.998511+00:00",
@@ -236944,6 +237370,12 @@
     "first_seen": "2026-12-15T08:12:45.162387+00:00",
     "title": "Senior Enterprise Partnerships Manager",
     "url": "https://www.zipline.com/open-roles/8234804003?gh_jid=8234804003"
+  },
+  "greenhouse:Zipline:8242987003": {
+    "company": "Zipline",
+    "first_seen": "2026-12-30T03:13:44.006292+00:00",
+    "title": "Director of Field Operations | East",
+    "url": "https://www.zipline.com/open-roles/8242987003?gh_jid=8242987003"
   },
   "lever:Belvedere Trading:10746b3d-1760-4573-9b63-b93f5a5e4fc0": {
     "company": "Belvedere Trading",
