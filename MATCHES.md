@@ -1,6 +1,6 @@
 # Open matches
 
-_45 postings scoring >= 40, of 19115 scanned. Updated 2026-12-30 03:13 UTC._
+_47 postings scoring >= 40, of 19113 scanned. Updated 2026-12-30 18:13 UTC._
 
 | Score | Role | Company | Location |
 |---:|---|---|---|
@@ -17,6 +17,7 @@ _45 postings scoring >= 40, of 19115 scanned. Updated 2026-12-30 03:13 UTC._
 | 63 | [2027 Core Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8172070) | Schonfeld | Miami, Florida, United States |
 | 61 | [Corporate Finance Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464) | Robinhood | New York, NY |
 | 60 | [Financial Analyst Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) | Robinhood | New York, NY |
+| 60 | [Indirect Procurement Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7989063003) | Rocket Lab | Long Beach, CA |
 | 60 | [Commercial Business Development, Data Intern (Spring Co-Op/Summer)](https://jobs.ashbyhq.com/REGENT/c32af35c-d7bc-4124-834b-7d35cf51dc7b) | REGENT | North Kingstown, Rhode Island, USA |
 | 59 | [2027 Cybersecurity Operations Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171696) | Schonfeld | New York, New York, United States |
 | 59 | [Crypto Partnership Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) | Robinhood | New York, NY |
@@ -44,6 +45,7 @@ _45 postings scoring >= 40, of 19115 scanned. Updated 2026-12-30 03:13 UTC._
 | 45 | [Summer 2027 Business Operations Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002) | SpaceX | Flexible - Any SpaceX Site |
 | 45 | [Total Rewards Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8208976003) | Rocket Lab | Long Beach, CA |
 | 44 | [2027 Summer Internship - Fundamental Researcher, Canvas](https://boards.greenhouse.io/point72/jobs/8885693002?gh_jid=8885693002) | Point72 | New York, NY |
+| 44 | [Government Operations Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7992754003) | Rocket Lab | Washington, DC |
 | 43 | [Strategic Sourcing Intern](https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084) | Coinbase | Hybrid - New York, NY |
 | 42 | [Associate/eDiscovery (Forensic Services practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/5312426) | Charles River Associates | Boston, MA, United States; Chicago, IL, United States; New York, NY, United States; Washington, DC, United States |
 | 41 | [Deep Learning Research Intern - Summer 2027 - New York](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101) | IMC Trading | New York, United States |
@@ -56,6 +58,7 @@ _45 postings scoring >= 40, of 19115 scanned. Updated 2026-12-30 03:13 UTC._
 - **Schonfeld** (5) — top [2027 Compensation Accounting Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) at 91
 - **Charles River Associates** (4) — top [(2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8160288) at 84
 - **Point72** (4) — top [2027 Summer Internship - Investment Services](https://boards.greenhouse.io/point72/jobs/8811167002?gh_jid=8811167002) at 81
+- **Rocket Lab** (3) — top [Indirect Procurement Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7989063003) at 60
 - **Ursa Major** (3) — top [2027 Summer IT Operations & Asset Management Intern](https://ursamajor.com/careers/?gh_jid=4746885005) at 58
 - **Coinbase** (3) — top [Internal Audit Intern](https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432) at 47
 - **Ramp** (2) — top [Risk Strategy Intern](https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109) at 64
@@ -63,4 +66,3 @@ _45 postings scoring >= 40, of 19115 scanned. Updated 2026-12-30 03:13 UTC._
 - **REGENT** (1) — top [Commercial Business Development, Data Intern (Spring Co-Op/Summer)](https://jobs.ashbyhq.com/REGENT/c32af35c-d7bc-4124-834b-7d35cf51dc7b) at 60
 - **Anduril Industries** (1) — top [2027 Business Operations Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) at 51
 - **SpaceX** (1) — top [Summer 2027 Business Operations Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002) at 45
-- **Rocket Lab** (1) — top [Total Rewards Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8208976003) at 45
