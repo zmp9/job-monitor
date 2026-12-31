@@ -7979,6 +7979,12 @@
     "title": "GTM - Lead",
     "url": "https://jobs.ashbyhq.com/boom/084511a7-bcbf-49b9-b725-9a51334bb350"
   },
+  "ashby:Boom Supersonic:08f813ef-a85d-46f8-a0b1-5c07bc8d34af": {
+    "company": "Boom Supersonic",
+    "first_seen": "2026-12-31T03:22:54.603980+00:00",
+    "title": "VP of Marketing",
+    "url": "https://jobs.ashbyhq.com/Boom/08f813ef-a85d-46f8-a0b1-5c07bc8d34af"
+  },
   "ashby:Boom Supersonic:1179a499-1242-469b-a597-d5154cd80d47": {
     "company": "Boom Supersonic",
     "first_seen": "2026-08-14T15:48:02.993322+00:00",
@@ -44896,6 +44902,12 @@
     "first_seen": "2026-08-28T14:14:09.998857+00:00",
     "title": "Principal Software Engineer II - Interoperable Foundations",
     "url": "https://jobs.ashbyhq.com/snowflake/d297d07c-eaa7-4896-946d-df2879c8cde3"
+  },
+  "ashby:Snowflake:d29ea78a-4733-4195-9d4c-9ca622b0e2d1": {
+    "company": "Snowflake",
+    "first_seen": "2026-12-31T03:22:56.269333+00:00",
+    "title": "Senior Technical Account Manager",
+    "url": "https://jobs.ashbyhq.com/snowflake/d29ea78a-4733-4195-9d4c-9ca622b0e2d1"
   },
   "ashby:Snowflake:d2aebba0-357e-4aae-a785-545ba2d844f5": {
     "company": "Snowflake",
@@ -127469,6 +127481,12 @@
     "title": "Specialist Solutions Architect (Data Warehousing)",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002"
   },
+  "greenhouse:Databricks:9004186002": {
+    "company": "Databricks",
+    "first_seen": "2026-12-31T03:22:55.100060+00:00",
+    "title": "Manager - FDE (Forward Deployed Engineering)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002"
+  },
   "greenhouse:Discord:8214127002": {
     "company": "Discord",
     "first_seen": "2026-08-14T15:48:54.801097+00:00",
@@ -129682,6 +129700,12 @@
     "first_seen": "2026-12-24T03:00:01.466747+00:00",
     "title": "Strategic Finance Senior Associate",
     "url": "https://boards.greenhouse.io/faire/jobs/8999409002?gh_jid=8999409002"
+  },
+  "greenhouse:Faire:9003797002": {
+    "company": "Faire",
+    "first_seen": "2026-12-31T03:22:56.273174+00:00",
+    "title": "Director, Marketing Analytics",
+    "url": "https://boards.greenhouse.io/faire/jobs/9003797002?gh_jid=9003797002"
   },
   "greenhouse:Figma:5220003004": {
     "company": "Figma",
@@ -134644,6 +134668,18 @@
     "first_seen": "2026-12-30T03:13:44.792605+00:00",
     "title": "Sales Manager, Mexico City",
     "url": "https://job-boards.greenhouse.io/flexport/jobs/8521552"
+  },
+  "greenhouse:Flexport:8522712": {
+    "company": "Flexport",
+    "first_seen": "2026-12-31T03:22:55.185275+00:00",
+    "title": "Senior Financial Analyst, North America Sales & Operations Finance",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8522712"
+  },
+  "greenhouse:Flexport:8522714": {
+    "company": "Flexport",
+    "first_seen": "2026-12-31T03:22:55.185257+00:00",
+    "title": "Senior Financial Analyst, North America Sales & Operations Finance",
+    "url": "https://job-boards.greenhouse.io/flexport/jobs/8522714"
   },
   "greenhouse:Gusto:6625049": {
     "company": "Gusto",
@@ -144730,6 +144766,12 @@
     "first_seen": "2026-12-30T03:13:44.807752+00:00",
     "title": "Software Engineer",
     "url": "https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002"
+  },
+  "greenhouse:Lyft:9003729002": {
+    "company": "Lyft",
+    "first_seen": "2026-12-31T03:22:55.202935+00:00",
+    "title": "Senior Backend Engineer, Road Safety & Telematics",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/9003729002?gh_jid=9003729002"
   },
   "greenhouse:Marqeta:6908099": {
     "company": "Marqeta",
@@ -163133,6 +163175,12 @@
     "title": "Senior Security Engineer, Insider Trust",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264"
   },
+  "greenhouse:Robinhood:8522739": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-31T03:22:53.433133+00:00",
+    "title": "Customer Experience Representative, Trump Accounts",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8522739?t=gh_src=&gh_jid=8522739"
+  },
   "greenhouse:Rocket Lab:5557802003": {
     "company": "Rocket Lab",
     "first_seen": "2026-08-14T15:47:22.553710+00:00",
@@ -172157,6 +172205,12 @@
     "title": "Senior Talent Acquisition Partner I",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237228003"
   },
+  "greenhouse:Rocket Lab:8237280003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-31T03:22:54.267159+00:00",
+    "title": "Information Systems Intern Summer 2027",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003"
+  },
   "greenhouse:Rocket Lab:8237329003": {
     "company": "Rocket Lab",
     "first_seen": "2026-12-23T03:03:28.998734+00:00",
@@ -172751,6 +172805,12 @@
     "title": "Senior Manufacturing Engineer II \u2013 Factory & Capital Equipment",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244070003"
   },
+  "greenhouse:Rocket Lab:8244153003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-31T03:22:54.267137+00:00",
+    "title": "Director, Commercial Programs",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8244153003"
+  },
   "greenhouse:Rocket Lab:8244215003": {
     "company": "Rocket Lab",
     "first_seen": "2026-12-29T18:28:50.327889+00:00",
@@ -172817,11 +172877,29 @@
     "title": "Senior Global Supply Manager II",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246841003"
   },
+  "greenhouse:Rocket Lab:8246867003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-31T03:22:54.267165+00:00",
+    "title": "Spacecraft Operations Intern Summer 2027",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246867003"
+  },
   "greenhouse:Rocket Lab:8246873003": {
     "company": "Rocket Lab",
     "first_seen": "2026-12-30T18:13:39.679260+00:00",
     "title": "Senior Supply Chain Manager",
     "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246873003"
+  },
+  "greenhouse:Rocket Lab:8246878003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-31T03:22:54.267167+00:00",
+    "title": "Spacecraft Operations Intern Summer 2027",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246878003"
+  },
+  "greenhouse:Rocket Lab:8246880003": {
+    "company": "Rocket Lab",
+    "first_seen": "2026-12-31T03:22:54.267162+00:00",
+    "title": "Lead, Planning & Fulfillment",
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246880003"
   },
   "greenhouse:Samsara:5868615": {
     "company": "Samsara",
@@ -182098,6 +182176,12 @@
     "first_seen": "2026-12-28T21:19:36.718477+00:00",
     "title": "Director, Student Lending Credit Risk",
     "url": "https://sofi.com/careers/job/8244022003?gh_jid=8244022003"
+  },
+  "greenhouse:SoFi:8244206003": {
+    "company": "SoFi",
+    "first_seen": "2026-12-31T03:22:53.653950+00:00",
+    "title": "Staff, Internal Audit",
+    "url": "https://sofi.com/careers/job/8244206003?gh_jid=8244206003"
   },
   "greenhouse:SoFi:8244906003": {
     "company": "SoFi",
@@ -212189,6 +212273,12 @@
     "title": "Mechanical Engineer - Optical, Satellites (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8961919002?gh_jid=8961919002"
   },
+  "greenhouse:SpaceX:8961928002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069369+00:00",
+    "title": "Optical Transceiver Engineer - High Speed Links, Satellites (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8961928002?gh_jid=8961928002"
+  },
   "greenhouse:SpaceX:8962149002": {
     "company": "SpaceX",
     "first_seen": "2026-11-25T20:20:42.393921+00:00",
@@ -215470,6 +215560,12 @@
     "first_seen": "2026-12-10T01:14:58.077064+00:00",
     "title": "Security Analyst (Vulnerability Management)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8973360002?gh_jid=8973360002"
+  },
+  "greenhouse:SpaceX:8973362002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069333+00:00",
+    "title": "Cyber Assurance Analyst - GRC | Third Party Risk Management (TPRM)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8973362002?gh_jid=8973362002"
   },
   "greenhouse:SpaceX:8973364002": {
     "company": "SpaceX",
@@ -219173,6 +219269,12 @@
     "title": "Reliability Technician",
     "url": "https://boards.greenhouse.io/spacex/jobs/8997439002?gh_jid=8997439002"
   },
+  "greenhouse:SpaceX:8997441002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069353+00:00",
+    "title": "Legal Counsel \u2013 X (Marketing, Advertising, Creator & Commercial)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8997441002?gh_jid=8997441002"
+  },
   "greenhouse:SpaceX:8997532002": {
     "company": "SpaceX",
     "first_seen": "2026-12-23T03:03:28.910722+00:00",
@@ -219298,6 +219400,12 @@
     "first_seen": "2026-12-23T03:03:28.910778+00:00",
     "title": "Sr. Software Security Engineer, Infrastructure (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8997873002?gh_jid=8997873002"
+  },
+  "greenhouse:SpaceX:8997875002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069375+00:00",
+    "title": "Production Coordinator, Tool & Die",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8997875002?gh_jid=8997875002"
   },
   "greenhouse:SpaceX:8997879002": {
     "company": "SpaceX",
@@ -219527,6 +219635,30 @@
     "title": "Business Immigration Specialist",
     "url": "https://boards.greenhouse.io/spacex/jobs/8998152002?gh_jid=8998152002"
   },
+  "greenhouse:SpaceX:8998155002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069328+00:00",
+    "title": "Counsel, Law Enforcement Response",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8998155002?gh_jid=8998155002"
+  },
+  "greenhouse:SpaceX:8998157002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069332+00:00",
+    "title": "Counsel, Law Enforcement Response",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8998157002?gh_jid=8998157002"
+  },
+  "greenhouse:SpaceX:8998158002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069304+00:00",
+    "title": "Counsel, Law Enforcement Response",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8998158002?gh_jid=8998158002"
+  },
+  "greenhouse:SpaceX:8998159002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069325+00:00",
+    "title": "Counsel, Law Enforcement Response",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8998159002?gh_jid=8998159002"
+  },
   "greenhouse:SpaceX:8998172002": {
     "company": "SpaceX",
     "first_seen": "2026-12-29T04:32:35.847237+00:00",
@@ -219574,6 +219706,12 @@
     "first_seen": "2026-12-24T02:59:59.113755+00:00",
     "title": "Certified Welding Inspector, NDE (Launch)",
     "url": "https://boards.greenhouse.io/spacex/jobs/8999374002?gh_jid=8999374002"
+  },
+  "greenhouse:SpaceX:8999411002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069406+00:00",
+    "title": "Sr. Materials Engineer, Packaging (Starmind)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8999411002?gh_jid=8999411002"
   },
   "greenhouse:SpaceX:8999431002": {
     "company": "SpaceX",
@@ -219767,6 +219905,12 @@
     "title": "Embedded Software Engineer, Wireless (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9001002002?gh_jid=9001002002"
   },
+  "greenhouse:SpaceX:9001010002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069345+00:00",
+    "title": "Hardware Reliability Engineer (Starmind)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001010002?gh_jid=9001010002"
+  },
   "greenhouse:SpaceX:9001090002": {
     "company": "SpaceX",
     "first_seen": "2026-12-29T04:32:35.847245+00:00",
@@ -219779,11 +219923,23 @@
     "title": "Materials Engineer, Packaging (Starlink)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9001098002?gh_jid=9001098002"
   },
+  "greenhouse:SpaceX:9001129002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069395+00:00",
+    "title": "Sr. Cyber Assurance Analyst, SOX",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001129002?gh_jid=9001129002"
+  },
   "greenhouse:SpaceX:9001131002": {
     "company": "SpaceX",
     "first_seen": "2026-12-29T04:32:35.847232+00:00",
     "title": "Launch Engineer, Control & Flight Operations (Falcon Launch Ops)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9001131002?gh_jid=9001131002"
+  },
+  "greenhouse:SpaceX:9001152002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069367+00:00",
+    "title": "Metrology Specialist",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001152002?gh_jid=9001152002"
   },
   "greenhouse:SpaceX:9001169002": {
     "company": "SpaceX",
@@ -219815,6 +219971,36 @@
     "title": "RFIC Engineer (Starshield Silicon)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9001199002?gh_jid=9001199002"
   },
+  "greenhouse:SpaceX:9001228002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069409+00:00",
+    "title": "Sr. PCB Reliability Engineer (Starmind)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001228002?gh_jid=9001228002"
+  },
+  "greenhouse:SpaceX:9001233002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069379+00:00",
+    "title": "Reliability Engineer (Starmind)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001233002?gh_jid=9001233002"
+  },
+  "greenhouse:SpaceX:9001240002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069411+00:00",
+    "title": "Sr. Reliability Engineer (Starmind)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001240002?gh_jid=9001240002"
+  },
+  "greenhouse:SpaceX:9001250002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069404+00:00",
+    "title": "Sr. Equipment Engineer, High Pressure Die Casting",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001250002?gh_jid=9001250002"
+  },
+  "greenhouse:SpaceX:9001257002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069372+00:00",
+    "title": "Process Engineer, High Pressure Die Casting",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9001257002?gh_jid=9001257002"
+  },
   "greenhouse:SpaceX:9001259002": {
     "company": "SpaceX",
     "first_seen": "2026-12-29T04:32:35.847204+00:00",
@@ -219839,11 +220025,29 @@
     "title": "Sr. Full Stack Software Engineer (CI/CD)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9002662002?gh_jid=9002662002"
   },
+  "greenhouse:SpaceX:9002670002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069385+00:00",
+    "title": "Sourcing Manager, Contract Manufacturing (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9002670002?gh_jid=9002670002"
+  },
   "greenhouse:SpaceX:9002812002": {
     "company": "SpaceX",
     "first_seen": "2026-12-30T03:13:43.834278+00:00",
     "title": "Supervisor, Materials Management (Starlink) - Night Shift",
     "url": "https://boards.greenhouse.io/spacex/jobs/9002812002?gh_jid=9002812002"
+  },
+  "greenhouse:SpaceX:9002838002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069337+00:00",
+    "title": "Food Services Specialist - Restaurants",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9002838002?gh_jid=9002838002"
+  },
+  "greenhouse:SpaceX:9002849002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069340+00:00",
+    "title": "Food Services Specialist - Stocking",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9002849002?gh_jid=9002849002"
   },
   "greenhouse:SpaceX:9003028002": {
     "company": "SpaceX",
@@ -219857,6 +220061,18 @@
     "title": "Supervisor, Build & Integration",
     "url": "https://boards.greenhouse.io/spacex/jobs/9003035002?gh_jid=9003035002"
   },
+  "greenhouse:SpaceX:9003036002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069360+00:00",
+    "title": "Machine Maintenance Technician",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003036002?gh_jid=9003036002"
+  },
+  "greenhouse:SpaceX:9003042002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069364+00:00",
+    "title": "Maintenance Technician - Level 4/5",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003042002?gh_jid=9003042002"
+  },
   "greenhouse:SpaceX:9003056002": {
     "company": "SpaceX",
     "first_seen": "2026-12-30T03:13:43.834235+00:00",
@@ -219869,17 +220085,161 @@
     "title": "IT Network Infrastructure Technician",
     "url": "https://boards.greenhouse.io/spacex/jobs/9003060002?gh_jid=9003060002"
   },
+  "greenhouse:SpaceX:9003100002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069373+00:00",
+    "title": "Process Safety Engineer, Satellites",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003100002?gh_jid=9003100002"
+  },
   "greenhouse:SpaceX:9003106002": {
     "company": "SpaceX",
     "first_seen": "2026-12-30T03:13:43.834281+00:00",
     "title": "Supervisor, Transportation & Logistics (Materials Management) - 3rd Shift",
     "url": "https://boards.greenhouse.io/spacex/jobs/9003106002?gh_jid=9003106002"
   },
+  "greenhouse:SpaceX:9003545002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069377+00:00",
+    "title": "Production Supervisor, Injection Molding (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003545002?gh_jid=9003545002"
+  },
   "greenhouse:SpaceX:9003608002": {
     "company": "SpaceX",
     "first_seen": "2026-12-30T18:13:39.554338+00:00",
     "title": "Sr. Software Engineer (Starlink Regulatory)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9003608002?gh_jid=9003608002"
+  },
+  "greenhouse:SpaceX:9003798002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069402+00:00",
+    "title": "Sr. Electric Propulsion Engineer, Mechanical (Starshield)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003798002?gh_jid=9003798002"
+  },
+  "greenhouse:SpaceX:9003853002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069355+00:00",
+    "title": "Legal Counsel \u2013 X (Marketing, Advertising, Creator & Commercial)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003853002?gh_jid=9003853002"
+  },
+  "greenhouse:SpaceX:9003859002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069347+00:00",
+    "title": "Legal Counsel \u2013 X (Marketing, Advertising, Creator & Commercial)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003859002?gh_jid=9003859002"
+  },
+  "greenhouse:SpaceX:9003864002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069351+00:00",
+    "title": "Legal Counsel \u2013 X (Marketing, Advertising, Creator & Commercial)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003864002?gh_jid=9003864002"
+  },
+  "greenhouse:SpaceX:9003866002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069349+00:00",
+    "title": "Legal Counsel \u2013 X (Marketing, Advertising, Creator & Commercial)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003866002?gh_jid=9003866002"
+  },
+  "greenhouse:SpaceX:9003951002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069365+00:00",
+    "title": "Manufacturing Specialist, Components Test",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003951002?gh_jid=9003951002"
+  },
+  "greenhouse:SpaceX:9003982002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069383+00:00",
+    "title": "Software Engineer, Hardware Test & Automation (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003982002?gh_jid=9003982002"
+  },
+  "greenhouse:SpaceX:9004057002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069387+00:00",
+    "title": "Sourcing Manager (Starlink Aviation/Satellites)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004057002?gh_jid=9004057002"
+  },
+  "greenhouse:SpaceX:9004073002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069414+00:00",
+    "title": "Tax Analyst",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004073002?gh_jid=9004073002"
+  },
+  "greenhouse:SpaceX:9004075002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069408+00:00",
+    "title": "Sr. Network Edge Engineer (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004075002?gh_jid=9004075002"
+  },
+  "greenhouse:SpaceX:9004098002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069342+00:00",
+    "title": "Hardware Reliability Engineer (Starlink)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004098002?gh_jid=9004098002"
+  },
+  "greenhouse:SpaceX:9004116002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069357+00:00",
+    "title": "Machine Maintenance Technician",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004116002?gh_jid=9004116002"
+  },
+  "greenhouse:SpaceX:9004134002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069362+00:00",
+    "title": "Maintenance Technician - Level 4/5",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004134002?gh_jid=9004134002"
+  },
+  "greenhouse:SpaceX:9004147002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069413+00:00",
+    "title": "Sr. Tax Analyst",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004147002?gh_jid=9004147002"
+  },
+  "greenhouse:SpaceX:9004152002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069388+00:00",
+    "title": "Sr. Cyber Assurance Analyst, SOX",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004152002?gh_jid=9004152002"
+  },
+  "greenhouse:SpaceX:9004153002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069393+00:00",
+    "title": "Sr. Cyber Assurance Analyst, SOX",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004153002?gh_jid=9004153002"
+  },
+  "greenhouse:SpaceX:9004154002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069400+00:00",
+    "title": "Sr. Cyber Assurance Analyst, SOX",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004154002?gh_jid=9004154002"
+  },
+  "greenhouse:SpaceX:9004155002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069398+00:00",
+    "title": "Sr. Cyber Assurance Analyst, SOX",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004155002?gh_jid=9004155002"
+  },
+  "greenhouse:SpaceX:9004156002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069397+00:00",
+    "title": "Sr. Cyber Assurance Analyst, SOX",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004156002?gh_jid=9004156002"
+  },
+  "greenhouse:SpaceX:9004157002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069391+00:00",
+    "title": "Sr. Cyber Assurance Analyst, SOX",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004157002?gh_jid=9004157002"
+  },
+  "greenhouse:SpaceX:9004177002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069381+00:00",
+    "title": "RFIC Layout Designer (Starshield Silicon)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004177002?gh_jid=9004177002"
+  },
+  "greenhouse:SpaceX:9004187002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T03:22:54.069416+00:00",
+    "title": "Travel Combo Welder",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004187002?gh_jid=9004187002"
   },
   "greenhouse:Squarepoint Capital:1163559": {
     "company": "Squarepoint Capital",
