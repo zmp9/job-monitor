@@ -28793,6 +28793,12 @@
     "title": "Head of Channel Partnerships, Resellers & SIs",
     "url": "https://jobs.ashbyhq.com/Perplexity/0205dea3-f7dd-4f16-81a0-34538b8390c8"
   },
+  "ashby:Perplexity:02f2a323-29f1-4b87-a27f-50f809e61f89": {
+    "company": "Perplexity",
+    "first_seen": "2026-12-31T18:22:00.222611+00:00",
+    "title": "Commercial Account Manager",
+    "url": "https://jobs.ashbyhq.com/Perplexity/02f2a323-29f1-4b87-a27f-50f809e61f89"
+  },
   "ashby:Perplexity:03f8f956-1cb3-4945-81d1-73b7ff048d4e": {
     "company": "Perplexity",
     "first_seen": "2026-08-28T14:14:09.454228+00:00",
@@ -29032,6 +29038,12 @@
     "first_seen": "2026-10-31T01:58:06.000019+00:00",
     "title": "IT Engineer",
     "url": "https://jobs.ashbyhq.com/perplexity/2d510148-8cce-4b67-be25-5784106bbff4"
+  },
+  "ashby:Perplexity:2d9bdfe6-7dba-4888-a3ce-21b00b5b82de": {
+    "company": "Perplexity",
+    "first_seen": "2026-12-31T18:22:00.222613+00:00",
+    "title": "Enterprise Account Manager",
+    "url": "https://jobs.ashbyhq.com/Perplexity/2d9bdfe6-7dba-4888-a3ce-21b00b5b82de"
   },
   "ashby:Perplexity:2df92d4a-48eb-422f-af9c-4a963fd6135c": {
     "company": "Perplexity",
@@ -29422,6 +29434,12 @@
     "first_seen": "2026-10-05T19:29:19.719037+00:00",
     "title": "Member of Data Staff (Analytics Engineer)",
     "url": "https://jobs.ashbyhq.com/perplexity/71abd198-5a69-4837-aa59-df8eeb9e02eb"
+  },
+  "ashby:Perplexity:72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539": {
+    "company": "Perplexity",
+    "first_seen": "2026-12-31T18:22:00.222588+00:00",
+    "title": "Regional Sales Director, Enterprise Expansion",
+    "url": "https://jobs.ashbyhq.com/Perplexity/72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539"
   },
   "ashby:Perplexity:72fffe1a-8425-451a-a630-8671eb2a4a3a": {
     "company": "Perplexity",
@@ -117059,6 +117077,18 @@
     "title": "Sr. Human Resource Operations Specialist",
     "url": "https://job-boards.greenhouse.io/drweng/jobs/8509498"
   },
+  "greenhouse:DRW:8523294": {
+    "company": "DRW",
+    "first_seen": "2026-12-31T18:21:57.977771+00:00",
+    "title": "Trading Systems Support Engineer\u200b",
+    "url": "https://job-boards.greenhouse.io/drweng/jobs/8523294"
+  },
+  "greenhouse:DRW:8523366": {
+    "company": "DRW",
+    "first_seen": "2026-12-31T18:21:57.977749+00:00",
+    "title": "Crypto Trader",
+    "url": "https://job-boards.greenhouse.io/drweng/jobs/8523366"
+  },
   "greenhouse:DRW:981628": {
     "company": "DRW",
     "first_seen": "2026-10-29T17:17:32.805210+00:00",
@@ -163174,6 +163204,12 @@
     "first_seen": "2026-12-30T03:13:43.260478+00:00",
     "title": "Senior Security Engineer, Insider Trust",
     "url": "https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&gh_jid=8521264"
+  },
+  "greenhouse:Robinhood:8521435": {
+    "company": "Robinhood",
+    "first_seen": "2026-12-31T18:21:58.396615+00:00",
+    "title": "Regional Workplace Operations Manager",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8521435?t=gh_src=&gh_jid=8521435"
   },
   "greenhouse:Robinhood:8522739": {
     "company": "Robinhood",
@@ -219599,6 +219635,12 @@
     "title": "Credit and Collections Manager, SI Enterprise",
     "url": "https://boards.greenhouse.io/spacex/jobs/8998120002?gh_jid=8998120002"
   },
+  "greenhouse:SpaceX:8998122002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T18:21:58.874562+00:00",
+    "title": "Environmental Health & Safety Specialist, Construction Safety - Level 4/5",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8998122002?gh_jid=8998122002"
+  },
   "greenhouse:SpaceX:8998126002": {
     "company": "SpaceX",
     "first_seen": "2026-12-23T03:03:28.910719+00:00",
@@ -220037,6 +220079,18 @@
     "title": "Supervisor, Materials Management (Starlink) - Night Shift",
     "url": "https://boards.greenhouse.io/spacex/jobs/9002812002?gh_jid=9002812002"
   },
+  "greenhouse:SpaceX:9002818002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T18:21:58.874591+00:00",
+    "title": "Telecoms Infrastructure Counsel, Starlink",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9002818002?gh_jid=9002818002"
+  },
+  "greenhouse:SpaceX:9002833002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T18:21:58.874589+00:00",
+    "title": "Telecoms Infrastructure Counsel, Starlink",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9002833002?gh_jid=9002833002"
+  },
   "greenhouse:SpaceX:9002838002": {
     "company": "SpaceX",
     "first_seen": "2026-12-31T03:22:54.069337+00:00",
@@ -220097,6 +220151,12 @@
     "title": "Supervisor, Transportation & Logistics (Materials Management) - 3rd Shift",
     "url": "https://boards.greenhouse.io/spacex/jobs/9003106002?gh_jid=9003106002"
   },
+  "greenhouse:SpaceX:9003117002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T18:21:58.874584+00:00",
+    "title": "HR Business Partner (Corporate)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003117002?gh_jid=9003117002"
+  },
   "greenhouse:SpaceX:9003545002": {
     "company": "SpaceX",
     "first_seen": "2026-12-31T03:22:54.069377+00:00",
@@ -220114,6 +220174,12 @@
     "first_seen": "2026-12-31T03:22:54.069402+00:00",
     "title": "Sr. Electric Propulsion Engineer, Mechanical (Starshield)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9003798002?gh_jid=9003798002"
+  },
+  "greenhouse:SpaceX:9003851002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T18:21:58.874582+00:00",
+    "title": "Hardware Reliability Specialist (Starlink Aviation)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003851002?gh_jid=9003851002"
   },
   "greenhouse:SpaceX:9003853002": {
     "company": "SpaceX",
@@ -220138,6 +220204,12 @@
     "first_seen": "2026-12-31T03:22:54.069349+00:00",
     "title": "Legal Counsel \u2013 X (Marketing, Advertising, Creator & Commercial)",
     "url": "https://boards.greenhouse.io/spacex/jobs/9003866002?gh_jid=9003866002"
+  },
+  "greenhouse:SpaceX:9003938002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T18:21:58.874586+00:00",
+    "title": "RF Characterization Engineer (RFIC Engineering)",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9003938002?gh_jid=9003938002"
   },
   "greenhouse:SpaceX:9003951002": {
     "company": "SpaceX",
@@ -220240,6 +220312,12 @@
     "first_seen": "2026-12-31T03:22:54.069416+00:00",
     "title": "Travel Combo Welder",
     "url": "https://boards.greenhouse.io/spacex/jobs/9004187002?gh_jid=9004187002"
+  },
+  "greenhouse:SpaceX:9004456002": {
+    "company": "SpaceX",
+    "first_seen": "2026-12-31T18:21:58.874593+00:00",
+    "title": "Welding Superintendent, Travel",
+    "url": "https://boards.greenhouse.io/spacex/jobs/9004456002?gh_jid=9004456002"
   },
   "greenhouse:Squarepoint Capital:1163559": {
     "company": "Squarepoint Capital",
