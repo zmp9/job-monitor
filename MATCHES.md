@@ -1,6 +1,6 @@
 # Open matches
 
-_36 postings scoring >= 40, of 19056 scanned. Updated 2027-01-02 03:03 UTC._
+_36 postings scoring >= 40, of 19052 scanned. Updated 2027-01-02 17:14 UTC._
 
 | Score | Role | Company | Location |
 |---:|---|---|---|
